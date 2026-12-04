@@ -1,0 +1,558 @@
+{
+  "scored_at_utc": "2026-11-30T05:41:21+00:00",
+  "prompt_version": "news-v1",
+  "labeller_agreement": {
+    "items": 30,
+    "subject": {
+      "agreement": 0.8667,
+      "cohen_kappa": 0.5862
+    },
+    "effect": {
+      "agreement": 0.4333,
+      "cohen_kappa": 0.1053
+    },
+    "reference_validated": false,
+    "rule": "effect kappa >= 0.6, fixed before any model ran"
+  },
+  "target_for_subject_and_effect": "human labels only (reference not validated)",
+  "target_items": 30,
+  "label_distribution_effect": {
+    "positive": 12,
+    "neutral": 12,
+    "negative": 6
+  },
+  "models": {
+    "ProsusAI/finbert": {
+      "calls": 100,
+      "first_try_parse_rate": 1.0,
+      "parse_rate_after_retries": 1.0,
+      "latency_s": {
+        "median": 0.0115,
+        "p95": 0.1546
+      },
+      "tokens_per_call": {
+        "prompt": 0.0,
+        "completion": 0.0
+      },
+      "effect": {
+        "n": 30,
+        "accuracy": 0.6333,
+        "accuracy_ci95": [
+          0.4667,
+          0.8
+        ],
+        "macro_f1": 0.5823,
+        "macro_f1_ci95": [
+          0.3916,
+          0.7482
+        ],
+        "labels": [
+          "negative",
+          "neutral",
+          "positive"
+        ],
+        "confusion": [
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            7,
+            2
+          ],
+          [
+            0,
+            2,
+            10
+          ]
+        ]
+      }
+    },
+    "openai/gpt-oss-120b": {
+      "calls": 300,
+      "first_try_parse_rate": 1.0,
+      "parse_rate_after_retries": 1.0,
+      "latency_s": {
+        "median": 1.429,
+        "p95": 6.526
+      },
+      "tokens_per_call": {
+        "prompt": 433.0,
+        "completion": 280.4
+      },
+      "stable_across_repeats": {
+        "subject": 0.99,
+        "effect": 0.81,
+        "event_type": 0.94,
+        "materiality": 0.79,
+        "all_labels": 0.64
+      },
+      "subject": {
+        "n": 30,
+        "accuracy": 0.9333,
+        "accuracy_ci95": [
+          0.8333,
+          1.0
+        ],
+        "macro_f1": 0.9068,
+        "macro_f1_ci95": [
+          0.7443,
+          1.0
+        ],
+        "labels": [
+          "yes",
+          "no"
+        ],
+        "confusion": [
+          [
+            22,
+            1
+          ],
+          [
+            1,
+            6
+          ]
+        ]
+      },
+      "effect": {
+        "n": 30,
+        "accuracy": 0.7,
+        "accuracy_ci95": [
+          0.5333,
+          0.8667
+        ],
+        "macro_f1": 0.6609,
+        "macro_f1_ci95": [
+          0.4739,
+          0.8142
+        ],
+        "labels": [
+          "negative",
+          "neutral",
+          "positive"
+        ],
+        "confusion": [
+          [
+            4,
+            2,
+            0
+          ],
+          [
+            5,
+            5,
+            2
+          ],
+          [
+            0,
+            0,
+            12
+          ]
+        ]
+      },
+      "event_type_agreement_with_reference": {
+        "n": 100,
+        "accuracy": 0.85,
+        "accuracy_ci95": [
+          0.78,
+          0.92
+        ],
+        "macro_f1": 0.7448,
+        "macro_f1_ci95": [
+          0.6179,
+          0.8486
+        ],
+        "labels": [
+          "earnings",
+          "guidance",
+          "regulatory",
+          "management_change",
+          "m_and_a",
+          "litigation",
+          "rating_action",
+          "order_or_contract",
+          "other"
+        ],
+        "confusion": [
+          [
+            5,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            1
+          ],
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            47
+          ]
+        ]
+      },
+      "materiality_agreement_with_reference": {
+        "n": 100,
+        "accuracy": 0.28,
+        "accuracy_ci95": [
+          0.2,
+          0.38
+        ],
+        "macro_f1": 0.1963,
+        "macro_f1_ci95": [
+          0.1298,
+          0.2732
+        ],
+        "labels": [
+          "1",
+          "2",
+          "3"
+        ],
+        "confusion": [
+          [
+            25,
+            51,
+            13
+          ],
+          [
+            0,
+            2,
+            8
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    "qwen3:8b": {
+      "calls": 300,
+      "first_try_parse_rate": 1.0,
+      "parse_rate_after_retries": 1.0,
+      "latency_s": {
+        "median": 4.251,
+        "p95": 5.154
+      },
+      "tokens_per_call": {
+        "prompt": 358.8,
+        "completion": 63.1
+      },
+      "stable_across_repeats": {
+        "subject": 1.0,
+        "effect": 1.0,
+        "event_type": 1.0,
+        "materiality": 1.0,
+        "all_labels": 1.0
+      },
+      "subject": {
+        "n": 30,
+        "accuracy": 0.7667,
+        "accuracy_ci95": [
+          0.6,
+          0.9
+        ],
+        "macro_f1": 0.6104,
+        "macro_f1_ci95": [
+          0.4118,
+          0.8137
+        ],
+        "labels": [
+          "yes",
+          "no"
+        ],
+        "confusion": [
+          [
+            21,
+            2
+          ],
+          [
+            5,
+            2
+          ]
+        ]
+      },
+      "effect": {
+        "n": 30,
+        "accuracy": 0.5333,
+        "accuracy_ci95": [
+          0.3667,
+          0.7
+        ],
+        "macro_f1": 0.5098,
+        "macro_f1_ci95": [
+          0.3235,
+          0.6794
+        ],
+        "labels": [
+          "negative",
+          "neutral",
+          "positive"
+        ],
+        "confusion": [
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            5,
+            4,
+            3
+          ],
+          [
+            0,
+            3,
+            9
+          ]
+        ]
+      },
+      "event_type_agreement_with_reference": {
+        "n": 100,
+        "accuracy": 0.74,
+        "accuracy_ci95": [
+          0.65,
+          0.82
+        ],
+        "macro_f1": 0.6372,
+        "macro_f1_ci95": [
+          0.5208,
+          0.7358
+        ],
+        "labels": [
+          "earnings",
+          "guidance",
+          "regulatory",
+          "management_change",
+          "m_and_a",
+          "litigation",
+          "rating_action",
+          "order_or_contract",
+          "other"
+        ],
+        "confusion": [
+          [
+            5,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            11,
+            39
+          ]
+        ]
+      },
+      "materiality_agreement_with_reference": {
+        "n": 100,
+        "accuracy": 0.2,
+        "accuracy_ci95": [
+          0.13,
+          0.28
+        ],
+        "macro_f1": 0.1435,
+        "macro_f1_ci95": [
+          0.0889,
+          0.2071
+        ],
+        "labels": [
+          "1",
+          "2",
+          "3"
+        ],
+        "confusion": [
+          [
+            18,
+            49,
+            22
+          ],
+          [
+            0,
+            1,
+            9
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  }
+}

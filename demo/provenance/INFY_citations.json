@@ -1,0 +1,517 @@
+{
+  "M:INFY:price": {
+    "label": "Share price (last close)",
+    "display": "Rs 1,151.30",
+    "source": "NSE closing price, 2026-11-27 (cited fact; DESIGN 14.2)"
+  },
+  "C:INFY:rf": {
+    "label": "Risk-free rate (10-year G-sec)",
+    "display": "7.3%",
+    "source": "Trading Economics https://tradingeconomics.com/india/government-bond-yield (2026-11-27)"
+  },
+  "C:INFY:erp": {
+    "label": "Equity risk premium (D12 assumption)",
+    "display": "5.5%",
+    "source": "DESIGN.md D12"
+  },
+  "C:INFY:beta": {
+    "label": "Beta, Blume-adjusted",
+    "display": "1.00",
+    "source": "DESIGN.md 14.2 filings-only mode"
+  },
+  "C:INFY:ke": {
+    "label": "Cost of equity",
+    "display": "12.8%",
+    "source": "rf; beta; erp"
+  },
+  "C:INFY:wacc": {
+    "label": "WACC",
+    "display": "12.6%",
+    "source": "market_equity; debt; ke"
+  },
+  "C:INFY:g_start": {
+    "label": "Revenue growth, year 1 (5-year CAGR)",
+    "display": "9.6%",
+    "source": "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13); annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)"
+  },
+  "C:INFY:g_terminal": {
+    "label": "Terminal growth",
+    "display": "5.5%",
+    "source": "DESIGN.md D26"
+  },
+  "C:INFY:margin_0": {
+    "label": "EBIT margin, 2026",
+    "display": "20.2%",
+    "source": "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13); annual_report:consolidated_FY2026.pdf:p318 (PDF p.13); annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)"
+  },
+  "C:INFY:margin_target": {
+    "label": "EBIT margin, 5-year median",
+    "display": "20.7%",
+    "source": "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13); annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)"
+  },
+  "C:INFY:roic_terminal": {
+    "label": "ROIC, 5-year median",
+    "display": "44.5%",
+    "source": "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13); annual_report:consolidated_FY2026.pdf:p318 (PDF p.13); annual_report:consolidated_FY2026.pdf:p317 (PDF p.12)"
+  },
+  "C:INFY:revenue_0": {
+    "label": "Revenue, FY ending 2026-03-31",
+    "display": "Rs 178,650 Cr",
+    "source": "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)"
+  },
+  "C:INFY:eps_0": {
+    "label": "EPS, FY ending 2026-03-31",
+    "display": "Rs 71.45",
+    "source": "annual_report:consolidated_FY2026.pdf:p319 (PDF p.14); annual_report:consolidated_FY2026.pdf:p375 (PDF p.70)"
+  },
+  "C:INFY:bvps_0": {
+    "label": "Book value per share, 2026-03-31",
+    "display": "Rs 225.36",
+    "source": "annual_report:consolidated_FY2026.pdf:p317 (PDF p.12)"
+  },
+  "V:INFY:intrinsic": {
+    "label": "Intrinsic value per share",
+    "display": "Rs 1,080.69",
+    "source": "fcff"
+  },
+  "V:INFY:scenario_bear": {
+    "label": "Value per share, bear case",
+    "display": "Rs 800.02",
+    "source": "documented scenario shifts (D29)"
+  },
+  "V:INFY:scenario_base": {
+    "label": "Value per share, base case",
+    "display": "Rs 1,080.69",
+    "source": "documented scenario shifts (D29)"
+  },
+  "V:INFY:scenario_bull": {
+    "label": "Value per share, bull case",
+    "display": "Rs 1,507.40",
+    "source": "documented scenario shifts (D29)"
+  },
+  "V:INFY:reverse_dcf_growth": {
+    "label": "Year-1 growth the price implies",
+    "display": "11.6%",
+    "source": "reverse DCF (bisection)"
+  },
+  "S:INFY:risk_balance_sheet": {
+    "label": "Risk pillar score, balance sheet (higher is riskier)",
+    "display": "2.2",
+    "source": "DESIGN 7.4 anchors"
+  },
+  "S:INFY:risk_earnings_quality": {
+    "label": "Risk pillar score, earnings quality (higher is riskier)",
+    "display": "13.5",
+    "source": "DESIGN 7.4 anchors"
+  },
+  "S:INFY:V": {
+    "label": "Signal V",
+    "display": "-0.20",
+    "source": "DESIGN 8.1"
+  },
+  "S:INFY:Q": {
+    "label": "Signal Q",
+    "display": "+1.00",
+    "source": "DESIGN 8.1"
+  },
+  "S:INFY:R": {
+    "label": "Signal R",
+    "display": "+0.08",
+    "source": "DESIGN 8.1"
+  },
+  "S:INFY:mos": {
+    "label": "Margin of safety on the blended value",
+    "display": "-6.1%",
+    "source": "blended / price - 1"
+  },
+  "S:INFY:C": {
+    "label": "Composite score C",
+    "display": "+0.15",
+    "source": "decision engine"
+  },
+  "S:INFY:K": {
+    "label": "Confidence K",
+    "display": "+0.59",
+    "source": "decision engine"
+  },
+  "S:INFY:conviction": {
+    "label": "Conviction |C| x K",
+    "display": "+0.09",
+    "source": "decision engine"
+  },
+  "S:INFY:target_price": {
+    "label": "Target price (blended value)",
+    "display": "Rs 1,080.69",
+    "source": "decision engine"
+  },
+  "S:INFY:expected_return_12m": {
+    "label": "Expected 12-month return",
+    "display": "-6.1%",
+    "source": "decision engine"
+  },
+  "S:INFY:rank": {
+    "label": "Rank of C in the covered universe",
+    "display": "1",
+    "source": "decision engine"
+  },
+  "S:INFY:universe_size": {
+    "label": "Covered universe size",
+    "display": "2",
+    "source": "decision engine"
+  },
+  "S:INFY:rule_mos_buy": {
+    "label": "Design rule: BUY needs a margin of safety of at least",
+    "display": "10.0%",
+    "source": "DESIGN 8.2 (fixed before any run)"
+  },
+  "S:INFY:rule_mos_sell": {
+    "label": "Design rule: SELL needs a margin of safety of at most",
+    "display": "-10.0%",
+    "source": "DESIGN 8.2 (fixed before any run)"
+  },
+  "S:INFY:rule_k_buy": {
+    "label": "Design rule: BUY needs confidence K of at least",
+    "display": "0.60",
+    "source": "DESIGN 8.2 (fixed before any run)"
+  },
+  "S:INFY:rule_completeness": {
+    "label": "Design rule: NO CALL below data completeness of",
+    "display": "70.0%",
+    "source": "DESIGN 8.2 (fixed before any run)"
+  },
+  "S:INFY:rule_fifth": {
+    "label": "Design rule: top and bottom share of the universe",
+    "display": "20.0%",
+    "source": "DESIGN 8.2 (fixed before any run)"
+  },
+  "S:INFY:core_call": {
+    "label": "Core call",
+    "display": "HOLD",
+    "source": "decision engine"
+  },
+  "S:INFY:final_call": {
+    "label": "Final call",
+    "display": "HOLD",
+    "source": "decision engine + overlays"
+  },
+  "AR:INFY:revenue:2026-03-31": {
+    "value": 178650.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "13",
+    "printed_page": "318",
+    "line_item": "Revenue from operations",
+    "quote": "Revenue from operations 1,78,650"
+  },
+  "AR:INFY:revenue:2025-03-31": {
+    "value": 162990.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "13",
+    "printed_page": "318",
+    "line_item": "Revenue from operations",
+    "quote": "Revenue from operations 1,62,990"
+  },
+  "AR:INFY:profit_before_tax:2026-03-31": {
+    "value": 39995.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "13",
+    "printed_page": "318",
+    "line_item": "Profit before tax",
+    "quote": "Profit before tax 39,995"
+  },
+  "AR:INFY:profit_before_tax:2025-03-31": {
+    "value": 37608.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "13",
+    "printed_page": "318",
+    "line_item": "Profit before tax",
+    "quote": "Profit before tax 37,608"
+  },
+  "AR:INFY:interest_expense:2026-03-31": {
+    "value": 416.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "13",
+    "printed_page": "318",
+    "line_item": "Finance cost",
+    "quote": "Finance cost 416"
+  },
+  "AR:INFY:interest_expense:2025-03-31": {
+    "value": 416.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "13",
+    "printed_page": "318",
+    "line_item": "Finance cost",
+    "quote": "Finance cost 416"
+  },
+  "AR:INFY:other_income:2026-03-31": {
+    "value": 4322.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "13",
+    "printed_page": "318",
+    "line_item": "Other income net",
+    "quote": "Other income, net 4,322"
+  },
+  "AR:INFY:other_income:2025-03-31": {
+    "value": 3600.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "13",
+    "printed_page": "318",
+    "line_item": "Other income net",
+    "quote": "Other income, net 3,600"
+  },
+  "AR:INFY:tax:2026-03-31": {
+    "value": 10521.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "13",
+    "printed_page": "318",
+    "line_item": "Current tax + Deferred tax",
+    "quote": "Current tax 11,767; Deferred tax (1,246)"
+  },
+  "AR:INFY:tax:2025-03-31": {
+    "value": 10858.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "13",
+    "printed_page": "318",
+    "line_item": "Current tax + Deferred tax",
+    "quote": "Current tax 12,130; Deferred tax (1,272)"
+  },
+  "AR:INFY:net_profit:2026-03-31": {
+    "value": 29440.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "14",
+    "printed_page": "319",
+    "line_item": "Profit attributable to owners of the Company",
+    "quote": "Owners of the Company 29,440"
+  },
+  "AR:INFY:net_profit:2025-03-31": {
+    "value": 26713.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "14",
+    "printed_page": "319",
+    "line_item": "Profit attributable to owners of the Company",
+    "quote": "Owners of the Company 26,713"
+  },
+  "AR:INFY:depreciation:2026-03-31": {
+    "value": 4902.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "13",
+    "printed_page": "318",
+    "line_item": "Depreciation and amortization expenses",
+    "quote": "Depreciation and amortization expenses 4,902"
+  },
+  "AR:INFY:depreciation:2025-03-31": {
+    "value": 4812.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "13",
+    "printed_page": "318",
+    "line_item": "Depreciation and amortization expenses",
+    "quote": "Depreciation and amortization expenses 4,812"
+  },
+  "AR:INFY:equity_share_capital:2026-03-31": {
+    "value": 2024.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "12",
+    "printed_page": "317",
+    "line_item": "Equity share capital",
+    "quote": "Equity share capital 2,024"
+  },
+  "AR:INFY:equity_share_capital:2025-03-31": {
+    "value": 2073.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "12",
+    "printed_page": "317",
+    "line_item": "Equity share capital",
+    "quote": "Equity share capital 2,073"
+  },
+  "AR:INFY:reserves:2026-03-31": {
+    "value": 90828.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "12",
+    "printed_page": "317",
+    "line_item": "Other equity",
+    "quote": "Other equity 90,828"
+  },
+  "AR:INFY:reserves:2025-03-31": {
+    "value": 93745.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "12",
+    "printed_page": "317",
+    "line_item": "Other equity",
+    "quote": "Other equity 93,745"
+  },
+  "AR:INFY:minority_interest:2026-03-31": {
+    "value": 445.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "12",
+    "printed_page": "317",
+    "line_item": "Non-controlling interests",
+    "quote": "Non-controlling interests 445"
+  },
+  "AR:INFY:minority_interest:2025-03-31": {
+    "value": 385.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "12",
+    "printed_page": "317",
+    "line_item": "Non-controlling interests",
+    "quote": "Non-controlling interests 385"
+  },
+  "AR:INFY:borrowings:2026-03-31": {
+    "value": 9176.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "12",
+    "printed_page": "317",
+    "line_item": "Lease liabilities (non-current + current)",
+    "quote": "Lease liabilities 6,016 + 3,160"
+  },
+  "AR:INFY:borrowings:2025-03-31": {
+    "value": 8227.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "12",
+    "printed_page": "317",
+    "line_item": "Lease liabilities (non-current + current)",
+    "quote": "Lease liabilities 5,772 + 2,455"
+  },
+  "AR:INFY:cash_and_bank:2026-03-31": {
+    "value": 22201.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "11",
+    "printed_page": "316",
+    "line_item": "Cash and cash equivalents",
+    "quote": "Cash and cash equivalents 22,201"
+  },
+  "AR:INFY:cash_and_bank:2025-03-31": {
+    "value": 24455.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "11",
+    "printed_page": "316",
+    "line_item": "Cash and cash equivalents",
+    "quote": "Cash and cash equivalents 24,455"
+  },
+  "AR:INFY:investments:2026-03-31": {
+    "value": 21880.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "11",
+    "printed_page": "316",
+    "line_item": "Investments (non-current + current)",
+    "quote": "Investments 8,930 + 12,950"
+  },
+  "AR:INFY:investments:2025-03-31": {
+    "value": 23541.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "11",
+    "printed_page": "316",
+    "line_item": "Investments (non-current + current)",
+    "quote": "Investments 11,059 + 12,482"
+  },
+  "AR:INFY:cash_from_operations:2026-03-31": {
+    "value": 33986.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "20",
+    "printed_page": "325",
+    "line_item": "Net cash generated by operating activities",
+    "quote": "Net cash generated by operating activities 33,986"
+  },
+  "AR:INFY:cash_from_operations:2025-03-31": {
+    "value": 35694.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "20",
+    "printed_page": "325",
+    "line_item": "Net cash generated by operating activities",
+    "quote": "Net cash generated by operating activities 35,694"
+  },
+  "AR:INFY:total_assets:2026-03-31": {
+    "value": 155967.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "11",
+    "printed_page": "316",
+    "line_item": "Total assets",
+    "quote": "Total assets 1,55,967"
+  },
+  "AR:INFY:total_assets:2025-03-31": {
+    "value": 148903.0,
+    "unit": "INR_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "11",
+    "printed_page": "316",
+    "line_item": "Total assets",
+    "quote": "Total assets 1,48,903"
+  },
+  "AR:INFY:diluted_shares:2026-03-31": {
+    "value": 412.0108,
+    "unit": "shares_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "70",
+    "printed_page": "375",
+    "line_item": "Weighted average diluted equity shares",
+    "quote": "412,01,08,168"
+  },
+  "AR:INFY:basic_shares:2026-03-31": {
+    "value": 411.2815,
+    "unit": "shares_cr",
+    "document": "consolidated_FY2026.pdf",
+    "document_sha256": "541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326",
+    "pdf_page": "70",
+    "printed_page": "375",
+    "line_item": "Weighted average basic equity shares",
+    "quote": "411,28,14,745"
+  }
+}

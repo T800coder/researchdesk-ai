@@ -1,0 +1,11 @@
+{
+  "questions_file": "rag_questions_v1.jsonl",
+  "sha256": "a8afd051f4971515320cc61836fa1eadc49dd58c11255299625fb97463642934",
+  "items": 30,
+  "categories": {
+    "lookup": 20,
+    "synthesis": 5,
+    "not_in_corpus": 5
+  },
+  "frozen_at_utc": "2026-12-03T07:37:59+00:00"
+}

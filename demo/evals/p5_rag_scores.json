@@ -1,0 +1,184 @@
+{
+  "scored_at_utc": "2026-12-03T16:55:33+00:00",
+  "prompt_version": "rag-v1",
+  "questions_count": 30,
+  "grading_note": "Headline accuracy fields here are deterministic_checks (not-found exactness, gold-number match within 1%, gold-page citation hit, quote token overlap). A shuffled blind grading CSV is exported to runs/p5/rag_blind_sheet_v1.csv.",
+  "models": {
+    "groq:openai/gpt-oss-120b": {
+      "S-H": {
+        "calls": 30,
+        "evaluated_r1_questions": 30,
+        "complete_30q": true,
+        "first_try_parse_rate": 1.0,
+        "parse_rate_after_retries": 1.0,
+        "latency_s": {
+          "median": 2.071,
+          "p95": 3.518
+        },
+        "tokens_per_call": {
+          "prompt": 2953.5,
+          "completion": 478.9
+        },
+        "cost_cash_usd": 0.0,
+        "cost_paid_equiv_usd": 0.0219,
+        "deterministic_checks": {
+          "not_in_corpus_exact": "5/5",
+          "not_in_corpus_rate": 1.0,
+          "in_corpus_numeric_match": "19/25",
+          "in_corpus_numeric_rate": 0.76,
+          "in_corpus_gold_page_cited": "14/25",
+          "overall_strict_deterministic": "18/30",
+          "overall_strict_rate": 0.6,
+          "citation_page_precision": 0.5667,
+          "citation_quote_grounded": 0.6667,
+          "citations_total": 30
+        }
+      },
+      "S-K": {
+        "calls": 22,
+        "evaluated_r1_questions": 22,
+        "complete_30q": false,
+        "first_try_parse_rate": 1.0,
+        "parse_rate_after_retries": 1.0,
+        "latency_s": {
+          "median": 1.989,
+          "p95": 3.756
+        },
+        "tokens_per_call": {
+          "prompt": 2865.9,
+          "completion": 451.8
+        },
+        "cost_cash_usd": 0.0,
+        "cost_paid_equiv_usd": 0.0154,
+        "deterministic_checks": {
+          "not_in_corpus_exact": "3/3",
+          "not_in_corpus_rate": 1.0,
+          "in_corpus_numeric_match": "19/19",
+          "in_corpus_numeric_rate": 1.0,
+          "in_corpus_gold_page_cited": "11/19",
+          "overall_strict_deterministic": "14/22",
+          "overall_strict_rate": 0.6364,
+          "citation_page_precision": 0.5172,
+          "citation_quote_grounded": 0.7241,
+          "citations_total": 29
+        }
+      }
+    },
+    "ollama:qwen3:8b": {
+      "S-E": {
+        "calls": 30,
+        "evaluated_r1_questions": 30,
+        "complete_30q": true,
+        "first_try_parse_rate": 0.9333,
+        "parse_rate_after_retries": 0.9333,
+        "latency_s": {
+          "median": 52.868,
+          "p95": 98.905
+        },
+        "tokens_per_call": {
+          "prompt": 4008.7,
+          "completion": 319.7
+        },
+        "cost_cash_usd": 0.0,
+        "cost_paid_equiv_usd": 0.0,
+        "deterministic_checks": {
+          "not_in_corpus_exact": "5/5",
+          "not_in_corpus_rate": 1.0,
+          "in_corpus_numeric_match": "14/25",
+          "in_corpus_numeric_rate": 0.56,
+          "in_corpus_gold_page_cited": "10/25",
+          "overall_strict_deterministic": "12/30",
+          "overall_strict_rate": 0.4,
+          "citation_page_precision": 0.4643,
+          "citation_quote_grounded": 0.5714,
+          "citations_total": 28
+        }
+      },
+      "S-H": {
+        "calls": 30,
+        "evaluated_r1_questions": 30,
+        "complete_30q": true,
+        "first_try_parse_rate": 1.0,
+        "parse_rate_after_retries": 1.0,
+        "latency_s": {
+          "median": 56.227,
+          "p95": 79.684
+        },
+        "tokens_per_call": {
+          "prompt": 3378.6,
+          "completion": 225.6
+        },
+        "cost_cash_usd": 0.0,
+        "cost_paid_equiv_usd": 0.0,
+        "deterministic_checks": {
+          "not_in_corpus_exact": "3/5",
+          "not_in_corpus_rate": 0.6,
+          "in_corpus_numeric_match": "18/25",
+          "in_corpus_numeric_rate": 0.72,
+          "in_corpus_gold_page_cited": "12/25",
+          "overall_strict_deterministic": "14/30",
+          "overall_strict_rate": 0.4667,
+          "citation_page_precision": 0.4286,
+          "citation_quote_grounded": 0.5714,
+          "citations_total": 35
+        }
+      },
+      "S-K": {
+        "calls": 30,
+        "evaluated_r1_questions": 30,
+        "complete_30q": true,
+        "first_try_parse_rate": 0.9667,
+        "parse_rate_after_retries": 0.9667,
+        "latency_s": {
+          "median": 55.362,
+          "p95": 79.273
+        },
+        "tokens_per_call": {
+          "prompt": 3588.3,
+          "completion": 296.7
+        },
+        "cost_cash_usd": 0.0,
+        "cost_paid_equiv_usd": 0.0,
+        "deterministic_checks": {
+          "not_in_corpus_exact": "3/5",
+          "not_in_corpus_rate": 0.6,
+          "in_corpus_numeric_match": "19/25",
+          "in_corpus_numeric_rate": 0.76,
+          "in_corpus_gold_page_cited": "15/25",
+          "overall_strict_deterministic": "14/30",
+          "overall_strict_rate": 0.4667,
+          "citation_page_precision": 0.4722,
+          "citation_quote_grounded": 0.6944,
+          "citations_total": 36
+        }
+      }
+    }
+  },
+  "mcnemar_pairwise": {
+    "openai/gpt-oss-120b(S-H)_vs_qwen3:8b(S-H)": {
+      "b01": 4,
+      "b10": 0,
+      "p_value": 0.125
+    },
+    "qwen3:8b(S-E)_vs_qwen3:8b(S-H)": {
+      "b01": 2,
+      "b10": 4,
+      "p_value": 0.6875
+    },
+    "qwen3:8b(S-E)_vs_qwen3:8b(S-K)": {
+      "b01": 2,
+      "b10": 4,
+      "p_value": 0.6875
+    },
+    "qwen3:8b(S-H)_vs_qwen3:8b(S-K)": {
+      "b01": 2,
+      "b10": 2,
+      "p_value": 1.0
+    }
+  },
+  "category_counts": {
+    "lookup": 20,
+    "synthesis": 5,
+    "not_in_corpus": 5
+  }
+}

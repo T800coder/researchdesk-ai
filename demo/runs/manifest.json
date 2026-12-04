@@ -1,0 +1,22 @@
+{
+  "run_at_utc": "2026-12-03T08:03:40+00:00",
+  "git_commit": "43ec2486263026848894260cf0e40ae0a5120464-dirty",
+  "mode": "filings_only_demo",
+  "llm_model": "openai/gpt-oss-120b",
+  "news_included": false,
+  "demo_inputs_sha256": "ac3ad02794fd600c57b51b2c8080a18862d6e5151c5c1371e0d9aa6f48d6c378",
+  "runs": {
+    "INFY": {
+      "core_call": "HOLD",
+      "final_call": "HOLD",
+      "gate2_passed": true,
+      "ledger_entries": 39
+    },
+    "HDFCBANK": {
+      "core_call": "SELL",
+      "final_call": "SELL",
+      "gate2_passed": true,
+      "ledger_entries": 60
+    }
+  }
+}

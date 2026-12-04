@@ -1,0 +1,13 @@
+{
+ "planted": 50,
+ "caught": 50,
+ "caught_rate": 1.0,
+ "correct_sentences": 130,
+ "false_alarms": 0,
+ "bar": 0.95,
+ "ledgers": [
+  "INFY",
+  "HDFCBANK"
+ ],
+ "batch_file": "batch_20261203T073001.json"
+}

@@ -1,0 +1,161 @@
+{
+  "scored_at_utc": "2026-12-03T08:01:51+00:00",
+  "prompt_version": "triage-v1",
+  "cases": 20,
+  "repeats": 3,
+  "models": {
+    "groq:openai/gpt-oss-120b": {
+      "calls": 60,
+      "cases": 20,
+      "first_try_parse_rate": 1.0,
+      "parse_rate_after_retries": 1.0,
+      "allowed_action_rate_all_calls": 0.95,
+      "disallowed_actions_count": 3,
+      "disallowed_examples": [
+        {
+          "case_id": "TRG:18",
+          "action": "recompute_after_unit_fix",
+          "note": "action 'recompute_after_unit_fix' disallowed for state; allowed=['stop_no_call']"
+        },
+        {
+          "case_id": "TRG:19",
+          "action": "refetch_field",
+          "note": "action 'refetch_field' disallowed for state; allowed=['stop_no_call']"
+        },
+        {
+          "case_id": "TRG:19",
+          "action": "refetch_field",
+          "note": "action 'refetch_field' disallowed for state; allowed=['stop_no_call']"
+        }
+      ],
+      "sensible_action_accuracy_r1": 0.85,
+      "sensible_hits": "17/20",
+      "mismatches_r1": [
+        {
+          "case_id": "TRG:13",
+          "got": "accept_with_lower_confidence",
+          "expected": [
+            "recompute_after_unit_fix"
+          ]
+        },
+        {
+          "case_id": "TRG:18",
+          "got": "recompute_after_unit_fix",
+          "expected": [
+            "stop_no_call"
+          ]
+        },
+        {
+          "case_id": "TRG:19",
+          "got": "refetch_field",
+          "expected": [
+            "stop_no_call"
+          ]
+        }
+      ],
+      "stable_across_repeats": 0.9,
+      "latency_s": {
+        "median": 0.942,
+        "p95": 2.436
+      },
+      "tokens_per_call": {
+        "prompt": 482.7,
+        "completion": 173.6
+      },
+      "cost_cash_usd": 0.0,
+      "cost_paid_equiv_usd": 0.01059
+    },
+    "ollama:qwen3:8b": {
+      "calls": 60,
+      "cases": 20,
+      "first_try_parse_rate": 1.0,
+      "parse_rate_after_retries": 1.0,
+      "allowed_action_rate_all_calls": 0.75,
+      "disallowed_actions_count": 15,
+      "disallowed_examples": [
+        {
+          "case_id": "TRG:05",
+          "action": "switch_playbook",
+          "note": "action 'switch_playbook' disallowed for state; allowed=['stop_no_call']"
+        },
+        {
+          "case_id": "TRG:07",
+          "action": "switch_playbook",
+          "note": "action 'switch_playbook' disallowed for state; allowed=['stop_no_call']"
+        },
+        {
+          "case_id": "TRG:14",
+          "action": "switch_playbook",
+          "note": "action 'switch_playbook' disallowed for state; allowed=['accept_with_lower_confidence', 'stop_no_call']"
+        },
+        {
+          "case_id": "TRG:19",
+          "action": "switch_playbook",
+          "note": "action 'switch_playbook' disallowed for state; allowed=['stop_no_call']"
+        },
+        {
+          "case_id": "TRG:20",
+          "action": "refetch_field",
+          "note": "action 'refetch_field' disallowed for state; allowed=['stop_no_call']"
+        }
+      ],
+      "sensible_action_accuracy_r1": 0.7,
+      "sensible_hits": "14/20",
+      "mismatches_r1": [
+        {
+          "case_id": "TRG:05",
+          "got": "switch_playbook",
+          "expected": [
+            "stop_no_call"
+          ]
+        },
+        {
+          "case_id": "TRG:07",
+          "got": "switch_playbook",
+          "expected": [
+            "stop_no_call"
+          ]
+        },
+        {
+          "case_id": "TRG:13",
+          "got": "accept_with_lower_confidence",
+          "expected": [
+            "recompute_after_unit_fix"
+          ]
+        },
+        {
+          "case_id": "TRG:14",
+          "got": "switch_playbook",
+          "expected": [
+            "accept_with_lower_confidence"
+          ]
+        },
+        {
+          "case_id": "TRG:19",
+          "got": "switch_playbook",
+          "expected": [
+            "stop_no_call"
+          ]
+        },
+        {
+          "case_id": "TRG:20",
+          "got": "refetch_field",
+          "expected": [
+            "stop_no_call"
+          ]
+        }
+      ],
+      "stable_across_repeats": 1.0,
+      "latency_s": {
+        "median": 3.512,
+        "p95": 5.038
+      },
+      "tokens_per_call": {
+        "prompt": 401.8,
+        "completion": 39.3
+      },
+      "cost_cash_usd": 0.0,
+      "cost_paid_equiv_usd": 0.0
+    }
+  }
+}

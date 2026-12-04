@@ -1,0 +1,17 @@
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: LTIM.NS"}}}
+$LTIM.NS: No data found, symbol may be delisted
+INFY.NS      rows  2471  price ccy INR  statements ccy USD
+TCS.NS       rows  2471  price ccy INR  statements ccy INR
+HCLTECH.NS   rows  2471  price ccy INR  statements ccy USD
+WIPRO.NS     rows  2471  price ccy INR  statements ccy INR
+TECHM.NS     rows  2471  price ccy INR  statements ccy INR
+LTM.NS       rows  2471  price ccy INR  statements ccy INR
+HDFCBANK.NS  rows  2471  price ccy INR  statements ccy INR
+ICICIBANK.NS rows  2471  price ccy INR  statements ccy INR
+KOTAKBANK.NS rows  2471  price ccy INR  statements ccy INR
+AXISBANK.NS  rows  2471  price ccy INR  statements ccy INR
+INDUSINDBK.NS rows  2471  price ccy INR  statements ccy INR
+SBIN.NS      rows  2471  price ccy INR  statements ccy INR
+^NSEI        rows  2466  price ccy INR  statements ccy None
+LTIM.NS      FAILED: empty price history
+saved to data/raw/yahoo/20261130T071903Z

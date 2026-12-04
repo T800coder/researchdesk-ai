@@ -1,0 +1,800 @@
+{
+  "set": "headline_set_v1",
+  "built_at_utc": "2026-11-29T14:18:26+00:00",
+  "code_version": "2.0.0.dev0",
+  "rules": {
+    "window_days": 365,
+    "per_company": 10,
+    "seed": 20261129,
+    "relevance_filter": "none",
+    "dedupe": "normalised title, earliest kept"
+  },
+  "jsonl_sha256": "a1406bd603a7554a17b6179014fe6973e1abb61b458ea2e7de74addff134b628",
+  "raw_feeds_sha256": {
+    "20261129T141826Z/INFY.xml": "10cc1922a34dde6461aedbbfe54cb3dc28f16ad049f47eb091dd7f30c2afce14",
+    "20261129T141826Z/TCS.xml": "a6b01b6aa68897076674a70d406aa92579c7fe61a62307db9533b7d1b1e0f604",
+    "20261129T141826Z/HDFCBANK.xml": "04445ae921ce8dd9f48ea97fbe7c29c2a585fb39fe1e1153195ca9075e40193c",
+    "20261129T141826Z/ICICIBANK.xml": "d4dd19f94e680f26fffad91e8f653dcfe115f34abc0ef8903c55d5ab356b4d5a",
+    "20261129T141826Z/RELIANCE.xml": "36924388c71bd92f799d4c46d01e07a1ec54336567bca260880e76b931c18279",
+    "20261129T141826Z/ITC.xml": "5bfad2e9de115be8b9826e34d2d980ea2ed1b55f46eddf81ded2313e1d2b675c",
+    "20261129T141826Z/SUNPHARMA.xml": "42c6ca83f619db1ee67a3749b577a2d389996dad99a2aba4035fd64c6cc6a415",
+    "20261129T141826Z/BAJFINANCE.xml": "ffe4a0e3ba479f2c1709efaf79b34cc5638b0a26c2591dee98608b9da59236b0",
+    "20261129T141826Z/MARUTI.xml": "abf3d30b3323a85abd76da033a37ad6ce8efae4659bf9ba531a89cd90a3ace05",
+    "20261129T141826Z/LT.xml": "c94b3c52267a0fcf9e1a145e4d24075cb7bb347d5f28000b6e3b465f43a688a8"
+  },
+  "per_company": {
+    "INFY": {
+      "query": "Infosys",
+      "in_feed": 76,
+      "in_window": 71,
+      "after_dedupe": 71,
+      "sampled": 10
+    },
+    "TCS": {
+      "query": "Tata Consultancy Services",
+      "in_feed": 100,
+      "in_window": 100,
+      "after_dedupe": 99,
+      "sampled": 10
+    },
+    "HDFCBANK": {
+      "query": "HDFC Bank",
+      "in_feed": 100,
+      "in_window": 95,
+      "after_dedupe": 95,
+      "sampled": 10
+    },
+    "ICICIBANK": {
+      "query": "ICICI Bank",
+      "in_feed": 75,
+      "in_window": 67,
+      "after_dedupe": 66,
+      "sampled": 10
+    },
+    "RELIANCE": {
+      "query": "Reliance Industries",
+      "in_feed": 50,
+      "in_window": 44,
+      "after_dedupe": 44,
+      "sampled": 10
+    },
+    "ITC": {
+      "query": "ITC Limited",
+      "in_feed": 47,
+      "in_window": 37,
+      "after_dedupe": 37,
+      "sampled": 10
+    },
+    "SUNPHARMA": {
+      "query": "Sun Pharma",
+      "in_feed": 47,
+      "in_window": 42,
+      "after_dedupe": 42,
+      "sampled": 10
+    },
+    "BAJFINANCE": {
+      "query": "Bajaj Finance",
+      "in_feed": 42,
+      "in_window": 31,
+      "after_dedupe": 31,
+      "sampled": 10
+    },
+    "MARUTI": {
+      "query": "Maruti Suzuki",
+      "in_feed": 100,
+      "in_window": 84,
+      "after_dedupe": 84,
+      "sampled": 10
+    },
+    "LT": {
+      "query": "Larsen & Toubro",
+      "in_feed": 100,
+      "in_window": 100,
+      "after_dedupe": 99,
+      "sampled": 10
+    }
+  },
+  "total": 100,
+  "items": [
+    {
+      "id": "N:INFY:2026-06-03:1",
+      "ticker": "INFY",
+      "published": "2026-06-03T07:00:00+00:00",
+      "source": "Microsoft Source",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOG4zc2VVWGtUTllEdVFnd1BLVm9aRFlkM3EtU2dWQ2hMcTdqYUtIREFvdnZ1b2tTdEQxbkI0NmVfNmptNmEtanZqUmRkYTd3bGxRMkYyVHZmMjdkMzBRRGRqX2RGVUwxbmw2cGd1Q0NFMks3cWFqM0hiZXNiWTVlQXN5bW9YcXcwN2pBeUlLeG5uTFNiR19KUjVjWGVPanNDZlpvNnNSNWVwdGJMeHgyTWJVSGlucUlsUHZvdXQyRXQtRVE?oc=5"
+    },
+    {
+      "id": "N:INFY:2026-10-10:1",
+      "ticker": "INFY",
+      "published": "2026-10-10T07:00:00+00:00",
+      "source": "The Ken",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM3YzWEdWdm5YWXJtb2ROYWtTaUg5b2VPRTRsT3FJQTB1Qm1HV1RtOXA5WEJrb0FXaHVLZUhaM1dwVlkwV19ncy1JOURDVXYxYU5pZVFKclc0blRTRVBNQ2dYcWFFQlZZamR3dGxLd1dSZnlLUmtRUjNvaEVwaFJUVGtBeW9FaHNfWGlZXw?oc=5"
+    },
+    {
+      "id": "N:INFY:2026-11-23:1",
+      "ticker": "INFY",
+      "published": "2026-11-23T10:30:00+00:00",
+      "source": "MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNmcxbFNNQjB4Z3g1cWtvd2dxaEIxYWlSajRnM2RKdWl2aWZYMmRhZkpaaGRNWnpSQnpnTGh0bnNKWHFndENwU1NCME9uVDd4aGhJX25PQXllOWZ6MkRZX3lJQ2k4M2RMNHRKeHFJZWkyWmlSWWZ3dTJaYktvZTFSTlU1UUlZeXJLMTE4TVgySldxTHRsYTZaV1IzNlFWTjdzbjB0cGF3?oc=5"
+    },
+    {
+      "id": "N:INFY:2026-11-24:1",
+      "ticker": "INFY",
+      "published": "2026-11-24T22:16:54+00:00",
+      "source": "TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc2pWdmQ1NGFpeWVSYVREMjhKeUxBUmtzVVRRNk9mQzctckNtWTBkTTRlRl9KTWpaNjN3UjFjdWRUY0I0TFdZN1NuY0NzUUdlMVo3SVZCQnVvTjg1ek1HckFsUzVKaWVWNVpBU1dZeHNFdUVEa1lnVkItWEgzeE0taGw5MldSTzVUREM3N3lIOHF2T0tHNm82QnNERlBBdw?oc=5"
+    },
+    {
+      "id": "N:INFY:2026-11-26:1",
+      "ticker": "INFY",
+      "published": "2026-11-26T05:12:42+00:00",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbkt0VkNJRGdpaFhtS0xxYkplS080cnZZZkpBS05KckkzREJGTTV0QUR2R2ZzLUxoMVVTNWo1c3k5YkozaEdKbDRQM1NOMHBuZlBFcnVscWphVTl5Q2Y0M0pmMUdXR3B2WTkzLTNIcVB1dXhWUjJDc1ZQM0hUVkdCVzJhekw4ZEo4MVJ2YkFwU1RiRU1vTHhvNGVDSlQtdGM5NUREUHBoX2dORkEtd1Rtak5HQ0VLTUZMaVRRQmhIbWVBd2FTRG92Ul9tUjNYTVdlOXNwWnpBdTdObE1iamVieHk5Q2NnZGJXNjM1VjdGTGdNbDc3Q0FXX2pfa3VkU2VzdkdEVGVPb3dIQXgz0gGSAkFVX3lxTFA5S2VHS1ZQU0laTWpaM21wanpYYmREZmR1Z1BQUkdCQmxSeUNOTlFwajB4cmxJTl9ONGd6VVczZmhtck1SWnpkTlRPdHlnQklraUl6c1RKOWlMWmJXa08zeXVndWg4NlZqMk01TW1QLWhjM3QzSkl2QlRCMnFRRnd6a0ZJWlBzRHhuenJlY2RJTVZuTVJtZWk0ZExaY2x3MjZkbDBwUkVpTmJiaVRUbEFhOEpzbDRqdnJnQ3NVVDZSR2s1SFdad3JGNERoeTU1bEZ4bmxjX3k2R3BJQldMTklSWEhZbnN5cFFFOTlPMVQ0bXZobHhFRFdnaXVJa05uVVY1QXc4RkJqNnZQSHoxM0pBT0E?oc=5"
+    },
+    {
+      "id": "N:INFY:2026-11-26:2",
+      "ticker": "INFY",
+      "published": "2026-11-26T06:49:00+00:00",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OeGI0d1hNTHVDRnBJcFFtSVkwYm5BcHFFVXE5Q1FnbXdwWk03NjNnd01nRmNBdnEwcjUzbF9qNGFCbDRBQjh2UUx3RnVpU2l6TTdnRllkWFMxXzNzbC1RUGMydWFHRDQ?oc=5"
+    },
+    {
+      "id": "N:INFY:2026-11-26:3",
+      "ticker": "INFY",
+      "published": "2026-11-26T07:37:30+00:00",
+      "source": "MarketBeat",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT2lvQzE2b25pbEcxbDNSQnhlVkIzYUdpX1VXcnFJMkEybkJuZFVPRFVhWUppay1lMXNaV0x2Z0Uwa3lWb2NnUlNCRC1sUlJKVGI1Szh5MFdCZWJVSUtpa2NqZUpzelMwaV8tazVfQkwxUDhPVnVxU0hzWlJ2aHJ5czJpZktrLW9yOXZXU2FrbzRuMWphQ3YzYlFIdWttNGNFRmJLMS1ubTYxdHhIRkgxUGJkQ28wQ1M1NUJ2SzQycG5Tdw?oc=5"
+    },
+    {
+      "id": "N:INFY:2026-11-27:1",
+      "ticker": "INFY",
+      "published": "2026-11-27T09:17:08+00:00",
+      "source": "Firstpost",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVFURXpQQ2s5TC1tWUZnUDJiaUtSU3BmelpWd2Z3eENNLUlUUElCbGI1UnNDc0Ita3d1LUFvejBRaXJNR1drZW51NkJ0bjdiZ0xBSlRITEpzV0RLOVlTckdxT0VPQ1kxMGRnX1VMX0l0NURhdk1wR1BweHM4VkdIbFZfQndzUnlQaERYVF9qUG5wQkloRzJtaVlvcTFaUlVaU2tCNlBDdF9KNnBnc1licUFVVdIBuAFBVV95cUxOeUM3RHZPdHVZalR6T2RRZFR4ZFBqcXc0LS1TQjNhcU5qSTVKMVlOSVZ6X3B3cmlNTGxYbm5wV0tyM0tBSjNhVFV4NURReXczRzFianowQ09zLWNWNmNqOWx0UmFDSjVfMV9ZSzVBTGR1MEdjX2lhQ1hoTlJiYWJudUw4LXpPYjROR194dUVNQkMwQUhfTlUycjFxU1ZxSWxsSkluQWdKXzVtcGhzc0lyV2pLWExxYW15?oc=5"
+    },
+    {
+      "id": "N:INFY:2026-11-27:2",
+      "ticker": "INFY",
+      "published": "2026-11-27T10:24:00+00:00",
+      "source": "Times Now",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbFZSWktIdkZJZzdTN1JBa2dka3M0ZURfOE9aZHdwS1JUSlRZclRuV005bW9BZEpfZTE0NEl3MWQ0b0tGeDJGUWlyTGp2ZlNoQi1LaEJEVjd1M3VEX3VvR2VVSlJqNld2b1BxX2RIMFdNTENfcXVfU2otOEI1QUc4S2xiNF82bVF2ZnhqVGNnX3VYcVQzN3ROVUlkWW5XTnkwd3IwWW9SbGFFUW5rRFBEajFjOEUzZk5PR2tGMkV0RGZVVjZ2dVY5YUZKRWI5WUt2cV9MaDB3Qk5ibnlZS3p6bUZackRSWmZzS1RBOdIB8gFBVV95cUxNRzdiTmVjQ0ZiSENral9hWHFQOWl4ODdmQUxzUFJxWHhSREtyVVIxbzJBOXdOLXJkZzU1Ykltc2FIOGpjLXhXZE4zSnEzSjhxSEszUXhBYlAxNnlfbmprMTVhZ25fN3NMYlJTeDRVWDJSczV3aEhkalRleld1YS1NTFBiZXd0MG9ZN05HUTZuSzNPcXdZTDBwT2FVS1Z0RGVOSmpTOGFZTFBUZ1U0OS1LTkRXYVdhcmxyaU9pTGpHOXMyWV80RFlTZDAxSTZfQjRENFpKZHVWQlRncDFpQi14OHE5c2ZvQWRzelNsZDhkcnBKZw?oc=5"
+    },
+    {
+      "id": "N:INFY:2026-11-28:1",
+      "ticker": "INFY",
+      "published": "2026-11-28T18:26:22+00:00",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTGZ0RUJhYW1tbUxoejh3VnNQRlFlOWJqUUVCdTZqUUh5cFFSdGNuR2g0dUFxcElfV3JKaS1YN1R2TXBmdFhld2trdnRacVI1RnM3cnVPVmRoWkdEbldtU3RVbVFtZVRRQUlUX25YcmN4TE54cGNCZVV3T1ZaZlpOZlZRdTZYbTdKc0ttZXpqaS1renpIRllSYTd5NEpkaXc1MS1XOUM4TjNoWGpBV2VxMUN2dUhtSG1waHlWMHRBcTdPU0NJYXFOWWtvcFEyM0RRVHlIS1htMkNFZXBMdzJUdGRNUm9zUGJHZ3pGNnBOMWRJRW5QZXhMNDlyVy3SAYICQVVfeXFMTUhMMUVJY0pPZkcxZjMxZkJnZDhWOXdFOUlRZGZmR0xNVHpjcjA4R0NzeDJkemlUY2pFc0ZSRGRZRUdCemNwMnlwd0VscXB3SmpYVHZwRlpnV2pDWS1lVGdaWkFKaWVPSmFibi1YbnRCUmFYblBtTnNwcTRQVC1GWWpHMlRzSWNOZnVFNUFaem9LZmp1cEl2SHlSWXQweHpSanJNUTY0dklzUmp5ejdmUTQzUk5Oa0RMYmlEcGRRbGtEUHRMZWZra1NEN2lqMXk1Nm1Nak82V0NtYkZoNWVIVnlRdlVuZ25nR0JfMFBSME01dUZTYkVtOW5kX2Jld1Y1MndR?oc=5"
+    },
+    {
+      "id": "N:TCS:2026-07-12:1",
+      "ticker": "TCS",
+      "published": "2026-07-12T07:00:00+00:00",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNc2VHRWtoZGUtdzdWVE4wTEd0Yklyb2J5NFdINUlabTQwSk1sOVBJaWxVSFFjSHMtblNRZUllMVlRTUxmMFdKa1hCYlpWT2hxNzlDSmltcUVLSHc2b2NXQzRiY2pXa2Z3RllBTjhvZHJETjk2VFMzZnRjUFJabXc0ZkFMM2hwYXZKSjZVWDBiODhSYy1sWnVRU09zSDNJclB4Y0VUOUNqUHp6aGJfQmMxLVd0UHJld0VDeVBIQUlVVFJvZ0YwWUpsNzVSZktvM3ZBRmgwXzJ4UDZTejFxZ19qRE9vSWw5b1kwcEpn0gHyAUFVX3lxTE4yeUc1QklUWDljT3UxcEVSVjg3TW1aM0dZNDJrUmtMOGhRTkdoaE5IemoxM05aWVM4YkdFUXJsSW91dnJRRzBZTHpsLUZxZi14eW1tSVo3cG9ZdkE4cHFsS3A3azNQeFBnWFlWRkJvVGNjTzJrSFdpbjdudUhFN3lrR0R2V0JRckZXcmJmMzVmVU1GN1BSYjVDejhsdFFKOFZ2VG45bUhKaG5Cb1lYdTBEckQweXRVN2Z3YkhKRFBtYTMzeW10S3Q0Rmx0VWZKOWZyWTVEZ2lfeFQ0X1RWcV9CRFRGSHRHb2NsdVBEY1M1ZUpR?oc=5"
+    },
+    {
+      "id": "N:TCS:2026-07-27:1",
+      "ticker": "TCS",
+      "published": "2026-07-27T07:00:00+00:00",
+      "source": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORWMxODBudEpLVzc1cWpVRkgzVEZOLTJNZWxWRlozemxZbmtjeTdaRUtuRHNnLW16dXVYaHN0SlRVSTZIRXVPQVZPcVhpMHd2d2hvQ2EzQzBsX0RHN0tCYVRyMnBBblVmTlJXZGF2OHJEOVg5MHJaNlZhd2tha3ZBMnlkaHFoLU14eU53SlVNNnFHOGVGTThKdjJCaC1vSzlnWFRFQVFRYThTRDhyQlV5d3lhZjREU3prelM0U2pGMVdNaUtadzFZdXVzZFpvRnRfb3dlc05GNHRnUknSAeABQVVfeXFMTjdMRk9FY0xJQkQ0NFBmZk1DSk1Ma1BwdlNDTmpfdVQ5R2ljb2RHTzVxQWc4M2VPSnRoVWd3cGoxTDJKeTYzcEpoTzg3ZE1BbE90SE93QS1UUEJzMUpDT21EOGFRbzFhbWdpZjQ0WXJ2cFZ1SWV2N1Nlb0NVa1JYYmtIVGlTcHM0R3pBVGlybXFwMElDTk11dWJBcWp0ZWJHNWZhNXpqYk51QU5FVWZOVWdabjctVzVtclAwbUZ6VEFrTG51V0xfM2RSSURFa3A0QjN6RXRaU1pKYWtMYzZ1TGU?oc=5"
+    },
+    {
+      "id": "N:TCS:2026-09-01:1",
+      "ticker": "TCS",
+      "published": "2026-09-01T07:00:00+00:00",
+      "source": "Breakingviews",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOGFrelVSYlFRUmI2cXl2bm5xOHVlc3hLY0hpdkRub0doRnFBcTBWZUZ0UEZVSnZCR2h6VldkTkV3R3ltQ18wNGhjWndIZVlyVV83WktRbjd1b2FRTFM4QkJaZFB1blpYT0ZhOTViTnNqNzAyNXVuUHpqZjQ5MmUyam84TzdRRVJKM3hZbEx6N0tpRThyMDE0OXpmcFVudzZRUC1kV1U2eUR3NFUxSlZjU1NB?oc=5"
+    },
+    {
+      "id": "N:TCS:2026-10-07:1",
+      "ticker": "TCS",
+      "published": "2026-10-07T07:00:00+00:00",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdkgyVm5WM01URzdZSnhqWjN5QndwY3dybnZmNDlYU0JuMmI0NkFlSUludmJqX0MtQ0YzZFFlbElWMzV5VjdZVFFDWXI3X2JKY2g2Q3o3RGpNbzFuS2k0c1dmTHZDVXhrNVFCSjRIWkpQbkpfTDdRb21rOElnUnphX19YWEhnX0k5TjA5MkNUVjkwR1AtV3JaN2tPQWROZ0NHNmJsMkUxdklUaEhwTzBEMmFDNi1QQUljbTlndm5ydHh6SHZDQXExUUprcElLSjEzc0hMaFFPU1l3T1dLY2tkTi1sT19IYmPSAe4BQVVfeXFMTkNxcS15RElqUno3WW12dzdYNGVPdmJ2bmlHYThIZVlXb3pYNmsyMGVCSWpuQ2N1b0tMZkZRb0ZLbldLZ3g3WFYxeExFYmtwSnE2U2E3VDNjeWcyNWFJa0tjOV9LbFFmMFJhUGhpX2pUdWxrR3Y2V0NhaGRMTG9lb1E1c0RpNzRzMHZPa05yb3Q0RmhNOHFQbmtfT1hoME1rQ09zRGhTWWhaX3dJU3c1bWVwQjFGNVNBTDBmNW5KZmlqN2pCNldkZXZnUV9KS2pra09MZkU3UldNNEZqcUdIQmlNSGtlUGJfQXUtOEtHdw?oc=5"
+    },
+    {
+      "id": "N:TCS:2026-10-08:1",
+      "ticker": "TCS",
+      "published": "2026-10-08T07:00:00+00:00",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeHhZUDZNNHhRVHdYdGhNYXJ4TTMtUnRMcEhlV19Cay00eHB0ay0xUVRmTHdhblktTm1OM3FIYVY4Z2lOUkl1Q3NIdVUyTHE2dHVhaVd5U3FINHA0RUxldGZWYWJ2U0pEc0hhTUREdEdIM2xoeXVlejNaaUY5Skp4V28xRXZtVFhDWWNUWkhzMTRZZkFzeG9MOG4zaXlKcl9Wa1g4bjhwRmc1VjVzVGh5Y2RPV1FsTVBVMHRrcHkxWU1TYlNQRXlMbnpn?oc=5"
+    },
+    {
+      "id": "N:TCS:2026-10-09:1",
+      "ticker": "TCS",
+      "published": "2026-10-09T07:00:00+00:00",
+      "source": "India News Network",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORkZuRDJ2VHZEUDhzZ1BUYl9BZWgtYmN0dVpNa2t1MHU2ZkJLYTB0MEQ4U2NaeEJpYjJUcnd0T3VTZWU1Z3BkMHA5SVhJd0k4dXRjLXhwSUJCV1NYcU9yT25WcjNyNHZGdUtTbW9vWWNEeFBscW5BZEp6YXo4MUxpV28yY1JkSzFqN3JVMVNsb3lBYXU1YlBUNUhKeDdSbVVnMjlsc1ZjYw?oc=5"
+    },
+    {
+      "id": "N:TCS:2026-10-10:1",
+      "ticker": "TCS",
+      "published": "2026-10-10T07:00:00+00:00",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNb0lDZ1B2ajNlRnVRMThLQW9oMUc0S24ydWFFdUhsOFNUc09Ra3NIU2VIbldMam9WV2lXOE5rT3dXOGpLNFpBSVhZSWFzazlVWGdwTHFLb1dyc2xqQ3BBYWw1QnFmdllqLWVvZi1TQmMyb0FxZlJXMVNRZlVzVnBqaXJCeXZwblFTdFk0VnA5LWhaWUZybl9pLU1GMzBTX1NJVG54ZkI1Z1BtMXlVbDk4ZVhwY2huYTBjMzNnNGx3dmpELW9MWnVleG96bzFvVWE4VDJ2cFVjLXNvVXBYNE1ZZFNlZzY2dnFvTVZTVUc4Q09FZFFDaGMwWWo2NVoyeVkw0gGGAkFVX3lxTE9RQkswRTBoaTIxSmlJeWYtVUMtWlVxclYxWXFWUFNhaVpJTnpOTllNcllpTDZ6UEh1ZWZJRXRnRFpCeUd6dGxxU3JhWjhpZThnSEc4dGJXVnlLYWhCZjA0X0ZXYnpEb1VwaURkUllkc1ByQjlyNkJGRTNibS1zZUxpeUdzNmxfelZYQ1ZVcmJIN0NfMm5Pa1dfajV2WHdmOXlKNndvWGNCYXlJNVA1WnB4OUYtQVNxalFORkYyTERjU29ZNE9QaUlZUkxRMjhTVjFLdkVQbllLTmVUeUhIcnFvT0ZnYk1SYlM2U0pXR2tOaDhJbUF6b3VQV2FiaVVReEJaUFVMdFE?oc=5"
+    },
+    {
+      "id": "N:TCS:2026-11-26:1",
+      "ticker": "TCS",
+      "published": "2026-11-26T05:19:17+00:00",
+      "source": "marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVmRTODk0VjZZREJjUGFVM0pkOUktdXJoVEZyMWdrZ1g4bWd0YkZtWWZqaDZXdzNwaHkyWTFoTllnYklnZkx5QVBfT2dMQ0lnQkJ5RHpLZjIyM2hzT2NLSml4WFFybkQ3Ny1ibExLWjdTWjdISUhUcFpsZHhmZ0VLTzlscHBNSk55VFEtZ3Z4NWhWeVM2elgwTlRWQlM4V21QaTQwQm1qOEExNktTUHBGUWhZWnp2TVc2dGZXWDZqUFB0NmJ3OXQxVzc4dWV0cXVmZkVJQm5Bdw?oc=5"
+    },
+    {
+      "id": "N:TCS:2026-11-27:1",
+      "ticker": "TCS",
+      "published": "2026-11-27T10:33:00+00:00",
+      "source": "MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQlR0dzNSd29pblFoeVBSU3MwLTd6Q0JYUVBDWFhFVy0zdjJkYl9GdFFCUHltM3V6QWhpNkFmM3FJVlFONUhndlNyaGFoWUNpSHEwY2N0Y1JMNzdKdTNvZ3Z5Nk1lVEtJMVJUZ0xkeExoajNnTS1TRENYZDNaZlRRZ0RzRmJrRmxzbG5jZ2FFYnRMSzBQMXIwTGVCUzRqaW11QUlLQlY3TVhXeWJfaldUUWFsSHZIZw?oc=5"
+    },
+    {
+      "id": "N:TCS:2026-11-29:1",
+      "ticker": "TCS",
+      "published": "2026-11-29T09:28:39+00:00",
+      "source": "Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUlBHWVN6ZDN3WkNoYTBtYjRfYWZneThOQU53Wm1KTDNENVpSMkMwNzQxREZoeEEzT05jUms4TWpEcXFuSFRuSm90RGRseWRVNGtFbl9tV0syM1FfNzBicmpqeWd5aE5OZDZyNVM1TE1kdGx2ekhrTVUyZ281VTY0N1lzMngxT1E1VVpNaGFUMjhBdkNOMXVEX3JfT1hSSmV1Q203aThJSkU3bkRqOVlkTWJCS2RWMENMdWZ4YThfV0o?oc=5"
+    },
+    {
+      "id": "N:HDFCBANK:2026-03-20:1",
+      "ticker": "HDFCBANK",
+      "published": "2026-03-20T07:00:00+00:00",
+      "source": "ICICI Direct",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZGJ4THJsaF90cWotZVJyc3NGSzU4dmE4UnNFbE5kR3E1ZjdXRnBnVzhCSDhMR3JiWGY2dEVnbGp6SDl4VFJkUW5JLXNGMzhmWkdXNGk1eFpiS1kwdFU2cmRwZVBpY01TTTRFZmxCMFJ6b01pRWU3am1IRFJYOHBMckY4YWJKNVFCRFpicFpDNW5SYm5haEJNaDhkSm5LV2lHWEhVZ0EzV1JreXNSRmNwcFNnNmxGVE1XajF4VFdUTXY?oc=5"
+    },
+    {
+      "id": "N:HDFCBANK:2026-04-18:1",
+      "ticker": "HDFCBANK",
+      "published": "2026-04-18T07:00:00+00:00",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTZtQkdCYnZseC0tZWFZRFhzMTl2d2x2UlJtMWRlQmFsQVVTZzlZMTlXWDlsbnZIUVo1cmROQVZ2RjFEcDhrYzdDdDlnaGIzSndudjNkZ0VScDNKMUh3bjZ6Ni14dkNlMjVFSHBjN3hkQzhkSmw3NmsyeER5X3VjQW1xbnAtckRMcUJWdlAtQ0Q2T3R0NHRLRm9wYVFPUmd0cFQ4S0I2Y2xKZw?oc=5"
+    },
+    {
+      "id": "N:HDFCBANK:2026-10-08:1",
+      "ticker": "HDFCBANK",
+      "published": "2026-10-08T07:00:00+00:00",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNWUyWndSWnFqSkdjSy01akF4cHZlaHNLNVlObk1DVUZva3VZRGZuLVFDbGkweHF2cnZ6aW5QZ2k5UHJjUmZyMW1UUUpWZm9EbUx2TDdNME5rVG9aTmQ5cWhGUm04N2FNVkRJUHJESFdDZlp5ZDBXUk5iLVpPT0I5MldYcHJsSDF3Ymp1eXFtRjdhZ0Y0V2VRT21EVDI4VzFJc2FHdzFQSTRnVmkyRkE4NGNnUHl5ZXlGY3NJc0xfNE0wM0pNMV8wWGtyMWhnc0dwRzRhb9IB2gFBVV95cUxPQTR2T3A2MFVJWGxMaEQ4VXRnbUJGTzUxUHhtaUdaQXA1ZmJNRWpOcFR1SElZNFhacl8yYTVOYU5aM2VlbVY5SW4zSUVsVUJ6VmRSWmxvTnNETnhPOW81LUxTM1k4cExHMUZ6ajdUUVR3NXl6Umw4aU9CeTZMVTFnVE12aXIzTHA0bVRWUW8xVllmMlg5TGk2RkJHaElRV2t6RzZyNTFqY1ZkZF8ycURjcV84QXdwc3A3M1ZBc1dEaVRfOHVnOVQ5Uk5hVHZtdHZEbmFJdy1RNHJXZw?oc=5"
+    },
+    {
+      "id": "N:HDFCBANK:2026-10-17:1",
+      "ticker": "HDFCBANK",
+      "published": "2026-10-17T07:00:00+00:00",
+      "source": "bfsi.economictimes.indiatimes.com",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZWg2Si1NQ1JKeUpodmtXTjZzN285UFNyZFpLTTZIeVBYUFFNbXBmX0ctakRpNk10Y1BMS2JDNGlTMGZWSTVZWjNWUERra19GS3l2UmdwWGQtUEw1aWZLZ3Q5bGR5MkwwRVEwTmljZHo2VTRwX0FSbG9NUGpBc0tCOHRWN0tZeTE2V1FjZ0x5LTQtcHpoQ2V2c0EyUU9zcXBZQm9MZ2Z0NTFaQmFmbVN0U1gtckozaEhtbXhlYmdhVkNpNDhpUEFheFJld0o2c1F5Zm1lVWxLeVNFM0RjbUZtaXhVNW9jU213bE9vano0bURWUGdtLXfSAfsBQVVfeXFMT0RSaUI5VEgwMkRLUzZiV0hEdW5QTVY1aUFhXzI5cXpHV3lDODZVeUZOU3JLM0ZTQzFOSi03MlVybUtUUXBKRkp1Ti1DdTN3Z3hnbm8zSXhJa2hjcHNybjF5aXF5T2NlNlRDQkgzUWxqajc5dERZSGM4NzdBbDh5alpNdFhBMDQxRlRCZnZVdzJnU3NhVGhxZDB0SUFpbzNHT2RhWlRrdFZnSHZvcVFvekNpRzRZY214bjU1RUE5TEhmN0FWck4xa0ZTN09mdkpMLXZxYVBmUHZTM28wUjg4RFJVR1NVR2Y4U0tWLW1MMGJXMlozSFdFVzRHU1k?oc=5"
+    },
+    {
+      "id": "N:HDFCBANK:2026-11-26:1",
+      "ticker": "HDFCBANK",
+      "published": "2026-11-26T07:37:18+00:00",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY1NUMnU4c0hqLVlDODFlbUd3MkdqaEZKN04yLS1rMUVwNWZlLTlFTFkxSTQzRDNxMERGTmxMUVJiZlQxLW5qdGUxcldBcGYwTnhWMkhSZEV2dlpYY2h0cTY5Qk15TGRzaS13eGV1czQzS1hLTF94R24wYjJDNkRwTGJndmRYR0RoUlhwMHRyWkdxZDRLYjIyZkliUE4zVXNJVmppamhZLUt3WUdvMTFhS0w1ZlJfOTE1bDZxSERPNmpSb1ZqaWlPTTZtSGpQeWdn0gHXAUFVX3lxTE5RbnNXWjNKQWFUZ2hrMm9FVWtlUGdqREQ4SUQ3THN5QlUwdnJQVmQ2UGpHVlNzNDdjcHF6TXUzampBNWwxR0R4QjI4YjluTnBhVW9QUUc2U0V4SWd1Y1RTZ0hNRzBSYlh3YmxPWklRaksyd2tNZUR1dkZPUW44Nm4tcWFhWHlhME9iV1VPZ2pvb05LZmJ5azNVQVY0OVY2WEFEYmtmUFk3M2gyU3Q2azgzNGMwWHdNSHdrUmo2VDRTREx5dFIwcXdpNHZpT09aOU5SaTBkRjZn?oc=5"
+    },
+    {
+      "id": "N:HDFCBANK:2026-11-26:2",
+      "ticker": "HDFCBANK",
+      "published": "2026-11-26T08:36:32+00:00",
+      "source": "Bar and Bench",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQR0NmSWk5ZnlaUjllb05xYy05YnRleE5UZWNNTFpZdFllUFZHT0NkY3F6VDlCRVNEWVdzckRncm00Ul9XWXZNTHUyaFhWQkFocG9GTTltQkJzd29wb0hUUk9GbVBSTnF0RkN4cDVCbkNYekRXOEhHbTBPclFiZDAzbVFzV0ZLYkhrT2ZTUmtKVGpCaVAxc2FTbjNBN3VQamZyUXJYand1QmtINGJzczBRM2tiSEhwSFhVMEFoSjVMWmc4Wkp4bEp5TXljbkFMZTZ3VE8wbnA2Y2YyUGhyRTRQWGp6YnRTcERPOUJVWWpXSTdLbVnSAYACQVVfeXFMTmZPTTJSYmNabUdkWjAtZDNGNWhMTXBLUWd0RHBzSnhjWlp0TElmY1dacFNOcHpoT19BOWMwUkVONmQwbFFYNnpsdEloYnpBSThSNl9KUVBOcDhrUF9seVVlb2ZiUTV0M2hMUDlJYU1IckktdGVHaHRjMGFMMjZ4MG9DVVo5eHB4SUZkSHMwS0xnT2QycDFsWmtLbk45bUNKazBPTV9uMnVzYngwV0dhb3U5RU5oaG4yR1g4Nmo0QUduVDhOZUhNcEFwZ1JYaFV1SXR4QXB6OEdTR0twaWhsR0JUS0xjaHp1ZE93b3oweElQWHUtZ2kyTW9hUjI1a3JmcA?oc=5"
+    },
+    {
+      "id": "N:HDFCBANK:2026-11-27:1",
+      "ticker": "HDFCBANK",
+      "published": "2026-11-27T01:51:06+00:00",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOcHp2Z2VsOHRiSFIzYlJ4d2g4RVRpRkFUeHZWNHczSzJIX0M0VWFKM2xldkFKYzAzcDZ2aHNYMEV4NXhUeXBGM2NXYWtBZG1ENFVyQWE5a21wdUI3MUk3ZWUtdzRqcmxiUWVHNHpMMHppZ3MyX0tNc3ZSTGxaYlBKSk0zcW4yZVpKUklVQ2pIcmltYmJma0VrOFlUeFNrdjZsWnR5S3JzdVl4UE1KRFJTVjUtVno4emVXaWhRR3VadFJ0cUh0OUt0UGgtQXVnYm16Wk5iemR3am5janBwWVVJTWtQUjcxUzI2RFNNeHgtYkVMazZYa3VveGN6dzJQSWl30gGGAkFVX3lxTE1PUXcyNU14a0VtYUh3ZjdNNENTS3B1azJNSF82Q1NwSnJSMkthWEdackdYZ0pmRVk5dHFyZVV6WktYdy1QOHF4d19EclU4R0pzbE9kMlJBY2lCVlU5V0JpclNrMFVsT2RIN0hnaGttM0ZYZXBGYVFpY1VMS2tHMHhjVmlDQ1NBbF84OVZXTFFPNWNueXlveHJ6ZFJ1YTlaQU5Zc2VyNmxmVHhFUDhRTG9pY0tFOHFtaVFPV2l6a0hQQzBqU2NhUkNuTm0wdlg1alhpMXJOdmZKS1c1ZkUzUi1uWXROWTUzdFplNkVETUozSWEtS0V3VVRXRDJwWnl4bnk4UlJ6VUE?oc=5"
+    },
+    {
+      "id": "N:HDFCBANK:2026-11-27:2",
+      "ticker": "HDFCBANK",
+      "published": "2026-11-27T05:37:17+00:00",
+      "source": "Business Today",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNG9YWDdaRFJSZUVVMTc1bU01UkdfbDlYVk5yOE5admN6bjFnUkVKV1BCMzdNZ3g0RE1JbXlDcXFtWVpEb1dqbDl5VFUwUzdaMVc5am9weTZtQ1lFNy1VMXNMWGFTbkFDMlpIVE96ZWtDZ0w4QkxVTTZTQnhjQVZnQVdCOEtabjE3SVF4YnBxODh1MnhRUjEteW02VFlXRkowT1hVZmN4a3Ytb212R19SdTVaeGJrTW5VUGUwYUNrZzlaOEVxRERZLUVJX3FKZjBQWHZ1bnFqRjlDdGPSAeABQVVfeXFMTkY4TUN2S2xOa09JdVRYdmltWVR4WWVpclhGZUp1aW51bVU1ZDVhdWpOWjNCbWYyanNWYnpvcHNQUUxYR1VDOEVoeGRnX0pqS2ZfZ25ob3czYURoOUxLY2JHMEpPcTUxWWR0d1BRYmdHbHZSUHBnNG9qdzQ5b0hJbTZNMmhjWE9CazNXSnBXcGJoVFJlOHNLNmlyMVNyMkVJSnRjWGdWdjJUNllGZ1R3cTVoOEc1M0R4enR6eUtzRG5ScTNuTWNBTV9adlJJMWdoWUt0QzdIT2VvZGcxLTMyMzc?oc=5"
+    },
+    {
+      "id": "N:HDFCBANK:2026-11-28:1",
+      "ticker": "HDFCBANK",
+      "published": "2026-11-28T15:53:01+00:00",
+      "source": "tennews.in",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnJqQTBteVVMQWdMelpzODVWUUdPX2hHTS1JYlZHaWNfVmJIeUlRMy1nXy1XSDEwS0ppT2hGZkVPdzFaV3c5U0lCbVM1LUZtZGxTRkthWWZNZjBUc2R3VlNBNnliYWxWeDBObEpCb2JOOUh4TWxlT0tweDV2ZTBhM3B5WlUzUUF5Y0pUb2dMOXkyWWJaSDZTeE1ieC0?oc=5"
+    },
+    {
+      "id": "N:HDFCBANK:2026-11-29:1",
+      "ticker": "HDFCBANK",
+      "published": "2026-11-29T07:23:21+00:00",
+      "source": "Sarkaritel.com",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNENGZG5mLTVnRHlSMU9lb3JuVDdma2gxaVJnYXItTU5fSXVoc1F3SktxLWgwTkdGMGNNa0E5U3hLSTJrT0JsbmdlRUItSEJoRC04MnYtZksxLXRfQ3ZVM19sellIbU5yeW5XTFR4eVN5N2wxd1RpV25WeUVyUTNHU1ZyRQ?oc=5"
+    },
+    {
+      "id": "N:ICICIBANK:2026-04-08:1",
+      "ticker": "ICICIBANK",
+      "published": "2026-04-08T07:00:00+00:00",
+      "source": "S&P Global",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX1oyZXdBeXRFT1JNb3ZZamVzTDViczdhQlU4QXB4R05mNWZaYkRsaTJOWVRwbERqNVBqcTAxRkJuaW5oR2JOX3daaHI0Qi02WTQ1eFFOS0ZXZ2hMMG92VllwSFRaaEZpbVNYWERsQ3d0Y1hqNno5NUxMS2oyMXdEbFgyUEFXTHBpc0cyX0UteVNXWlc3STI0TWN4Sl9zZkV2QUxUWG03SXFyb1NyR2NGbDJkeE5YZF95b2sxMG9qalpfWkdkRkM4VlpXX2h5OEZ5Q3h3bUlHdks2dFV1cWFST05VTkk?oc=5"
+    },
+    {
+      "id": "N:ICICIBANK:2026-10-01:1",
+      "ticker": "ICICIBANK",
+      "published": "2026-10-01T07:00:00+00:00",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbGRGMXQ3QkRReU1WRjhnaGt1SXZKdkF2WFpCVENUNnZFRlg0ZzFvYmNxWU44U2stZWpfd0ZCV1Q4eUVSWjJLcTNadWNuRmU1Z3BtOTU2ZGduRF9DbE5rQXY5NVJuNXdkTFpOdC1qUTFIZ0FaNE1BNGE2MjJpWXUwZTlIMzdXRXFSQUtHVA?oc=5"
+    },
+    {
+      "id": "N:ICICIBANK:2026-11-11:1",
+      "ticker": "ICICIBANK",
+      "published": "2026-11-11T08:00:00+00:00",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQkFBM2pSYjVnc3J3dlZIZm9TYmthZHVybTFFeVV3VkZrblN0c0Rvak1oc2ZVZlNIY3k2NWRmVEJPV01CcUw4X1ZRYVNqdmZ6alN6M1RkS05xaXBPLVh5c19kbHQwRFpET19xQ19iLWEwUUNncHNqbENxdTN3MF9LYnZpUW5aSFFBWi1ZZmN5MzhLdXJmTjRzSy1ua3pWYW9hSW95b2JxdE1OalBZVDlGZ3Flbnk2dE54bFFkT0ZLaE8wUVV5WUVkMHFXSWsxN180VklYczZJNmxNekJlS2M0djRQT2xrMDBUUVpSNnc5cFJWQ09Bd1kw?oc=5"
+    },
+    {
+      "id": "N:ICICIBANK:2026-11-25:1",
+      "ticker": "ICICIBANK",
+      "published": "2026-11-25T05:27:12+00:00",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVl9YMUNxVjV0U3BkWmlzYl92YWNmZUFZQVM5dVhvOXg0R3FrZk1lM2hpX1l5UWtpWmloYXpxQ1dNVkpSQ3h0RUtLb19HenNHNkZ4Z1lFc0s2d0p0TVkwTUtsOG40ME1FV3dLRGRGclMwcU5LdEFESzZFUThxbDJHWTR1MWpIWXBmM3ZPRGVBckZmdFFNNjVkWGN0LWZKNW9LRVp6X1BsU2h3Z001M0RFNXdCbXdiYS00OFRBRXpBS1pWc052TkI5SlNXajFjUWRk0gHWAUFVX3lxTFBMTnBuV0l1eUVJVkhDcldIdmxGRkpxcHpLU3JkTFZoOWV1X3l3aDZ0enpYdUJmM1BOR0dYYnBteTY1UmM2Xy1TQ29OYVRvV19aRFhiQ2FZNnRxNkZKN3ZvZGRRRnd3bkp0RUphN2RSWXROTC1VSy1scFhEcHdLcW5scVh4OE9ZYmk3TElUMVJaamx1SmkySmVablhjOWF3cWJmUDd4T1NsZEFTdUZGRTd3eVRBQkxKMmdPaVdWQ3NLc0FuVWE5dXhPNnJYQVVKT01GX2tqb3c?oc=5"
+    },
+    {
+      "id": "N:ICICIBANK:2026-11-26:1",
+      "ticker": "ICICIBANK",
+      "published": "2026-11-26T20:57:00+00:00",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX203dWxrZzRtNEZVQVFkRUVXMVdIblBYdzRjQmw5em14S3g4MVlqQkZreTRzdUtfR2oxdEplVnQ3dW1WSWl3bjNPeG5EWVhwU3dBanNmT2RReDRoRWZnRkdOamNfdTdDMUJaYmFreW0tUEduS1NmRjFUX1dyelVSbXd5bw?oc=5"
+    },
+    {
+      "id": "N:ICICIBANK:2026-11-27:1",
+      "ticker": "ICICIBANK",
+      "published": "2026-11-27T07:21:01+00:00",
+      "source": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdWhEUzJaWXM0TjVsWFl5YkVwQjZjT1l0d3h3bkZoTFNXd0NjSy0tSWNzZzBINlFEYVctNmd4VjNJa3RBYUVqLU15T21qV09iLVdIZTMxSlQ2ZzBFRk5EV0hUeFQ2TFR2eUh4Tmg5SmhNN0pwSzRzeml0elJmRFhCUi1lR0xFSVdJakhEbUJmY1g2OHkyUDMzSXFMVEZTYWIybVNpbUlVelhkM2FfX1EwcTZ5Y1FlX2lDeHRhdA?oc=5"
+    },
+    {
+      "id": "N:ICICIBANK:2026-11-27:2",
+      "ticker": "ICICIBANK",
+      "published": "2026-11-27T08:59:00+00:00",
+      "source": "PSU Connect",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNW9UZlVyWmpja1hKVDNVYk5Da0J3MDc2QWxjZnNscldVdUFUVmp0VWZTeV9DT2tKYUFkb05SWnN5TnhyNXBEd0hDWjE5b190aUpFazBmdFJnN3ZqZEV5VG1JaXF4aU1vTGRoVUlTYWJJc2stYUxfX09fV0NJR0RxLUYzb1NXSzR1UmFseTJ5aXVROHpvVHkzcjJBMzFOSmlUSEF1WHFOaHNCdw?oc=5"
+    },
+    {
+      "id": "N:ICICIBANK:2026-11-27:3",
+      "ticker": "ICICIBANK",
+      "published": "2026-11-27T21:27:16+00:00",
+      "source": "TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmJsaUpxZWE4dTA1emIyOGxiekdwSEFJODVmZERLVWY0azByYklxV3lqQkxYT0lrOXVxMTJtSzdITXRwSzhxY2tnbER2Y1Q0bXlpaHRvLXZEaTZzZ3oyUE9xNUZKVXdFVmxrMVJZVU85b0RMY2ctaGhXYnA5LUZjT1NlcE5DWXpGeXRCdWxUMklWMThwOFg2S1dXMlRIS1BkTnhrNzRTWVNfVUpWSjV6TQ?oc=5"
+    },
+    {
+      "id": "N:ICICIBANK:2026-11-29:1",
+      "ticker": "ICICIBANK",
+      "published": "2026-11-29T06:59:50+00:00",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORVRMR2Y0WDlCOGhNdS0wOExlYldQekZlaFVJRTFDRnpkTUpqd3F1Sm5kY09raUVfMGZjVVpXRFNzb1BOcU1yQmhtMWxyMHFFYzlFYkhuNjBGeVNEc1JMZ0ZKcFRCS0Jqb0ZTRjBRZ1JIZlpMWG9fM1hXakF0WjN2TUlEdlJ0a2YxSUxNYWdBYkdDdVpDTjJKa1JoalJwZk9oNllRWVFTcUV1QWVHVDdXZ2d5OWZvcTRfazY3WWpiR3lxY19Bbmx3eTE2clRBZUY3NVBFVVpiaTkwZjBrSVF0V2k0SE9jUGpMM0tvNXZkTnVkdWc3em5DTHdB0gH_AUFVX3lxTE9vTDBKaFM2WTVtOXcwaTF0ZUVLWGVzQmFla3BRVzNJZXo3ZWZxYmFvMmVMT1Zwd0JqRXQ2MDk5Q0dyUEtOaldTb1lRbjRVdXVlNXdDamY3N0pqa28yNHY4NGhBWjR0VDJBLWxsYnh5WHYxdHdhUlZZa1hmR2lkNWNSUmdYblRNVlZ6QlRLNEZBdnRqeW4tUTZQZWU3MlMyVFVBZXJuOFd5WUw4ME9rcEhNalNzSmFWTF95V19ZeEc1Sk5PWEhKTXBmQlZ1Y1hveGRSTmdHbndyWmR2T2Yxc2gwRU9oenpSY2J0ZGFaUml3ckFKMDU3YUZZaHNHdmpJZw?oc=5"
+    },
+    {
+      "id": "N:ICICIBANK:2026-11-29:2",
+      "ticker": "ICICIBANK",
+      "published": "2026-11-29T10:07:33+00:00",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNc0VaSGFCWkFCVTBYN3ZsaU40aGJqSmdXRDI1Zy1fb2xLYjg2S3BnWmhHa0ljcVZERF9uV1NneHpfaHhfZmIwbmJqVkNWeHpWbjZrTWNjNUVMVVVBU2pETXJTTGhlckJOWGFtMkdwMWhEeVZVckFja3F5azVGbnRFV1Q4NzFKNW9zOVgyTkdLVWk1YVBhVS1BeG5ORWs1U1ljU2piSVRLR2pRUFZLSFZjX0pCN1NZeFhQaGhHYVJZeENPSDBLQmszUVNWT25lcG9qSV9YeHZRNS1lOGpsMV9ZWDNmS1d1QmZPem11d0FncmhrMWNNVlZRRmZ4N2tnTko0cHpGTUZ3VWdHamPSAZACQVVfeXFMTndRRm1xZjF2czdQVV9ndUxoX1ZVQ1V1RXN3LU8tbUc3b3NrdXF1RHlXUUg3N3VJYW5MUld4ak1YRl9MZEItYmhQMXpqTF9xNEF1Q0hXa3ZjUFhEVVphVU1Jam00RXIyTEdXTkxuRzYyZzkzSk5KRVhNNnI1RUdKOG9KdjAwa21qSWdFLU5lQUtjc3RSOG5SLWxYakZ6ak54bTF3c3JqODZ0amZJUXZ4dXFOaVgzeTYydHkwTGJGQ050a0FISjhNVk9GTGhqNW5XSEpNNGYzRmI1LUROMC1PNGFCU1NoNFNQYWlSUGxsdUhXdGU4VHlDTVdTVmhtZW5xM3RBQVhzaGRHN0ttTDF4S28?oc=5"
+    },
+    {
+      "id": "N:RELIANCE:2025-12-23:1",
+      "ticker": "RELIANCE",
+      "published": "2025-12-23T08:00:00+00:00",
+      "source": "Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT0NUZjZLSkNUbGhsVjZlZUlpcFB3enNwZjdndk0zVE1xek9JTlhWSHNFWnN4UHRTbnU2NVJJRUt0SDNEWkFYV2Nydk5OTUthQklhYTRsbC1uR1JwcHFlbHpyVWlrQ1VpU1VjVnc4MndNbmRzZElKSUNtZFZiSjhJcFZDc21EeXZOT1Zja09xa09rLWJqb0NOLWh6QldwT3FhcU1sSjFJTnQwaWQ2QUllQzQzbnJTbmlVVXc4dkc0ck5rQnZRVnRTSnlfT1FtRG5PTTRkUXFCTVVWejNNS3llUlg3YXhtUkFDX1VV?oc=5"
+    },
+    {
+      "id": "N:RELIANCE:2025-12-29:1",
+      "ticker": "RELIANCE",
+      "published": "2025-12-29T08:00:00+00:00",
+      "source": "Facebook",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWGNXcXd4aG44di1GN3dwWXlIdmFGbmkzMjRPSHN6V2NDN3ZZSnBpSDJGVFNRNmJRckVXZF8wNzVHNEYyVm1EeTBkSEVXZVVoRjRKTF9qTGlzUHZGWk9TQXNOUU85X3RoV0JHTnNGVjI3b2p3LU5HTjlucEpLME5Qbw?oc=5"
+    },
+    {
+      "id": "N:RELIANCE:2026-08-06:1",
+      "ticker": "RELIANCE",
+      "published": "2026-08-06T07:00:00+00:00",
+      "source": "India Infoline",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWHVqWEdydmZxMmJVVnV2NlN6MUxJZlFlUk1VQWszOFBlZW1ydFdQcXBTanR5UmpFTGZ3Y0JNNGFvWXRheHlFLW1rLVpJWWZRSlc4ZjlMX0ducDAwckJzRm93WXVjQ3ozaXluTUVrQXNhNHBOVGpWc0lYVnl5WVAzaEdJMDZROF9xMVBmd2lJdFY4enVYSjRQbFd6dklKTWxuTHFBU3ExMEtTWEZSTHJCMWNhdV96cElh?oc=5"
+    },
+    {
+      "id": "N:RELIANCE:2026-09-24:1",
+      "ticker": "RELIANCE",
+      "published": "2026-09-24T07:00:00+00:00",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb0NmTDhIZTBuQUQ0bnZGNnFCekpCYlFsQXFrRFdPNklFSUdDdFJ0dC1FQkNWRFl0TXN0aTBKTHh4SVpObjhzaU15Zmp4OXh3bEdWWV85ZDV3NFllR015d0FoT3RETHEyMDZUdW5SRmw5eUJ6dVJVbGVodUR2T0c4OVl2aF9nc3JTdXhZdlE5NUkwNlA5amhwRzd6MUVRNUtNcnVsYTF3YzJ3bE13REpaeVBaV1FDVnAxV2g3OG9PazlWZXVTS1FXVnFSbkYtWG5PTWNqadIB2gFBVV95cUxNalc5U1MzaVRQeFg1RHJWdkJNVUU2OWdYM1ZhVDNORjR3M1BtblNjcy1VQ2hVVE5BZGVTRkdYXzIzOEtrcGhIZ3ZyMDhvbVhuZ3o4cHQ3bGNUcEdGUEJkZTJuU1dxamNBRlFTMWFwOG1TUXhzM1VtUlViVktxSTEyQXBOcWRzc0tGNlBaLVVBdjB2cVZhdmhuTTh6d3BlbHptb2NxNTJ3VnQ1cmt4cng1QVNncWk1Z3dyalVraUlabWMzb1NiSUh0X3RHX2laR1I3X1dZNENBaHRMZw?oc=5"
+    },
+    {
+      "id": "N:RELIANCE:2026-10-12:1",
+      "ticker": "RELIANCE",
+      "published": "2026-10-12T07:00:00+00:00",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVm96SVh1TGp3Y0J4SldnWUdkQUd3T1R2cWxJMUEtWkh1TUhzRGJWWVNrYzJqY1UxanlraFNRc0JmY1FFMnBMbWRwTGc4TXRabG9pTGU5aGZlWS1oQzBNQU5nRjRaVDdOUzhqTnJqa0RDZUYwVkNySmRjYXBoZUNRU3VhVGJiZ0s2Z3lkUFM4TUg1UzJVcjI0NVdZYU1kWk4tN2pVQ3ZETXdJYkZGSmVZTTFSUXI4emc1VHhhR0RBcmFiRzZSUkVFNElVQVc3UVUt0gHWAUFVX3lxTFBud2lyYTdvdnY0UGhFZ0ZBbmpKaHJrN0xRckdzZWd1MFMtajFvS3BJMEo4ZFZ4WGp3Rko5RExoekUtY3NoYXVnbk1LU2FsLWVQeVJ5U25fYjgtdjRMdm96NmUzTTRvYzYxcTIxUy1MeE01aWJ5eF9BMlRMOWpaQUdab0gxeXkwb0dXSkNQemVIS1NYcFNGS1NVM2lrZmxUZk1UYlgtZk51cWtJRGNQaE40eFBMUVZTVkV6Nnp5cXlqRTBJYVR4UHcwbDBKWnZmNDFBZWxrUWc?oc=5"
+    },
+    {
+      "id": "N:RELIANCE:2026-10-13:1",
+      "ticker": "RELIANCE",
+      "published": "2026-10-13T07:00:00+00:00",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPM3Q2ZUxYMVRvallPM09BQ3ptVmV4U3BHMVY4cGFEUXlWRnllSXdTMldBRG5CZGRQeVpQMm9FUU55OVI3ZWtnLWtTTlk4Slk3QnRSbHhGRVhSYTlZOFc1SEZTM2xHcFNjUHhHOXRtMDQtYnlNQVhuUVhpYXJCWjdBUEZfdGRmYTVSVlN5OUlmV2R5WXRLb1FoenF5UEo3OUhmUXc0Nm9zbGtLbkRpZGx3Z3BuYThRUGVTa3pYaFBaclR3WmVNREd0X1ZBQi1EdUs4a3VzVDQ2TmIxYkFSNDF3bVlwbzhVcjloX3Z2LTB5WWhvWm9OeTRHWWNuWmlIRGdHQnBCYzNlWkF5U2FwbWh6N3ln0gGXAkFVX3lxTE1KWWtVQXdzR2JPVXNESzhUTk85N2VzQTZNOUEzY3daM1p2Q1FzQTF4UGVpMGppT3VFcmZScGRaMTFHdG9JLTVObHc3OTUyYlFzSUdSRV85X1ZhRnozcFBjdlRqSV80OE1WRnJweFBlVlBZc2xZU0hhYnhVUGs4SHRjTzMwbERsZS1FX3hpZk03ZFE4S3hWNHpCTkp3NVE4d1VuM0gwd2MweUhYQzVFVHJWaXZCQk5GWXVma0RFbjdWeU0wbEpOc1dFM2J0TTRiWUhLU29NNDdWQXNQbWhEU3paNWFyRFNiUVVSNlhxM1hEeS11THNWSEJmZ3BJek5OaVp4aUZKTWM3bUQzU1FiY1dEODF0TlV5RQ?oc=5"
+    },
+    {
+      "id": "N:RELIANCE:2026-10-20:1",
+      "ticker": "RELIANCE",
+      "published": "2026-10-20T07:00:00+00:00",
+      "source": "Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY3o3LVJjQV8xVkxMVGg0Q1FnaHhqa1hwZjR3R2djZ09kZ1QtOFZ2M3JtUDQtTm5yMUJUc2tseVNJbXNjOGFvVlBXT1EwTmgyTnJDVGxleFRqdDNhUG40WmxTS1VVTDhBWjBhLTR5U1haRUVncFhJVGs3U2psaWxTSk9IM3VwQWhQeHlRNTFaS1Rzb29ELXlwOTNFQmJHbTJnRjR0M2d4WUVtam5Cb04yNFNWRmXSAboBQVVfeXFMT1pxZVRhX0RrRi0tRlNtNHV2MG83OVV5TDE2Y2lrZ3NlNlFZZTJnc2Q3Rzd3dC1xRlFMY3M3eXEzR0RnS1hhU1hDc2NhVjlxcUs3OFZTOGRGN0NJdmFjQjNyVlhwcGJPbzUtdlFLUjJlRWN5SVdaTE4zVkRDTnJxSHduRXVQQUR5ZmgyakZVR1lsMUxZck1GYjVkb3l2WTRYMGFXOVk0YjVjajBHb1NNbHdwN1JQRF9wQUVn?oc=5"
+    },
+    {
+      "id": "N:RELIANCE:2026-11-02:1",
+      "ticker": "RELIANCE",
+      "published": "2026-11-02T08:00:00+00:00",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbWNnUTI1SGg3VXFPRkVUcG80ZGZBaWNwUlY2R1hxQWJVYmtJSXhJZ1U0ZEloOEQtMHVnelBxUTd1aDVMY1laYUxqX1U0MFpNOUxxcmNSRmQ1eENBMHB6TkNVRkNIaDJ2Mm1USjVWay10Wmg2WkxCQ0MxQUpTMzMtQ0hZQU5OU2NocUtERzlWYWw4LTZiSjVSdGhkMmhpYjRxMHFLWEFxemZwend0a2pxalZReFVRX3BUSjI5RnFZdTI4MDlsc0d4TUFtRGh5TDZr0gHWAUFVX3lxTE11eUpvclpGTmlOR1dXWklyUHJxd3k5aTBxSzczNmNBMm1Rd2hrTUoyQjg3UUVxeE1iZGRNRDgtdGhwLXh1RkJFUnIyV2RqYzVLVHE4NHBFM0lMUmg0Uk4yM0tkTGcxVlNNZWlRLUdOY2h2QU5iM3gxQjRoN1duVHA0WWt5TGNqdGVJb25LcElKcDVwaTZraDBrTXd4YWJBVVl2ZkRzS3ZzbWY5VFQ0clp3MUpVNzZ4UEtsVkdaZXh3LU51eXQ4elpCTnY4RE1NeE5oTDNndlE?oc=5"
+    },
+    {
+      "id": "N:RELIANCE:2026-11-28:1",
+      "ticker": "RELIANCE",
+      "published": "2026-11-28T14:10:56+00:00",
+      "source": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRlhXRlZ5bXFnWllJcVgyUW9rQTlvYkM4VUdxa01UcWp1MVo5NlVRN0REeWpsd294ZkJoTFB4SlIxOGIwUk1VUnFOYkhHbUl4VzRLZWM1SkVsY0hHWktlbEhKcDhpY0xXSHp5VGlBR25ZbnNKbkt6QUJuWVFiSmlIU3BxY1VtdGxaS0I5WHdjelRCQ09RT0YxQnJpM2tIblBYT1dOYWtpZElBMW92Sk1YdVlSX3JIeHE3d2F4Q2hMZXR3T2tqbWhYZm53ZjNwLTJnR1dzLThseFRTZUpK0gHiAUFVX3lxTE1RMnZfaVBVR043MTJkemFkZEw3VUFqYlc3eFJ5Vl9ERXdiVjBrb3VfQ0hFVmZlQjF4MWhsOFNLOHhZV3RFN0JSc3NhNlVYTURaQzdqTFBWTlNJZVpqVTNGRm1JWjVsd1o0dW9wZzFmOEJCSEE4SjJrZ0pXLVBTRi02WTUyVjZfbXdDVFpYWWJZblE3OEhSdUhwU2U5NUpFelhyRG9BX1JPUVVpWXhONkxSUW14bHBjVlRGMGRtWldzVWNzVV90YkJzUEdyTTY3dzE2NVhwYlNneUNSM1hZbDdJbHc?oc=5"
+    },
+    {
+      "id": "N:RELIANCE:2026-11-29:1",
+      "ticker": "RELIANCE",
+      "published": "2026-11-29T08:35:08+00:00",
+      "source": "Inventiva",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdUdSUVRhVEdkNGdFbGl1ZlBUbzQ0Y0F3SWpKeFNlQ3hpRk1WczU2MzJlNXhsVU56bkNlWGNYWkswSUd0c2RWc0kzcTFCQkgyMDJlWUFyQm1NS1AyNVY1NW1xdmRiNDFKUUNfcXhPVGRMdTU3Y1ZwTWpWTHcwd3VYb1ZTS2h3aV9tTzBXcW1oSkx3LXFtTDhzRFhlOWFwRG5HSEVhRVpaSjZ1UnVMb2RFUVJ1QlQ0RXpRbUdxOHdoUEtVTEZWcE93NUtSalpfd1FacUNYSGtMS05fUmpXUkI4d3AyTjNTNzN3Q2V2OVRLdjcxZTlHVTRNalVLODhUMGtncHViSjhVWlVKN3JRNGpF?oc=5"
+    },
+    {
+      "id": "N:ITC:2025-12-20:1",
+      "ticker": "ITC",
+      "published": "2025-12-20T08:00:00+00:00",
+      "source": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT3NOMkFPT2ZHVzRkaHpvbnE2c0FTRXk3MVFHV3NHV3pKcDl1LWtHb2tKdEhmQnRPd0VzdlRIMjYtcS1ycWFMTldDRHhDRkc2ZkhyblVvOFdBTTl5TzJIdkZIVlFaeFJ2OWtGUjl0QlZFb2poamFCX1B6U2RZUmlFdnJqVDlQZG9uUktUVHluU0w2a2NwVDJ1WUJ3cDRXOXBXd2Q5TFRraHN2UldCbUtjajdfUlRyM2Q4aTcxbXZTRm9JRExBQ0R5U0w3N00yd2hGaXh3?oc=5"
+    },
+    {
+      "id": "N:ITC:2026-01-11:1",
+      "ticker": "ITC",
+      "published": "2026-01-11T08:00:00+00:00",
+      "source": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS1lrNm53VGZYczItNFk1RkxPR2JEbW9jMklkbE1SYWUwNl9POWFtQmxhbEEyVWdSOU9kN2VWUDZCc20teGlsbmJlVkpMQVdOcDZtVEJYZXlLQkF4eWlObzRMQTZybW5mVGlsTk1vaHBlUlhKTzh3RS1SMHFKT293QTctVk41Y1FIUVp0RjZCS3BfbnJpU0hoV25HazMyMGF6SkFoZG0zeVJZaWQzakphNE1PTlBuX0MwXzBuUExkeUk1T0FVR1VGXzB3a3FWZ0RLSTdNUdIB2gFBVV95cUxNSXhBZkU2Zlp5a2RQbDN1LWNlZVJVUUItTmRZZ2xiaElBYjFRLU9Ib0pxbk9yRU5acjNtWE1zS2ZSVG1JNDI5STZSV2lydlJqV2ItYURjNFJBQVBVYktIbURjYWNrTUVtRkRpOTI3S0dMeWJtcWhLVjN6a0R2TXNvY3E5Vk5RQ0ptMGltcHJJRjB6RXNrSlJzLVZtbmNoQUo3M0QyYzcySUp5TE9uV3dpdXpWSE5NV3BEZFBCRElaX1V0YmxCcS1sNDF4Q3AtS2RtV2JmNGlvTXM2QQ?oc=5"
+    },
+    {
+      "id": "N:ITC:2026-08-07:1",
+      "ticker": "ITC",
+      "published": "2026-08-07T07:00:00+00:00",
+      "source": "METissue",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTzZvVzlUQ2J5dE1rWlFiN1FWRXVRcXJDcmJOUlRwRnZ6eERDSUQ3OGlaa2NqM3cyT3Q4d1dZZ3NUcTktWnM2aVdvVkVWejlYLWFEaGRKbnhMajBJNjNKN2J2MWl6N2Rpb2ZQMDk5MFVpeFY0WnpwRkdrcjNQSWw4Q1NxY3J0RFV4?oc=5"
+    },
+    {
+      "id": "N:ITC:2026-08-29:1",
+      "ticker": "ITC",
+      "published": "2026-08-29T07:00:00+00:00",
+      "source": "Indian Television Dot Com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZlZjQnJtN0ZFTmo5eW9WbUVhSHJOWHM4aWtWeGNBNV9MWHQ0Sk1NTU1tdktBZHBVVkowSjB6T1h5OFJYNkZNelFiN0N6QUdNV3l1d0wxSmw3UWRmandKMUJCOG04NmZwcTk0Q2xEWEY4NTRzRENDWE1fYmw5UlV6dGxqOGhuYnZldDVQcHJEWmIzdmZoNzdSOEJ4dE50UQ?oc=5"
+    },
+    {
+      "id": "N:ITC:2026-10-16:1",
+      "ticker": "ITC",
+      "published": "2026-10-16T07:00:00+00:00",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSmhkRDltVjdZa1BXQ21ybFBILWdicmU1SElpUURLM1VJbURXRzJ5dUpnRmo4eXE2NHg0YjVhd3N5d2tqTjM4S2V6eXhxSUFSWFlIWHZXMzJyQXFjQkVUaS1pT0F3cjFqYkQtWVRtcGtLTmdWWVExbFRCNU05eE80WjhXSzA3SkFVM04xYXBGaU1iU0Y5dnJOQmViSFBVaVlTV1JMRWNlN0xhNUUyNldKMmJuWGLSAbwBQVVfeXFMTUhJVlpibno2eWVMUE14VUp5X3dSZkQzbXBHZU43SGNESVdrd2REWm1oMDE0ZW1xclJNYl8ybzVqSlI2TWVMa3M2aTVQUDkxeW1HWWJIX1FuWW01MktGS0hLU1ZDYlNtZzVQZldEYnhKNlE0UWJyeTl5Y2k1UDNvZ0xmdUFZMHlMM1lnd2Y2Q2loUmVqMXJCcGxDSGNKWDI1eVB2ZDFEWXlRaEs4eUxmaVBacVp1U0U0S0gzMVc?oc=5"
+    },
+    {
+      "id": "N:ITC:2026-11-17:1",
+      "ticker": "ITC",
+      "published": "2026-11-17T08:00:00+00:00",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTjVhS0pyQlpVdEVTM2xUbmlNS0M5RmNBUXRNSmpPNXI1aWRRTlhQcWZSN2x0NVE2Tzd5c3p1NWxWUXVUZDljUVdfN0g5clNOWG5HR2hOdWlPeGJxcC1Rb2hMbXNEa3B0Z29SanZobnB2cVloTEsxOW96RTV3azd6T0hBQVhUZ3dzcGF3WlNlQUZhTUhvT3dHcGViTFJESkRVSk1uZFczeEpVNVJidlVCMWxxazFEdXV3MEc0MGUtQTFJdlBjZ1lnRFEydFF5QWh5TlZjbjdETHlmaWNaMXJnTXBsU2I2WGxBRmJr0gHwAUFVX3lxTE1PSXFYMjdYdklGR1pPSGtnZ0hwbkdqVW1XRlo4QWpONE0xanlybW50Nm55Tmg5c3A1aFFwRXFwbWdyV1o4eXk4TDJlRlp6amxxYlRuTlBmbUdwMkFLay1WejFZZmhmVFc2STZFODNPdUpkUHNid1RhSV9TNzQ3SlBQSWl1aTRwd0FNbjB5VXB0TnFiVlM2ZzN0cVY4TTVHc3Q1RkNIajktMk5WUEd2aUQ1dVZwbFZDWFh1bFJpb1RycHZzYVJ2bl9RbzgtSENkYXRCU1lzYXVNVTJkS0FsTklEc1ZITEt1d0xPM1MwcU02Rw?oc=5"
+    },
+    {
+      "id": "N:ITC:2026-11-23:1",
+      "ticker": "ITC",
+      "published": "2026-11-23T01:00:00+00:00",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZExMcDBFNnhCYXRRUDFuUjBWX3JnY0ttTUtEdFN0bjVqcmc1VlNCbDJsVUQ3NzhkWUo2ZHcyRmhqZG9rQU1SMTV6Tnh0Mm52NmEzaGQtMGhtZXhmb0lEUEZWY0lqcWZYbHNNUE1Pd19rNDBNZ1p1U0lvbFZHeWNNQlhVSVhYTjh0RkRxd0J0YXprVFRkSXdXdkpPc0dMWWljV09IRlNLeDFQdkJIVE1zVDZFb2E1dzl1bFIzTndxVG1hRzBpRDdn?oc=5"
+    },
+    {
+      "id": "N:ITC:2026-11-25:1",
+      "ticker": "ITC",
+      "published": "2026-11-25T08:15:26+00:00",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQlBpelRTLXBmWEZNYWFQTUQyUEwtbVhBQkEtczJWSmFyUkJub1BXeHRNU21rdGlvdmRXWlVXYUotMW5nd0lmdncxUFotTzdDaEZkd1p1cW1nZXdBelc2aGpWdkRUUHV3YXpvdW00TWo0NVA5UVoyelpuQ2REbWFtOGt3eXlxanhIMXYzR3p5cHlRRTNXbmVDX1N2d1YyV280OG5EbDUyY1hOb2l5and5cXd1NFZZMjMxdDB4YVJ1S2NvdEMyTzlidGljN0cwd1BfdFdPQg?oc=5"
+    },
+    {
+      "id": "N:ITC:2026-11-25:2",
+      "ticker": "ITC",
+      "published": "2026-11-25T17:56:01+00:00",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLXY1Q19KbElTSVBZVjVFUzZaZEtxNEk4cjMtdXV0MjNpdWtfUXZydG9QVXFoeDJMVjRLUHlIenI5UjJBQkZCRHlYeVJzNE14VUJicjFGeW5oMjVVQ1NwbnNQdDZLc2c4eVVsaFVtR1VOZER5cFpySVhjODhtNHE5c2g1ODJlVFNMVFoxWkQzd0hNSm1EU0l5aG4xX1lieFYxbU5fRkJBQndUQ3RFNDVvMXNXYTd1UjUzSTNFZFlrOTEwV0pDMnJEMGI0Mm1QQW5VdUpQaDV5bE54SDFCMDBIaG9IcGNsUEhFZVHSAfIBQVVfeXFMT01fcllDZ1RieTBEaDFEcHVvQlo5cFBqOWVaVXNSQ1FTNlZWWDcwTHhKRmJqanNnZWdGYWFubTB1UG9WMUxTd0JwZk9FOElFUlh4cGNTNDZodjJna19lc2NfaGJLNXR5WXZLZVA1RVlnOXMtTDNMVWkyZ0RLbXNGWm1LZXdaNEN4dWxfVy1JdGFjcEQtY2EzWEpUelFHOGJEbnRacTNSS1NRUEhRci1ObmZLWkVaV3NBOVhaU0xydFdCR2MxcU5kNWdSME5ic1g1S0xqUkVvTjQyT0V1dXd3LTcyMGlYRnJnZy1DUXNhRTMxWEE?oc=5"
+    },
+    {
+      "id": "N:ITC:2026-11-27:1",
+      "ticker": "ITC",
+      "published": "2026-11-27T08:00:00+00:00",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IMkRMcVVlTDVzbjFob3JsSlJPSWdHbFpvZjJyLTlwQnY4ejlneWdlUk01d1VMbnE2ejBSeWNvcXZuMnZWbklIeVM4UU5hcmMwendocGU1UmE1UQ?oc=5"
+    },
+    {
+      "id": "N:SUNPHARMA:2026-01-22:1",
+      "ticker": "SUNPHARMA",
+      "published": "2026-01-22T08:00:00+00:00",
+      "source": "Fortune India",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUXVRTE4ya09ta1VJQUQwWVJ0eGxNbnJIQm1WVlpJV05LUFV0aENPck1BVTdIelJ1Z0ZoNlpHQXFrNHJteXRGeHVlbDdPRmxMOVdxYXZNbGM3cWNFTk5pcE5qYzZpT3YxSXVxVDdyRmdGMFc0aDRfN2dwalZucURnYUd4YlZCSUJRSzdqVTFNckFCLUJHU3VPc2l3RlQwUDZqTWdhOHdjU1JoQkJZaFV5cjJKb9IBwAFBVV95cUxNU21EejR0M0xleldQYWl6VkxKS3hybXRHNEg5NzRrRHBOSUtYYXRoLU9PNGdZNWFqWXlRTDBCbTRlUVRwalJsa0hmczV1R0tIYXdIUEpBQ21IMl8yS2c0M0RsYVc5Zm1odUszM1YxOEVZb1FpODI3OEZxR05nUm1ja2hxU1JOeEUtamNJdFdXRjZ6cEJGd05kd2dLLTB3UjNfY2ZnWkh6ZDhpd1FQR1Z5N2VyaFU5M1pmMHEyWFYzRDY?oc=5"
+    },
+    {
+      "id": "N:SUNPHARMA:2026-02-01:1",
+      "ticker": "SUNPHARMA",
+      "published": "2026-02-01T08:00:00+00:00",
+      "source": "pharma.economictimes.indiatimes.com",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSm5fNThIc194SkFBQmJXYlBRV1FLYkJTbzlKRElSU3h2d1A2elRLei1TX0lJWmtfUVNLcmwwWnpuWXhpeFFJR0Q0ZW9OVDY3bzdrb2JHYmdlRFNQUFV6OUtIRVhrc0ZrbzBMNWdXanBqb3l3LTRnaF84bUR1XzBsQWdlMTBZckdzbHgzOFhQN3l1M2FnR0JUc3JpNmw3M0t6anVWYjZPcUR4aDQyWURGR1Q4UlFib21TbW92QmY3QmVrQXFLRXpEcWZLeWVuWWNkUHc5RUs4YllQbmEtN0ozdXBMeGRsbnhI0gHsAUFVX3lxTFBYMFp6LTR2QUlzbmMxcUVIMGpFaF9nRnBUbS1pYV8tdVd1QVlaTjlranlHRzlPbDNwMDktZzJwTEN6eXB5a0JCNTlfUktQbHBkUHhlX3N2bzhfSFBnX1p4cHF4blFBRElyMnlnUF9KYk1zSFhRb1Vad1FNWXFubU9wQ3NJYTFJUlFELTNEM3ozT2dsd1RqN29QRmh5dlVZRktJS0FoVkpIbUFvVGkwX1NhMEhPZUdjVDROQzFoUU1MSkxKYUtPaW44ODFPOVZabTdzUmh0SERsZC1MWktHNEFhUmVLbGlhUEFxVC1z?oc=5"
+    },
+    {
+      "id": "N:SUNPHARMA:2026-04-28:1",
+      "ticker": "SUNPHARMA",
+      "published": "2026-04-28T07:00:00+00:00",
+      "source": "Law.asia",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uMjlWRXN1V1FxZTNlYnZVZm1hN3k1UzdEbk5mU09kMzBDa3FFS05tY0pvSC1OczFkWHhrR3pBVWxUZHpRSEl4TUc0WV9xT2hUT0xQZ181UTBiUWpB?oc=5"
+    },
+    {
+      "id": "N:SUNPHARMA:2026-04-30:1",
+      "ticker": "SUNPHARMA",
+      "published": "2026-04-30T07:00:00+00:00",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUEVkNVRPaUlndk5Wb3lLYlFTN3NyeS13Z1Znd1BITzNaRmF5LTM0ekZpUU14bFl6VWs1RG1fYmhxRmlRUkVuQUNDdXVUX21PWWtac2puQzZPSXZRb0treUtOTEZFemtSdV9UOTAwVjgwdVJxbTBYUFprcVFhM0hBZkQ0UlhUdEdvclZTbVBIOVAwa2p1UExCai1nNzhBMi1haWl0YXE2ZEZRbGhodXlXUnY0SWFoMmFKWHZWRG1WYjFCRnh6RGdkRVAxbjRlWjZNdjhJ0gHYAUFVX3lxTE5MR005QVBEeC1ickk2dWJoeE4xbDZkRzhxWHRIenp3SzFZdGR4ZHlodEZ0eDlLZVpZZGpmQmR0eUZZMWhtSFlVa0ZUX3FMMFVTOXZBcnMyZ0tQQnUwdjdmTWpZZHRkTUc3ZzdnRC1jWThyUHFnRFBuWGxFNWdweE9XZFFZbmZLM19pRjloU0NvclcxQVFfRTRXaXBaeV9USndjd0l4QWxRN1ZuaGRHV19DRUY0Z0ZrMl84ckdFOC10NHJRYzJOUF92V19HdlpyOXFCNzlhOVFDUA?oc=5"
+    },
+    {
+      "id": "N:SUNPHARMA:2026-06-12:1",
+      "ticker": "SUNPHARMA",
+      "published": "2026-06-12T09:33:36+00:00",
+      "source": "Generics and Biosimilars Initiative",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS1IydFBrVFlCOTZNSVloLW01RExmcHpUN3g3cVQzYkc4Nlk4VHR0NkJUaUo0WDhUdlhnazdrOFFOa3dYUDNPSTQ2RUplWl9pd09WTmtxVE10Mm9BTUZBbGVsazJYakpNcFgyTUxoU2c3VDVpNE9oYWFNbzEwdG1qSTUwb01mRUxUTkQxN2tfYXVIWEV2ZzlvSmhqeXllcXdtN1d4SHNPRnZNeUxFdlE?oc=5"
+    },
+    {
+      "id": "N:SUNPHARMA:2026-06-22:1",
+      "ticker": "SUNPHARMA",
+      "published": "2026-06-22T07:00:00+00:00",
+      "source": "Nutraceutical Business Review",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTnNmUEd5djRITmg0eG4tVGZTVjJzNk9YUi0tT1ljMWxVUF9yTU1yTnU2VDVDV2xpVkVoeHZPbDBWdHJaNk9tSnVRLTNEMkRteE9uTTNhbFhuNW90WVpJRjNiUHVmSnRUVmhfeC1ibENZcTM0VE5UMFhIRXJNbDNySVVoLU90ZXhhQVpoZkltTzN1QlBQT01jZXRmdF9CMUhLeGFkcg?oc=5"
+    },
+    {
+      "id": "N:SUNPHARMA:2026-09-09:1",
+      "ticker": "SUNPHARMA",
+      "published": "2026-09-09T07:00:00+00:00",
+      "source": "ETPharma",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdmhmRW04OWlPMENaVTJRUWZaVFZWVzdJQnlqc0FySGl1NGJsZVhpczVBZHdzZ0RfN1hFR0xBRWxiVFBRTEdiVWFOYUhnb0RjVUR3NUZEU1dBWWJsWVBpSFNuU05vdGhtUHduMU5yY01rSHQ5eE4ya0NXLUFueG0zY2MteW1yeWxFS0V4amxEV1NxUWNpN2doZ2lRbW55UzY4aXQ2SWJLVjNoYUVOX2FfdVV2NDNHZUlHUTF0dFZ2SDBUek1mdVQxdjJtb1A5VldaRzdERGhhcHdZMjRvaVHSAeMBQVVfeXFMTi1IUl9wSnprMkFKYnhHUnI4VzROa2pnaGpmaFhiaXpnUUlrZ1pSSHhDdkNsUWdzRXRyR0hXTjFxU09MN192dFk3NjR1TVNudFpSenIta3BCcGxDQ3paaS0wTjBRVkQ1ZjVzdkZGc2RQZjQxZnUxQ1JybXJHaS1scms2UWRBaVRVbkFJVmdISDNnUl9SVVJnQzBsTFdySWtpc3R6TEJZeEFJNkR4YUtGb3dkSGl6cm5KOVlOTExVeDIweWZKSnFFRElyMVZiTjJmdlNJTHdiN3c1WVVVclVrZkJpcGM?oc=5"
+    },
+    {
+      "id": "N:SUNPHARMA:2026-09-27:1",
+      "ticker": "SUNPHARMA",
+      "published": "2026-09-27T07:00:00+00:00",
+      "source": "The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdDBsWXVkcFdNb3JFdUo1Mjg3aVIwbXZBRlBIVEFXUjF3aVcxYk5IcGVSSi0wdU5WNDJkVWVLTWZiT1F1dlEtTkpzak8ybzhyTHh2MWZNc19JVllNTHJmTUE1VnFaRlJtMFlxc3hub3oybE10U0pGQW9vMk94OUtBXzVCeEFvOEhhdmFXZVlWbmd6SXVKalNkNnVLNG84aS0zbS1oRHJqbE1qOXNSMzZOT3V3VTNrSXNHMkFhODYtLVF6eGhtRmhNZE9iM1o5ZkhDZjhyVXNxbDRwTTBu0gHjAUFVX3lxTE0weHRBYWxyOGtKbDYwVkNPbU5sN3kxYXMzWTYzbF82LWtUNnpqMjAxOEJlMlEzd1FtWE92Y1pfX0trTmR3MDRmclBTLTJGZE93cnU1MHhIV3NQdFpUcjBlTDMzdlVyZzBnbHIwaFNZaDNJNWsxanFLb0tvYl80c09sd29FS2xfVXpNYUZqMTc3dGltaEV0WkMzQUF6NWF1dlVTN1M1cDhJZVNMVjVVLUdXemRMYjlYNDJhWGFsWmJjSWJ1VmJONFRwTHM5V19oeS1zVjJlMUhJc0s1MGRQWkJNYVlZ?oc=5"
+    },
+    {
+      "id": "N:SUNPHARMA:2026-11-02:1",
+      "ticker": "SUNPHARMA",
+      "published": "2026-11-02T08:00:00+00:00",
+      "source": "Medical Dialogues",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ2J5SlFXaXd4TDBLS1UzMlV6TmRzZ2RIaHFFRGp3ZkszOUl1Tmh4MHZIVERWN3VoUHA3SnQtY2dINGQ3STdKeUdMUG1aOEtHaUJKdjMxZ3BldmxsWkpFMTNwVFI1OGhKVWxEVnYxeGRKeF9rRkZZWW9XY3hwM3JzN0VnNm56cXBIWHVMTkNhVmdZSk5Zc2U4YzNtbXdaaGltemw1Vkd0Z0VBWjB4UU1FMW5ET0dKQmJr0gG-AUFVX3lxTFA4YWlJX2FhNGtxOXh2Z2VjR2RHUjNKM2tGTXA1V1R5THZ3M2lGdUd5SVBoMUpmUnRxVEdOckF4Nkd6NHMtcGhEcWFZOWxjMUtYeFBrVTcwT29zVEpFSXVsMTFyRkZJN2VDVUE4VXhKTVdFYmhaU2gxY0ZCYUF4bnZ4eDRKajRwR1hoa3VCWnJXejJZd3p2azNJVmN0VlNBdmM1amdmMUZiMURBelF2OEpUUVA1SEE2YV82Sk1fY1E?oc=5"
+    },
+    {
+      "id": "N:SUNPHARMA:2026-11-27:1",
+      "ticker": "SUNPHARMA",
+      "published": "2026-11-27T04:50:09+00:00",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU3FfZHl5WURrazhHanI1MTZhajlXYjM1ZEZDdWxaa1AyUnJVazlvVldjYXBCMmVieTR1RjE2M2ZFUC1JRmNzMTIwNUZVQ3daWXB6T1RvQjVTMXBZVkFKZlY2VzdfT0J4M3BfVURuT0kwajNvYlJNMGlwZnhXZ29ZUGJ5M1VzN2cxdGFyazg0anhVWno5X3RhVnZ3cERnaFlTWnI5TmFwdnZyZ0dCb2g3RmpiSG11ejhWQlNpSGZtb09qRzNWS1BFek8wRW1mRVE?oc=5"
+    },
+    {
+      "id": "N:BAJFINANCE:2026-02-12:1",
+      "ticker": "BAJFINANCE",
+      "published": "2026-02-12T08:00:00+00:00",
+      "source": "The Ken",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ25kSFowZHVxMUxvd3JZZUlfTkhubU95STFDUHZKaFhDWFlOa0dNcWdTM3VuNGloNXZpQUh2bjZ6cU00UmxQSkEyQXkyWE1KSkp1S0lCcFdSYjg0Y1l6MW5CeXAzTmVEREJ6OGlGUlBYT3NEZVFrLTRjd0FFWlNKQTlMNE5VTjZJUno4?oc=5"
+    },
+    {
+      "id": "N:BAJFINANCE:2026-03-13:1",
+      "ticker": "BAJFINANCE",
+      "published": "2026-03-13T07:00:00+00:00",
+      "source": "Airtel",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjhGaFF2Z0VkTzV3OGd0QU5VU25kNF9WWHd3NDEyYkhwd0lPT3pieTRyV3VqSVppUGZ2UnRIQzQydEdfdFdUbVlnZXhIT0haWDlVT0pGbmtnS29uTl9jcUd0ZlRrNEcxbXFTZ1VsR1c5bDNwckhRSWt2TzBFVlBHQk5IYzJiVUFMTGZacWRJY0pXOTVBdkRj?oc=5"
+    },
+    {
+      "id": "N:BAJFINANCE:2026-05-28:1",
+      "ticker": "BAJFINANCE",
+      "published": "2026-05-28T07:00:00+00:00",
+      "source": "The Ken",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1NoS3NHOERjUDUyajBzV05ZcXRESzRCR3hvT1pvV3JsZUMyVEtNeEtJTmVlQ01MRnV0ZEhpdDIzT2ROaWlwWnh3VjZrRC1NcnNsQjUyTzhNdjJVc0JVTTdUYlNPanRUVzZwQnVuX1lEVTdCcmJqTUNKbTZkUTVQRjB2VXJNRTI3VzZTanlFUFppZjFM?oc=5"
+    },
+    {
+      "id": "N:BAJFINANCE:2026-08-07:1",
+      "ticker": "BAJFINANCE",
+      "published": "2026-08-07T07:00:00+00:00",
+      "source": "India Infoline",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQlg2S3pLTjlKZkp1RWk4TkF6MWJQclJUZHdLWmQ0Sm5SNWV1bmtmWDdaQUJ1R05TenFFS3JmSkxWcHU3SGFDWDFra1AtVkNSeTRRbkYyUUpTOHRQWnVhNHE2MU5adFZkQ3BtM3BHeGFiUXdLaXBXWXNoVElXS0FkejdHUG9vZnVEQm1IaGsxLWloQkp2QW96ODBWMmtHUzRGZzNrUE1Kc3M3SjRKblpMTjk3Um5vV1B4X3F4aTRpTnl0QmRfZGVJcGVLTmU2X3BCR3c?oc=5"
+    },
+    {
+      "id": "N:BAJFINANCE:2026-11-11:1",
+      "ticker": "BAJFINANCE",
+      "published": "2026-11-11T06:38:38+00:00",
+      "source": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcDNlbThVb1ZScEk4Q2NfQW9KSXAwcUdWeF9XT2djYzhWaHpUSUhQWEl0Sl9TM0U4eF94Sm5xVzNqUURUSUNEMG1GT2RRTXZuM01hVkpHd0syQVFSc1lCSWFoMk43MDVCeWhjZjV2UmpKcGI4V3dxb1NRUzRQQmlqUk9ZX2x2ZWhHbmsyM0N5dHI5dV93?oc=5"
+    },
+    {
+      "id": "N:BAJFINANCE:2026-11-25:1",
+      "ticker": "BAJFINANCE",
+      "published": "2026-11-25T12:23:39+00:00",
+      "source": "IBG News",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMXNZZ1ctRUl1T25nREduUktxdXVVV0JWcktkU1BUSTdVblBBUHJVOW9Qb2VYejJULWRudFRWeWtRSjR1WGxvZ2N2MEJCb0FMc0c2czZlR3N4MllobndKNk1qX0JKcTB5VEhSWkdVXzc5bktVMXFJVmRwbWtTN3U0dTFhbmt6aUdZVU1zRTFKbEp4QmxkTWlFMHEtMmpGcG5UVGpUeElZWVNCMkVzT0VoOV94SkNzV1E?oc=5"
+    },
+    {
+      "id": "N:BAJFINANCE:2026-11-25:2",
+      "ticker": "BAJFINANCE",
+      "published": "2026-11-25T12:25:46+00:00",
+      "source": "Indiablooms",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS2k5VjBUZ0xoUlVMRE92ZWpXTU9GaUNtRjIzZTVvc3RvdUJSTDI4WHhHMm5uZGlhR2FRVUg5MjMxdm5heDBhLTNHQ3hZaUZCdHQ1WHhReVdCOWJSOS1zRXBZME9TZkhOcG1od0R0N3ZYZ3c1WnFRUHlTQTB2NGhQZmhXdUhwVW1BQ21Oek1WSURmM1Y2OG1hWHRaTFVJNzVpVFF4S3gwQTZ2V0prYTdTdnJ4LUJDR0pOdHc?oc=5"
+    },
+    {
+      "id": "N:BAJFINANCE:2026-11-28:1",
+      "ticker": "BAJFINANCE",
+      "published": "2026-11-28T09:24:38+00:00",
+      "source": "LawChakra",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ORnVyMXVtUHFnLUN3TUJIb2JrVmZmV0ZpUjdxdy01cExpb0RiSWFBS2FUSGxrRU13Q0FLTWR2S3JvaTFVR2pvVTQzeGJpVkdvM3Zia1I5TFRPYVNXRWROSElaNDJxajhfVHpRVU50dFdOZ3plVWhQR05tX3F4ams?oc=5"
+    },
+    {
+      "id": "N:BAJFINANCE:2026-11-29:1",
+      "ticker": "BAJFINANCE",
+      "published": "2026-11-29T01:58:21+00:00",
+      "source": "theopenpress.in",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSU5KenNQck9Sa2tRTEViTU1oZjh3S3lva1dEZjYwQ2Nlc21Uek4waTlZamlEMkM5eHRPVVZkRFhQM3ZtVzU5dC1faGUzVnl6d1FRNm9xMU9VOXRTZ2FTVjhWaURHbWZXTldnTlVkeEpmOUlreVMyUmZEWkM4bUJEU0hTS0JyYXR3aWFuQ2Q2U2ZaT2ZnanBVMUQ5UQ?oc=5"
+    },
+    {
+      "id": "N:BAJFINANCE:2026-11-29:2",
+      "ticker": "BAJFINANCE",
+      "published": "2026-11-29T05:24:21+00:00",
+      "source": "Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdEpwX3RlMktIZ2FkeWkyN1NGU0ZUNllGem9BeWJQcURyWFRkbXdRWTJuZ0piNHZQS3NmOWxZem1Zbkl6X0Z1UzdoTlpIZVpiSmFMYXhiemhxZFV0LXdHU0c3UFRGX0xfcVM1cmV1amQtMTBIcFNKc2RJZ1hBYXY5eV9aTmxCX2Frb2NvTVJvaXNLRjNGVFNYa0FrMU84aU42MUNrNzNfc2Z4M2pEc0RRb3V2M3VsM05aU2dBZ3ZBbC1zOTAtUkZCNndnUm9ibGxETUZEYUdqbDRkSFhBZ3Q0WHdmRVZDc1BGWmNZ0gHwAUFVX3lxTE81SEdaa2wzMmkyQUkyVnZNTXBFYjhpZWFYQ1FQUkcyc1BEVWhnQi1Rbm5mZkt1MExXV0lNNGJXYnhSUTRRemdzbUF4ejFEaGJ3NWtmTlZfdEFBMDlJRklZWkgxTXBVMkZTcHZnYzExYlI3N0RqN18zRHI2RUNpSWhmMWRRNDROLWp4T19OSzRyaVRkT3BUUTlKZmY1eUpqaVczT0tha2lYelV5LV91R3QtUW9HQmx6aTBhRE9ZeHV5RlhRSC1aTnU2NEpsbUFPU0xnNGp2WVNzWHVONkJDSmh3TFdDOW1EXzN4ZVZLcl8xTQ?oc=5"
+    },
+    {
+      "id": "N:MARUTI:2026-02-03:1",
+      "ticker": "MARUTI",
+      "published": "2026-02-03T08:00:00+00:00",
+      "source": "ET Auto",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMXlIZno3emxPc2FlRmhudzBWSlhHX1hOXzdRVHlfRUdGclhCdThTTUVxMldwTFFYTkRtTWxxSHVsdHRLOUhrclVmaG5xZ21jMXdXaTJtVThmX29TeTAyZW5LaXFiX01RellSUm9yR1NYbzVNUUlfZmZLOVE2XzZZQy0zWUZzaEp3SVl6SzExelljS2R4R3NWcjlHWWJIWnJnWU5FUlNnbzRoejRXYmpQbGN1ZzN4OUxQYlhzWHZMT2Y5Tk9Vbjg3MFVtRlRFbjROV25FVG1ycFlNUGVIN1M3b0hFSWXSAeoBQVVfeXFMTlFfcFNiQXpXZWRsSUNtcXNKb3dLdDVLVHpBWFQ1ZnlxVE5fVHdlWlFiaTBkeWVOYUVLYkR2Zm03MkkwX0VZVHBKVXpKeHVoQTFGUkEzS2N2cHRaNWd5ZEM5Y2RXdngyYmdYZnVIS3NZZUdoWEtKSXdfblJSQXdVcWppcFNmZ25qd042c0Fob25QbWt0Mms2YlU5YkNaOTRzRXVhaEQ1LVJ1M1ZiTkhNMEhTUHl1aFRPTnQ4ZnU4YW4zNEZCaGdqRjJ1aEs4X0VsNnhOSlEyazRaMmtBcnNHMV80R0FOUjJzQkJB?oc=5"
+    },
+    {
+      "id": "N:MARUTI:2026-02-13:1",
+      "ticker": "MARUTI",
+      "published": "2026-02-13T08:06:42+00:00",
+      "source": "Autocar India",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeDYwTWR0VXFxSFZBaUtwSFRiQXE1YlBpUjkyWTNmTmJtWE9uMDFELVlzLU5mSjBmQXdrZk5nb05ZOGhxUnNfLXluWURiZXZTTWJlcU4wWmVwNTU5SnhKNjVkOExteENocW9hR1FyZ2pKSWU3WUtGbElRQl9vWnN6MXhGQ2JLYm45Q3F4SGhYdUk4bEtYMllmMlRLUVVwNHhvVFVVUWFn0gGrAUFVX3lxTE4zSXpEa1ZwZEJBeWI2Tm5PVk9RS2JablhsSGJhRHBOOWM2VVVqeVJYbFdOaEZ3NkgxZC01T0hKaE1tTHoxdmpWcnBxVDV1NU5fRTVCaVY4bnNONG4xTHoxeWxzVVowcC1pWmNNOFgtdHVRVkFhUDdQNjNsMEZ5V2NhZUJESWRjUkY0czd6RU0wT2VFOG9SdUh3bWhHUlBtXzd0ZkZyVTVjU2g3Zw?oc=5"
+    },
+    {
+      "id": "N:MARUTI:2026-03-19:1",
+      "ticker": "MARUTI",
+      "published": "2026-03-19T07:00:00+00:00",
+      "source": "CarWale",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX2tkeDVFa19BVzdxemxmREV3eDdFWEtUbndadTBjdEMxMzJwOV9kaHFFOEoyLVV4TWd6bDRVSmxNU2NxTEhZR2F0bHg5ckhaUnZWenZ2R2Zfa00wemdydW9YaFc5LVhwdU9lVEV4S1NVYUVmaHJXa19NUXhHNWFPRi1pcjNPVExaZW5aZEE4eGVHNmxXNGd4cw?oc=5"
+    },
+    {
+      "id": "N:MARUTI:2026-10-09:1",
+      "ticker": "MARUTI",
+      "published": "2026-10-09T07:00:00+00:00",
+      "source": "CarDekho",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcERuNXhlamJQdVc3N0l5M294Wm02OXY0SGxOeFFneEtWMFV6a3REdjA3dm9nQlBQQ0o4ZXU1TGgzRTM1eWZPdWdRdjhkaUlQMTdPX1ZJbXFpS2JuYklMZFdaaDdNZGZXbWtRTEV3Wl91WHNvUm92R2lDSHZweTlhQi16dkl4WVFGT19Rd3ZKSEs0YS1WLVJlVVh2OC0wc2M0dk1yQ3Q0bjNQb2g4NkR3UmJJSXk0VGVxVE9XM1lZZy1SajVXU2haLW1UUHFLQ0tnUDMtTVlNN2hVVWZleVdPeUIwX2E0Z9IB7gFBVV95cUxONFdiY3hUYzBzT3BnaDd2Qmhpenp6RmswVXlZMlcxMVBZc0p1ZkhPZ0RYODJIaElUazVNbEZrUkFjRHhPS0NSbEVXYXFSQlh0UkN4cHV2Mm9UMVZpbU1sYTk0RGRERzlwY19QM3d5Z1RWN2xCcmx1ZGNUQ1FTOWYtMWRySjh4dU5uNlVwMU9NQ05SSlNQanpVbUhMSm5VWWdZYVI5b2g4VmlYeTFNQmFCQ0NrQWJDU0ZuRVhkX3loTld3WjVEdUZTMllYZEU4NGFlTTVSYmZhdG5mbzVnbHcwMXZvdVl4SWs1d29QRTlB?oc=5"
+    },
+    {
+      "id": "N:MARUTI:2026-10-17:1",
+      "ticker": "MARUTI",
+      "published": "2026-10-17T07:00:00+00:00",
+      "source": "NDTV",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYzZfOHFqNFY1N2RpSzZTNV9PSG14NHVQYWpCM0V1WXdQV2w4OHNmS1VSeXdudy1jOVc0akhjeHdTWWZoUjJRTXk4ZldFdS1PR1pvMUhHRnZ1dVo1U01URDNGTS1CalJaOFEzYmM3b1JrZGQ4ZnJTRG1tekdqdGdyU0FmU3BNTzFZUTBMMXJIclQxd2RoN2xNc3NaZHYyS2F2QWZSaHF6c3VqSTBqNjFmUEgtcll6dVBHYi1BaU40N0J4QlHSAcsBQVVfeXFMUGRIa3RyTklINDcyZHl1QTlxbEhfeUdfdXF6VnVzWGlxQWZvLV9TMmV2X3lPQS1ibU16MTJFcE1HM1NDLWg3UU85eE5SeXIwOFhaVTkwVEt2S2FtZnpfSmxLRlJYR2JUeXRETG9tTldLQlBtaVM0MFdzcmU5cWdTV2JJY1JVVjZ6dmpsQjdFaWNCT0NjWHpRV0F1LTg5MkRCOGNpVm1ROUpMRVpzd1JTODFlOFU2OHRMSzdXRVRITmhHc1BWUWNtSDk3Ym8?oc=5"
+    },
+    {
+      "id": "N:MARUTI:2026-11-25:1",
+      "ticker": "MARUTI",
+      "published": "2026-11-25T02:30:00+00:00",
+      "source": "Autocar India",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeWFOZlNYd0FmeVFVbWlYTE15UU1PTDB2aUVOYlpobTV4eGJPejhRc05MM3AtVWN3VEhLWWxjb3hoeWNRTFhHS2pxUWxJZ1pmOUcxRHNyV1FTWUJTcEtBQTZqTEVtZEFPZ3A2RXNtdl80c3ZzX1Jfd1loMFVoUGUtdkYxU0RCSUFnRXhndXBsNC0xZ0o2QU5ZaWE5eDJOR1Jr0gGmAUFVX3lxTFB0SFVaMVJ5V0VsaXJTWW1hQkRaV1h0TWNMS1FuYjdUWjFJNXNVN2p0UEVsdUthQ2x4cFlISnljVUR4RHNEUTluMlQ4ZndJdGIyTldCUEpybl9GQmFWNzlVdnBCVGg0QzZWYTNhSm5Wam95eFpVN2lqZGxyYTc1Wjk3T3RETEdHbFY4eC1WOXhzblIxOF92dHpiR2ZyeTEyZFZ6LW9idmc?oc=5"
+    },
+    {
+      "id": "N:MARUTI:2026-11-25:2",
+      "ticker": "MARUTI",
+      "published": "2026-11-25T04:31:00+00:00",
+      "source": "CarDekho",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdTQycnRUbXlrcGdWTmNfNlpCZERlUEVjbjEtOFNWMndkQXdKZGxHUUZYdTJROUdyalVROGNYVkNJeUtQRlRLUlE4ZHQ1UDl1dkMzSWN2SUFFMWlCMEFQMk92aWVlWmxYSnpBRjBUdDlldkNBZ25DVFBkeHp1WjQ5RFJ6VHRjYkZkQmxUVkdmWGZfeF9RbENvLThwaTl0VklaLVY0VW9Gc2Z2ekhONnR4YnJDQmxMS2pwSExiaDZvUWxRQUpjZWdrVFlHRmQ2OTg2bUYzcnFB0gHeAUFVX3lxTE1jWVJ0V0xxM1RxOFktdHhxLVhHODBYSjdXUHFGVjBuU1FZb0xoUTlzZHVoRkRmcnlfU2xQVlBWYy04VDdOLWxpc2VXMC1zZVpTby1GNGZkcUtGemsybmhDNTBwbTU0ZjJlUmxad0ZCSTd5R0xYRmpISTcxcHo4bU9KOFkxRGwteUgzSjY2VkJIR1N0VDktN3ZHVnExLUV5WlVRSG9DRGhPQmdTdTFSVjNQNDVHZl9uczZYSGNOYlJqNU9hdHZ3STgyd2MwckN2WWtVMjFpX1UtN2xjeGlMUQ?oc=5"
+    },
+    {
+      "id": "N:MARUTI:2026-11-26:1",
+      "ticker": "MARUTI",
+      "published": "2026-11-26T05:49:50+00:00",
+      "source": "CarWale",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QYkd2WlZzSDl3OVZMdTVhSGZlOTlXb0lLckMyNXhtRm1YV2Z0TC02OWF3ejFJNG9kcWktalRjS0xfcmxhUFRWTlhZWTctVTZUWnhmMHRDNkdJRDZaajJSekhhZ013OHp3SHpHdm1QdjhFcEl1bHc?oc=5"
+    },
+    {
+      "id": "N:MARUTI:2026-11-26:2",
+      "ticker": "MARUTI",
+      "published": "2026-11-26T08:24:33+00:00",
+      "source": "Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRnZLQkc4MjhDVFc1dEZZdm5TNmdMcGtSYVU1NnRQYzFmc1pwOW5abW1KU1NEMmpNaFI3eDlwc28xRS1DUGxwQmZhakV5bzYyNGp6eWVOTFRpOUJSbGF5Wm44WmFIMVRQNUo3NTYyNHdXdVhTRW1Uc1hGeTd0YTFleWtseEtrOVJNRGFPdWF5cExtVjRMcm9UOF9mWFVXMmZ6SFNBR3E3cU8tbzVkbUZIdndSUWc?oc=5"
+    },
+    {
+      "id": "N:MARUTI:2026-11-29:1",
+      "ticker": "MARUTI",
+      "published": "2026-11-29T07:48:25+00:00",
+      "source": "CarWale",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkemotSFozSW1xVXZLVTJGbjByWmU3Tm9hQzR6Q1U2aWhteEFSblJPWmhMX3ZjemJONHpHUEZPSVV4UWtSZHcwU2xKT3hWYjEzbEtXMm9zcFQ1N2hTdUpwV3Vfc0pvVG1BeDVDQzRzbw?oc=5"
+    },
+    {
+      "id": "N:LT:2026-07-20:1",
+      "ticker": "LT",
+      "published": "2026-07-20T07:00:00+00:00",
+      "source": "Larsen & Toubro",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHRRMklneUJXdzNUMVlSdjNQY2Nhb2hCMmZaZHlnOVQ3dlV6MEhMZlBsQTREX0lwZjExSlJyeFBHYTRXdVVMSElSajJTNEhhU2V6UF9zRm11ckxlNk91WmpuVnVUVUlWWkJ2SFZJWHJSdldhYS03d2hvQXhaMW9CT08zN0M0Smd4T3lxaks5TmVySFhjcjVuLVBkbC02N2xVeUNmWTNNUFFKUE0?oc=5"
+    },
+    {
+      "id": "N:LT:2026-07-29:1",
+      "ticker": "LT",
+      "published": "2026-07-29T07:00:00+00:00",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdmh0UzJVWlRQZkZGTFhDbjFUejBvVjFxaHhzeDFSc0NtN3hZbUc0VmtVMnNwcEZYd082NzhlMVFhZE5YbTd1VE1LYkFlLVBGNEt4VGJBSHZ3TUJvWFZhS2wwckRnSEhqS3VrUlowS1Y1Q1dFeDVSd1NkcHZZUXdXY1RrTjVrWFZ4LXFQejMtOUtwYjdMaU93TEMyS0xMbnFIMEt6Q0daYXZ5ZDJoVE50SGx6ak9CTFVualdQd0pzaVVRSzJYNVN4aWRNSnRtd9IB0wFBVV95cUxPWjZuSUVjaU85NHdYUDZfVzNtWlVTWm9XNzZCVmxEUVY3bmtLT2tjNTE3b1hhdUhBOEpiWXB5WENCWlJ5Y2lReGNqY0JJcFhfaW42SVhzdUpEQVNVbXUtZGlUS1RuWGt0RjRpaTV6MUZhamlob3ZqWF8tS0pjYU5qdGFTVlo4ZlVsTUNPQ0J0UGdBazBFSkVTaWIxaWZSU3ZEaVlwZjFhV3Fkd3RiUlhaT2t1WUV5VUJ1OUdUZFBSSW5yZDN4dk9wMm1GU0xfY1puYXJJ?oc=5"
+    },
+    {
+      "id": "N:LT:2026-08-26:1",
+      "ticker": "LT",
+      "published": "2026-08-26T07:00:00+00:00",
+      "source": "Larsen & Toubro",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTmd2ckxCMXd6am81U3JjblRpcjRKX24teThRSUdYMWRNOXJDaFBfVEpBSU42WHQ4YkU3TXBZdE1TZ1E4SFJTXzNkMEdkOXlKcEd5NTJ6Tm1pbGtwTUcyLVZVWWtvelFENzJnQmdkNkdrTERGLTh5Z2hKM2ZOYjRUYzZ1eUFXTFJ2ZTJXeDFEUmxjdk10azdYd1NOOW1NMjZpdF9za0JFQkNQMFFzX3RGcmxJZVZGRFdQR015S2VzRFJwX3FDQzFwbFZYMkV6QThXdlJsMUtnMDlGMFhBakphMmc4ZVI4eEhTV0pBb2tyeUNlWk1JNGZkTk82MDlmeGM?oc=5"
+    },
+    {
+      "id": "N:LT:2026-10-07:1",
+      "ticker": "LT",
+      "published": "2026-10-07T07:00:00+00:00",
+      "source": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdGhrbS1Dcjlhd1RORlNXR2JuN3JJa1h2aHFIcXB0c0NIOXJ4TkMtSXl2LTdIaGdkU0toSmp0SHBITC1xeG9xZjhDYWJaUjMxNUZCVnRoQ0VSelRjUTM1VEVlOVYwV1ZvT3pXWktGelo5aElIaVZ2Q3pvUWM2bHB6d3RGekNkNXB4c244RWdMaE9IQmZvaUhDS2ZpVTcxamFuUERSUkFIVmgwbTlOS3hmV084em9jSjNPVGhYd1RvZw?oc=5"
+    },
+    {
+      "id": "N:LT:2026-10-11:1",
+      "ticker": "LT",
+      "published": "2026-10-11T07:00:00+00:00",
+      "source": "Raksha Anirveda",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVWxmQk5lNl9aYXo3OTJUNFByR016dXQwMUh5bVZWMEhmTmc0T0FUQ0QybUZFU1ZUa0sxazUyWGRkdnQtZ0hIM2ZfVkM4aDFtdnlUNjM4c2NQVkVHYV9pOXQ2a043bTJkaDhjNk1aSnUxZVc1YzlseHdDUXRUZThoN1hxWWZzN0VSNlduVEFfOUt4dmJoS0pOa3RrTQ?oc=5"
+    },
+    {
+      "id": "N:LT:2026-11-18:1",
+      "ticker": "LT",
+      "published": "2026-11-18T08:00:00+00:00",
+      "source": "Raksha Anirveda",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41NXhIdkZjS1JRa0FFT1ZOYndCejAyQnlRWWQ0dlhYQ0JPc291N0V4alRqM2h0a3lHYW5aaGcyaEdXWGZKVDVIcERLbFpDc29pUnZTemM1eFEyUHJhdUk0NFZ0YUJ3azlmLUdmVzVOMks3dmZMZ0E?oc=5"
+    },
+    {
+      "id": "N:LT:2026-11-23:1",
+      "ticker": "LT",
+      "published": "2026-11-23T05:10:51+00:00",
+      "source": "Larsen & Toubro",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZlJlVWNMWHpBVFF2ZHo1Yld1azVuT1RzS2w3bE5vT3ZLeUpCbXV4bnFHSGNxMDhKSWtxai02eVkyLXNYb21DQVRsNEQ1aU5sSjZxVHV2YVFfUHFreTlvb1JGVGdRS1lOQnM5dm1RcmdEN3BvelBHS3RqQWxpYzFQZjhvQ1dSdkNFUkJfSDZBbWRmQTZLRXYza3MzZEp2cGlldkF5Y3plY21lT0plenQ0TW5aaTh3M01x?oc=5"
+    },
+    {
+      "id": "N:LT:2026-11-26:1",
+      "ticker": "LT",
+      "published": "2026-11-26T07:13:16+00:00",
+      "source": "Renewable Watch",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX2VFaVM4SWU3NklTRlliODQ3azJraXA1dTVJMGJIaG1DVERhOF9IOHM4d2xjQU5jSXFoVkxETU1pSTd1V2xrTVVzcl9FXzBSd01WZnNwMHBzUG1PbHdXeXEzbG1nYWFuNUxEZGRRMDZtVFBIdURqNWtNLVFFcUNqRHIwbw?oc=5"
+    },
+    {
+      "id": "N:LT:2026-11-27:1",
+      "ticker": "LT",
+      "published": "2026-11-27T18:32:18+00:00",
+      "source": "BigInfo.in",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Wa3d5TmNLTlpkc1V2Mkp5ZGxwdW11YkNWbnVBR0Y5cGpzN01xdlpNcGo2WnNkejVmWGd5cWsxZ1lMdFBwNHdlS2hONGZHZ1JkRWRndmpZdlVTYlBZQ3l6azZub0Y4Zlk3VVlYdk9SUm5iNTBm?oc=5"
+    },
+    {
+      "id": "N:LT:2026-11-29:1",
+      "ticker": "LT",
+      "published": "2026-11-29T14:07:36+00:00",
+      "source": "SaudiGulf Projects",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaWFpUkx1aUlzODJ5Rkp4Z3F6Z2NSUXdOaVRMVUliRlh2MGlJbTFsd3NybWQzdThtRWlieTNNSUdjUDNidnI4UGFYbmc3Q05NRXNXd3djTXRLTi1oTGNkcE13QUJEQ0dlQnR4WDc3RkVsS0o5OHdnNE81RnRNaGZSc3pfSlViV2xMcmFMc2dObDNhT2J4S1hoNHFmMHMwOWgzUGQ1OGZnSkNKb3VFZUE?oc=5"
+    }
+  ]
+}

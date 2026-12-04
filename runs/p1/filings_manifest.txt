@@ -1,0 +1,4 @@
+== Infosys PDFs fetched through Chrome on 2026-11-29T15:28:43Z (site refuses scripted downloads), from https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/{2025-26,2024-25}/consolidated.pdf
+2a1879eee544526b7cecacb5380c2664f92e0d031361f5d54ffe55370c9487ea  10M  data/raw/filings/HDFCBANK/annual_report_FY2025.pdf
+ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848  19M  data/raw/filings/HDFCBANK/annual_report_FY2026.pdf
+541be3506b873aec66fa66754a1e2d010d4249506027d233806653c8d77d5326  1.3M  data/raw/filings/INFY/consolidated_FY2026.pdf

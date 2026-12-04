@@ -1,0 +1,48 @@
+{
+ "ticker": "INFY",
+ "business_model": "non_financial",
+ "valuation_date": "2026-11-27",
+ "status": "DEGRADED",
+ "gate2": {
+  "passed": true,
+  "confidence": "medium",
+  "checks": [
+   {
+    "check": "method_fit",
+    "status": "PASS"
+   },
+   {
+    "check": "terminal_value_share",
+    "status": "PASS"
+   },
+   {
+    "check": "math_validity",
+    "status": "PASS"
+   },
+   {
+    "check": "input_sanity",
+    "status": "PASS"
+   },
+   {
+    "check": "implied_multiple",
+    "status": "PASS"
+   },
+   {
+    "check": "extreme_gap",
+    "status": "PASS"
+   },
+   {
+    "check": "method_dispersion",
+    "status": "PASS"
+   }
+  ]
+ },
+ "missing_inputs": [
+  "minority_interest: not in the Screener export; 0 used, stated"
+ ],
+ "manifest": {
+  "run_at_utc": "2026-11-30T06:54:12+00:00",
+  "git_commit": "387a793acec681786d1154df8f7d4288f12ae3f8"
+ },
+ "note": "Numbers are in runs/p2/private (derived from licensed data, not committed)"
+}

@@ -1,0 +1,4 @@
+INFY.NS      rows  2472  price ccy INR  statements ccy USD
+HDFCBANK.NS  rows  2472  price ccy INR  statements ccy INR
+^NSEI        rows  2467  price ccy INR  statements ccy None
+saved to data/raw/yahoo/20261129T150456Z

@@ -1,0 +1,338 @@
+{
+  "ticker": "HDFCBANK",
+  "mode": "filings_only_demo_triage_recovery",
+  "initial_gate2": {
+    "passed": false,
+    "warnings": [],
+    "confidence": "high",
+    "checks": [
+      {
+        "check": "method_fit",
+        "status": "FAIL",
+        "detail": "bank needs residual_income, got fcff"
+      },
+      {
+        "check": "math_validity",
+        "status": "FAIL",
+        "detail": "playbook fcff invalid for bank"
+      },
+      {
+        "check": "input_sanity",
+        "status": "PASS",
+        "detail": "1 identity checks pass; statements 241 days old"
+      }
+    ]
+  },
+  "final_gate2": {
+    "passed": true,
+    "warnings": [
+      "method_dispersion"
+    ],
+    "confidence": "low",
+    "checks": [
+      {
+        "check": "method_fit",
+        "status": "PASS",
+        "detail": "bank -> residual_income"
+      },
+      {
+        "check": "math_validity",
+        "status": "PASS",
+        "detail": "2 constraints hold"
+      },
+      {
+        "check": "terminal_value_share",
+        "status": "PASS",
+        "detail": "24.5% of value (warn above 75%)"
+      },
+      {
+        "check": "implied_multiple",
+        "status": "PASS",
+        "detail": "model P/E 12.0 is 0.59x the 5-year median 20.3"
+      },
+      {
+        "check": "extreme_gap",
+        "status": "PASS",
+        "detail": "intrinsic value vs price -30.6% (warn beyond +/-50%; the call uses the blended value)"
+      },
+      {
+        "check": "method_dispersion",
+        "status": "WARN",
+        "detail": "intrinsic and relative differ by 73.6% (limit 40%)"
+      },
+      {
+        "check": "input_sanity",
+        "status": "PASS",
+        "detail": "1 identity checks pass; statements 241 days old"
+      }
+    ]
+  },
+  "triage_log": [
+    {
+      "attempt": 1,
+      "model": "openai/gpt-oss-120b",
+      "action": "switch_playbook",
+      "target": "residual_income",
+      "reason": "method_fit fails for bank, needs residual_income playbook",
+      "allowed": true,
+      "guardrail_note": "ok"
+    },
+    {
+      "attempt": 2,
+      "model": "openai/gpt-oss-120b",
+      "action": "accept_with_lower_confidence",
+      "target": "method_dispersion",
+      "reason": "Only a WARN (method_dispersion) present, no FAILs, so can accept with lower confidence.",
+      "allowed": true,
+      "guardrail_note": "ok"
+    }
+  ],
+  "call": {
+    "ticker": "HDFCBANK",
+    "core_call": "SELL",
+    "final_call": "SELL",
+    "C": -0.10912616689862237,
+    "rank": 2,
+    "universe_size": 2,
+    "target_price": 726.1993418342256,
+    "price": 857.25,
+    "expected_return_12m": -0.15287332536106668,
+    "range": {
+      "bear": 394.30412401440304,
+      "base": 594.8679997244668,
+      "bull": 903.676260807534
+    },
+    "conviction": 0.041831697311138574,
+    "K": 0.3833333333333333,
+    "top_signals": [
+      {
+        "signal": "V",
+        "contribution": -0.22930998804160005
+      },
+      {
+        "signal": "Q",
+        "contribution": 0.16624054477504852
+      },
+      {
+        "signal": "R",
+        "contribution": -0.04605672363207084
+      }
+    ],
+    "signals": {
+      "V": -0.5095777512035556,
+      "Q": 0.6649621791001941,
+      "M": null,
+      "R": 0.30704482421380563,
+      "MoS": -0.15287332536106668
+    },
+    "reasons": [
+      "C = -0.109, rank 2 of 2 (a fifth is 1)",
+      "bottom fifth, MoS -15.3% <= -10%"
+    ],
+    "overlays": [],
+    "what_would_change_the_call": [
+      "SELL lapses if the price falls below 806.89 (MoS above -10%) or if C leaves the bottom fifth",
+      "BUY needs the price at or below 660.18 (MoS +10% or more), C in the top fifth and K of 0.60 or more",
+      "BUY is blocked while K is below 0.60 (now 0.38)"
+    ]
+  },
+  "status": [
+    "Gate 2 warnings accepted with lower confidence by Supervisor triage",
+    "DEGRADED: no news model"
+  ],
+  "trace": [
+    {
+      "node": "analyse",
+      "seconds": 0.0,
+      "at_utc": "2026-12-03T08:04:44+00:00",
+      "core_call": "NO CALL"
+    },
+    {
+      "node": "triage",
+      "seconds": 1.671,
+      "at_utc": "2026-12-03T08:04:46+00:00",
+      "attempt": 1,
+      "action": "switch_playbook",
+      "target": "residual_income",
+      "allowed": true,
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "node": "triage",
+      "seconds": 55.482,
+      "at_utc": "2026-12-03T08:05:42+00:00",
+      "attempt": 2,
+      "action": "accept_with_lower_confidence",
+      "target": "method_dispersion",
+      "allowed": true,
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "node": "news",
+      "seconds": 0.0,
+      "at_utc": "2026-12-03T08:05:42+00:00",
+      "skipped": "no client"
+    },
+    {
+      "node": "decide",
+      "seconds": 0.0,
+      "at_utc": "2026-12-03T08:05:42+00:00",
+      "core": "SELL",
+      "final": "SELL",
+      "overlays": []
+    },
+    {
+      "node": "ledger",
+      "seconds": 0.0,
+      "at_utc": "2026-12-03T08:05:42+00:00",
+      "entries": 60
+    },
+    {
+      "node": "thesis",
+      "seconds": 8.604,
+      "at_utc": "2026-12-03T08:05:50+00:00",
+      "attempt": 1,
+      "parsed": true,
+      "model": "openai/gpt-oss-120b",
+      "tokens": 4639
+    },
+    {
+      "node": "factcheck",
+      "seconds": 0.096,
+      "at_utc": "2026-12-03T08:05:50+00:00",
+      "passed": true,
+      "sentences": 10,
+      "missing_sections": [],
+      "failed": 0,
+      "numbers": 27
+    },
+    {
+      "node": "finalise",
+      "seconds": 0.0,
+      "at_utc": "2026-12-03T08:05:50+00:00",
+      "kept": 10,
+      "removed": 0
+    },
+    {
+      "node": "render",
+      "seconds": 0.0,
+      "at_utc": "2026-12-03T08:05:50+00:00"
+    }
+  ],
+  "final_sentences": [
+    {
+      "section": "summary",
+      "text": "The engine assigns a core and final call of SELL, driven by a composite score C of \u20130.11, a margin of safety of \u201315.3%, and a rank of 2 out of 2 placing the stock in the bottom fifth of the universe.",
+      "cite": [
+        "S:HDFCBANK:core_call",
+        "S:HDFCBANK:final_call",
+        "S:HDFCBANK:C",
+        "S:HDFCBANK:mos",
+        "S:HDFCBANK:rank",
+        "S:HDFCBANK:universe_size",
+        "S:HDFCBANK:rule_fifth"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "summary",
+      "text": "Both the margin of safety (\u201315.3%) and the confidence K (+0.38) fall short of the design thresholds of \u201310% for a sell signal and 0.60 for a buy confidence, respectively, reinforcing the sell recommendation.",
+      "cite": [
+        "S:HDFCBANK:mos",
+        "S:HDFCBANK:rule_mos_sell",
+        "S:HDFCBANK:K",
+        "S:HDFCBANK:rule_k_buy"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "summary",
+      "text": "Signal V is negative (\u20130.51) while Q (+0.66) and R (+0.31) are positive, indicating mixed momentum but not enough to offset the negative valuation metrics.",
+      "cite": [
+        "S:HDFCBANK:V",
+        "S:HDFCBANK:Q",
+        "S:HDFCBANK:R"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "valuation",
+      "text": "The current share price is Rs\u202f857.25, above the intrinsic value estimate of Rs\u202f594.87 and the target price of Rs\u202f726.20, implying limited upside.",
+      "cite": [
+        "M:HDFCBANK:price",
+        "V:HDFCBANK:intrinsic",
+        "S:HDFCBANK:target_price"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "valuation",
+      "text": "Relative valuation methods suggest a median value of Rs\u202f1,032.64, further confirming that the market price is substantially higher than model-based estimates.",
+      "cite": [
+        "V:HDFCBANK:relative"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "valuation",
+      "text": "Even the bear-case scenario values the share at Rs\u202f394.30, well below the market price, highlighting the downside risk.",
+      "cite": [
+        "V:HDFCBANK:scenario_bear"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "quality_and_risk",
+      "text": "Asset quality metrics show a GNPA ratio around 1.1\u20111.3% and an NNPA ratio of 0.4%, with provision coverage near 67%.",
+      "cite": [
+        "D:HDFCBANK:gnpa_ratio:2026-03-31:p400",
+        "D:HDFCBANK:gnpa_ratio:2025-03-31:p400",
+        "D:HDFCBANK:nnpa_ratio:2026-03-31:p400",
+        "D:HDFCBANK:provision_coverage:2026-03-31:p400"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "quality_and_risk",
+      "text": "Capital adequacy is strong, with a CAR of 19.7% and CET1 of 17.3%, comfortably above the regulatory minimum of 11.9%.",
+      "cite": [
+        "D:HDFCBANK:car_total:2026-03-31:p378",
+        "D:HDFCBANK:cet1:2026-03-31:p378",
+        "D:HDFCBANK:car_minimum:2026-03-31:p377"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "quality_and_risk",
+      "text": "The CASA ratio stands at 34.1%, deposits total Rs\u202f3,105,251\u202fCr and advances Rs\u202f2,937,166\u202fCr, while the balance\u2011sheet risk pillar score is 30.7, indicating higher relative risk.",
+      "cite": [
+        "D:HDFCBANK:casa_ratio:2026-03-31:p255",
+        "D:HDFCBANK:deposits:2026-03-31:p255",
+        "D:HDFCBANK:advances:2026-03-31:p255",
+        "S:HDFCBANK:risk_balance_sheet"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "news",
+      "text": "No news items were identified.",
+      "cite": [],
+      "ok": true,
+      "problems": []
+    }
+  ],
+  "llm": {
+    "calls": 3,
+    "tokens": 6303,
+    "model": "openai/gpt-oss-120b"
+  }
+}

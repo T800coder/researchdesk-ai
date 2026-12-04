@@ -1,0 +1,162 @@
+{
+  "counts": {
+    "VERIFIED": 20,
+    "MISMATCH": 2
+  },
+  "items": [
+    {
+      "entity": "INFY",
+      "field": "revenue",
+      "period_end": "2026-03-31",
+      "diff_pct": 0.0,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "INFY",
+      "field": "revenue",
+      "period_end": "2025-03-31",
+      "diff_pct": 0.0,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "INFY",
+      "field": "net_profit",
+      "period_end": "2026-03-31",
+      "diff_pct": 0.0,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "INFY",
+      "field": "net_profit",
+      "period_end": "2025-03-31",
+      "diff_pct": 0.0,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "INFY",
+      "field": "shareholders_equity",
+      "period_end": "2026-03-31",
+      "diff_pct": 0.0,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "INFY",
+      "field": "shareholders_equity",
+      "period_end": "2025-03-31",
+      "diff_pct": 0.0,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "INFY",
+      "field": "cash_and_cash_equivalents",
+      "period_end": "2026-03-31",
+      "diff_pct": 0.0,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "INFY",
+      "field": "cash_and_cash_equivalents",
+      "period_end": "2025-03-31",
+      "diff_pct": 0.0,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "INFY",
+      "field": "total_assets",
+      "period_end": "2026-03-31",
+      "diff_pct": 1.0765,
+      "status": "MISMATCH"
+    },
+    {
+      "entity": "INFY",
+      "field": "total_assets",
+      "period_end": "2025-03-31",
+      "diff_pct": 0.7441,
+      "status": "MISMATCH"
+    },
+    {
+      "entity": "HDFCBANK",
+      "field": "total_assets",
+      "period_end": "2026-03-31",
+      "diff_pct": 0.0069,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "HDFCBANK",
+      "field": "total_assets",
+      "period_end": "2025-03-31",
+      "diff_pct": 0.007,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "HDFCBANK",
+      "field": "total_assets",
+      "period_end": "2024-03-31",
+      "diff_pct": 0.0,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "HDFCBANK",
+      "field": "net_profit",
+      "period_end": "2026-03-31",
+      "diff_pct": 0.0,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "HDFCBANK",
+      "field": "net_profit",
+      "period_end": "2025-03-31",
+      "diff_pct": 0.0,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "HDFCBANK",
+      "field": "net_profit",
+      "period_end": "2024-03-31",
+      "diff_pct": 0.0,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "HDFCBANK",
+      "field": "shareholders_equity",
+      "period_end": "2026-03-31",
+      "diff_pct": 0.0,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "HDFCBANK",
+      "field": "shareholders_equity",
+      "period_end": "2025-03-31",
+      "diff_pct": 0.0,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "HDFCBANK",
+      "field": "shareholders_equity",
+      "period_end": "2024-03-31",
+      "diff_pct": 0.0,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "HDFCBANK",
+      "field": "equity_share_capital",
+      "period_end": "2026-03-31",
+      "diff_pct": 0.0,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "HDFCBANK",
+      "field": "equity_share_capital",
+      "period_end": "2025-03-31",
+      "diff_pct": 0.0,
+      "status": "VERIFIED"
+    },
+    {
+      "entity": "HDFCBANK",
+      "field": "equity_share_capital",
+      "period_end": "2024-03-31",
+      "diff_pct": 0.0,
+      "status": "VERIFIED"
+    }
+  ]
+}

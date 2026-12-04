@@ -1,0 +1,12 @@
+== run at 2026-11-29T15:27:43Z
+curl: (22) The requested URL returned error: 403
+shasum: data/raw/filings/INFY/consolidated_FY2026.pdf: No such file or directory
+du: data/raw/filings/INFY/consolidated_FY2026.pdf: No such file or directory
+OK       data/raw/filings/INFY/consolidated_FY2026.pdf  <- https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/2025-26/consolidated.pdf
+curl: (22) The requested URL returned error: 403
+shasum: data/raw/filings/INFY/consolidated_FY2025.pdf: No such file or directory
+du: data/raw/filings/INFY/consolidated_FY2025.pdf: No such file or directory
+OK       data/raw/filings/INFY/consolidated_FY2025.pdf  <- https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/2024-25/consolidated.pdf
+OK   ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848   19M  data/raw/filings/HDFCBANK/annual_report_FY2026.pdf  <- https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2025-26/reports/HDFC_Bank_IR26.pdf
+OK   2a1879eee544526b7cecacb5380c2664f92e0d031361f5d54ffe55370c9487ea  9.9M  data/raw/filings/HDFCBANK/annual_report_FY2025.pdf  <- https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2024-25/HDFC_Bank_Annual_Report_2024_25-310202.pdf
+== done

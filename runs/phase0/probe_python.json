@@ -1,0 +1,287 @@
+{
+  "probe_version": "2.0.0.dev0",
+  "run_at_utc": "2026-11-12T13:10:40+00:00",
+  "python": "3.14.6",
+  "platform": "Darwin 27.3.0 arm64",
+  "checks": [
+    {
+      "ok": true,
+      "ticker": "INFY.NS",
+      "rows": 7746,
+      "first_date": "1996-01-01",
+      "last_date": "2026-11-12",
+      "last_close": 1151.199951171875,
+      "splits": {
+        "1997-08-19": 2.0,
+        "1999-02-10": 2.0,
+        "2000-01-27": 2.0,
+        "2004-07-01": 4.0,
+        "2006-07-13": 2.0,
+        "2014-12-02": 2.0,
+        "2015-06-15": 2.0,
+        "2018-09-04": 2.0
+      },
+      "columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Adj Close",
+        "Volume",
+        "Dividends",
+        "Stock Splits"
+      ],
+      "check": "yahoo_prices",
+      "seconds": 8.96
+    },
+    {
+      "ok": true,
+      "ticker": "INFY.NS",
+      "income_annual": {
+        "years": 5,
+        "periods": [
+          "2026-03-31",
+          "2025-03-31",
+          "2024-03-31",
+          "2023-03-31",
+          "2022-03-31"
+        ],
+        "line_items": 53,
+        "sample_items": [
+          "Tax Effect Of Unusual Items",
+          "Tax Rate For Calcs",
+          "Normalized EBITDA",
+          "Total Unusual Items",
+          "Total Unusual Items Excluding Goodwill",
+          "Net Income From Continuing Operation Net Minority Interest",
+          "Reconciled Depreciation",
+          "Reconciled Cost Of Revenue",
+          "EBITDA",
+          "EBIT",
+          "Net Interest Income",
+          "Interest Expense"
+        ]
+      },
+      "balance_annual": {
+        "years": 5,
+        "periods": [
+          "2026-03-31",
+          "2025-03-31",
+          "2024-03-31",
+          "2023-03-31",
+          "2022-03-31"
+        ],
+        "line_items": 92,
+        "sample_items": [
+          "Treasury Shares Number",
+          "Ordinary Shares Number",
+          "Share Issued",
+          "Total Debt",
+          "Tangible Book Value",
+          "Invested Capital",
+          "Working Capital",
+          "Net Tangible Assets",
+          "Capital Lease Obligations",
+          "Common Stock Equity",
+          "Total Capitalization",
+          "Total Equity Gross Minority Interest"
+        ]
+      },
+      "cashflow_annual": {
+        "years": 5,
+        "periods": [
+          "2026-03-31",
+          "2025-03-31",
+          "2024-03-31",
+          "2023-03-31",
+          "2022-03-31"
+        ],
+        "line_items": 51,
+        "sample_items": [
+          "Free Cash Flow",
+          "Repurchase Of Capital Stock",
+          "Repayment Of Debt",
+          "Capital Expenditure",
+          "End Cash Position",
+          "Beginning Cash Position",
+          "Effect Of Exchange Rate Changes",
+          "Changes In Cash",
+          "Financing Cash Flow",
+          "Cash Flow From Continuing Financing Activities",
+          "Net Other Financing Charges",
+          "Proceeds From Stock Option Exercised"
+        ]
+      },
+      "info_fields": {
+        "currency": "INR",
+        "financialCurrency": "USD",
+        "sharesOutstanding": 4050376561,
+        "marketCap": 4662793076736,
+        "sector": "Technology"
+      },
+      "check": "yahoo_statements",
+      "seconds": 1.73
+    },
+    {
+      "ok": true,
+      "ticker": "HDFCBANK.NS",
+      "rows": 7746,
+      "first_date": "1996-01-01",
+      "last_date": "2026-11-12",
+      "last_close": 812.2999877929688,
+      "splits": {
+        "2011-07-14": 5.0,
+        "2019-09-19": 2.0,
+        "2025-08-26": 2.0
+      },
+      "columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Adj Close",
+        "Volume",
+        "Dividends",
+        "Stock Splits"
+      ],
+      "check": "yahoo_prices_bank",
+      "seconds": 0.38
+    },
+    {
+      "ok": true,
+      "ticker": "HDFCBANK.NS",
+      "income_annual": {
+        "years": 4,
+        "periods": [
+          "2026-03-31",
+          "2025-03-31",
+          "2024-03-31",
+          "2023-03-31"
+        ],
+        "line_items": 41,
+        "sample_items": [
+          "Tax Effect Of Unusual Items",
+          "Tax Rate For Calcs",
+          "Total Unusual Items",
+          "Total Unusual Items Excluding Goodwill",
+          "Net Income From Continuing Operation Net Minority Interest",
+          "Reconciled Depreciation",
+          "Net Interest Income",
+          "Interest Expense",
+          "Interest Income",
+          "Normalized Income",
+          "Net Income From Continuing And Discontinued Operation",
+          "Diluted Average Shares"
+        ]
+      },
+      "balance_annual": {
+        "years": 4,
+        "periods": [
+          "2026-03-31",
+          "2025-03-31",
+          "2024-03-31",
+          "2023-03-31"
+        ],
+        "line_items": 61,
+        "sample_items": [
+          "Treasury Shares Number",
+          "Ordinary Shares Number",
+          "Share Issued",
+          "Net Debt",
+          "Total Debt",
+          "Tangible Book Value",
+          "Invested Capital",
+          "Net Tangible Assets",
+          "Capital Lease Obligations",
+          "Common Stock Equity",
+          "Total Capitalization",
+          "Total Equity Gross Minority Interest"
+        ]
+      },
+      "cashflow_annual": {
+        "years": 4,
+        "periods": [
+          "2026-03-31",
+          "2025-03-31",
+          "2024-03-31",
+          "2023-03-31"
+        ],
+        "line_items": 66,
+        "sample_items": [
+          "Free Cash Flow",
+          "Repurchase Of Capital Stock",
+          "Repayment Of Debt",
+          "Issuance Of Debt",
+          "Issuance Of Capital Stock",
+          "Capital Expenditure",
+          "Interest Paid Supplemental Data",
+          "Income Tax Paid Supplemental Data",
+          "End Cash Position",
+          "Other Cash Adjustment Outside Changein Cash",
+          "Beginning Cash Position",
+          "Effect Of Exchange Rate Changes"
+        ]
+      },
+      "info_fields": {
+        "currency": "INR",
+        "financialCurrency": "INR",
+        "sharesOutstanding": 15432293490,
+        "marketCap": 12535651631104,
+        "sector": "Financial Services"
+      },
+      "check": "yahoo_statements_bank",
+      "seconds": 0.96
+    },
+    {
+      "ok": true,
+      "query": "Infosys",
+      "items": 58,
+      "oldest": "2017-05-23",
+      "newest": "2026-11-12",
+      "sample_titles": [
+        "Six researchers win Infosys Science Foundation prizes for 2026 - The Hindu",
+        "6 researchers win Infosys Prize 2026. From climate change economist to quantum physicist - ThePrint",
+        "Infosys Science Foundation announces six winners of Infosys Prize 2026 - BusinessLine",
+        "Infosys Prize 2026 honours six young researchers across science & arts - The Economic Times",
+        "Six Researchers Receive Infosys Prize 2026 - GK Today"
+      ],
+      "check": "google_news",
+      "seconds": 0.59
+    },
+    {
+      "ok": true,
+      "status": 200,
+      "robots_txt": "User-agent: *\n\nDisallow: /user/*\nDisallow: /*?q=\nDisallow: /*?*&q=\nDisallow: /*?sort=\nDisallow: /*?*&sort=\nDisallow: /*?limit=\nDisallow: /*?*&limit=\nDisallow: /*?page=\nDisallow: /*?*&page=\nDisallow: /screens/*?order=\nDisallow: /screens/*?*&order=\nDisallow: /screens/*?include_old=\nDisallow: /screens/*?*&include_old=\nDisallow: /company/source/quarter/*\nDisallow: /login/google/\nDisallow: /login/apple/\n\nSitemap: https://www.screener.in/sitemap.xml\n",
+      "profit_loss_columns": [
+        "Mar 2015",
+        "Mar 2016",
+        "Mar 2017",
+        "Mar 2018",
+        "Mar 2019",
+        "Mar 2020",
+        "Mar 2021",
+        "Mar 2022",
+        "Mar 2023",
+        "Mar 2024",
+        "Mar 2025",
+        "Mar 2026",
+        "TTM"
+      ],
+      "annual_columns": 12,
+      "check": "screener",
+      "seconds": 0.11
+    },
+    {
+      "ok": true,
+      "skipped": "GROQ_API_KEY not set",
+      "check": "groq",
+      "seconds": 0.0
+    },
+    {
+      "ok": true,
+      "models": [],
+      "check": "ollama",
+      "seconds": 0.0
+    }
+  ]
+}

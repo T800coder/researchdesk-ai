@@ -1,0 +1,19 @@
+ticker,business_model,rationale,reviewed
+INFY,non_financial,IT services; no lending or insurance arm,claude 2026-11-30; owner review pending
+TCS,non_financial,IT services; no lending or insurance arm,claude 2026-11-30; owner review pending
+HDFCBANK,bank,Scheduled commercial bank,claude 2026-11-30; owner review pending
+ICICIBANK,bank,Scheduled commercial bank,claude 2026-11-30; owner review pending
+RELIANCE,conglomerate,Energy; retail; telecom and a financial-services stake in one consolidated set,claude 2026-11-30; owner review pending
+ITC,non_financial,FMCG; agri; paper; no lending or insurance arm,claude 2026-11-30; owner review pending
+SUNPHARMA,non_financial,Pharmaceuticals,claude 2026-11-30; owner review pending
+BAJFINANCE,nbfc,Deposit-taking NBFC,claude 2026-11-30; owner review pending
+MARUTI,non_financial,Automobiles,claude 2026-11-30; owner review pending
+LT,conglomerate,Consolidated figures include L&T Finance (an NBFC) alongside engineering and IT,claude 2026-11-30; owner review pending
+HCLTECH,non_financial,IT services; no lending or insurance arm,claude 2026-11-30; owner review pending
+WIPRO,non_financial,IT services; no lending or insurance arm,claude 2026-11-30; owner review pending
+TECHM,non_financial,IT services; no lending or insurance arm,claude 2026-11-30; owner review pending
+LTM,non_financial,IT services (formerly LTIMindtree); no lending or insurance arm,claude 2026-11-30; owner review pending
+KOTAKBANK,bank,Scheduled commercial bank; consolidated figures include insurance and broking subsidiaries,claude 2026-11-30; owner review pending
+AXISBANK,bank,Scheduled commercial bank,claude 2026-11-30; owner review pending
+INDUSINDBK,bank,Scheduled commercial bank,claude 2026-11-30; owner review pending
+SBIN,bank,Public-sector bank; consolidated figures include insurance subsidiaries,claude 2026-11-30; owner review pending

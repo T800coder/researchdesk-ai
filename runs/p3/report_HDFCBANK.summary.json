@@ -1,0 +1,94 @@
+{
+ "ticker": "HDFCBANK",
+ "core_call": "SELL",
+ "final_call": "SELL",
+ "overlays": [],
+ "status": [],
+ "gate2_passed": true,
+ "gate2_checks": {
+  "method_fit": "PASS",
+  "terminal_value_share": "PASS",
+  "math_validity": "PASS",
+  "input_sanity": "PASS",
+  "implied_multiple": "PASS",
+  "extreme_gap": "PASS",
+  "method_dispersion": "WARN"
+ },
+ "factcheck": {
+  "attempts": 1,
+  "per_attempt": [
+   {
+    "attempt": 1,
+    "parsed": true,
+    "passed": true,
+    "sentences": 8,
+    "missing_sections": [],
+    "failed": 0
+   }
+  ],
+  "last_draft_passed": true,
+  "sentences_in_last_draft": 8,
+  "numbers_checked_last_draft": 26,
+  "sentences_kept": 8,
+  "sentences_removed": 0,
+  "missing_sections_final": [],
+  "numbers_in_report_thesis": 26,
+  "unverified_numbers_in_report": 0
+ },
+ "ledger_entries": 93,
+ "news": {
+  "reused_from": "report_HDFCBANK_20261130T083551Z.json",
+  "headlines": 20,
+  "about_company": 8,
+  "unclassified": 0,
+  "overlay_triggered": false
+ },
+ "llm": {
+  "calls": 1,
+  "budget": 25,
+  "tokens": 5342,
+  "thesis_model": "openai/gpt-oss-120b",
+  "thesis_prompt": "thesis-v3",
+  "news_prompt": "news-v1"
+ },
+ "trace": [
+  {
+   "node": "analyse",
+   "seconds": 0.0
+  },
+  {
+   "node": "news",
+   "seconds": 0.0
+  },
+  {
+   "node": "decide",
+   "seconds": 0.0
+  },
+  {
+   "node": "ledger",
+   "seconds": 0.0
+  },
+  {
+   "node": "thesis",
+   "seconds": 58.095
+  },
+  {
+   "node": "factcheck",
+   "seconds": 0.002
+  },
+  {
+   "node": "finalise",
+   "seconds": 0.0
+  },
+  {
+   "node": "render",
+   "seconds": 0.0
+  }
+ ],
+ "manifest": {
+  "run_at_utc": "2026-12-03T07:32:05+00:00",
+  "git_commit": "90fd067b70a6e59b17567381b919af36af3c3306",
+  "batch_file": "batch_20261203T073001.json",
+  "batch_sha256": "b53849eda4fc057d5e9c9a0da718dad124fe410c394851b98270382d2c31f57c"
+ }
+}

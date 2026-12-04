@@ -1,0 +1,39 @@
+{
+  "yahoo_run": "20261129T150456Z",
+  "tolerance_pct": 1.0,
+  "counts": {
+    "INFY:net_profit": {
+      "SKIPPED_CURRENCY(USD)": 5
+    },
+    "INFY:shareholders_equity": {
+      "SKIPPED_CURRENCY(USD)": 5
+    },
+    "INFY:total_assets": {
+      "SKIPPED_CURRENCY(USD)": 5
+    },
+    "INFY:shares_outstanding": {
+      "MISSING": 1,
+      "MATCH": 4
+    },
+    "INFY:price_at_year_end": {
+      "MATCH": 10
+    },
+    "HDFCBANK:net_profit": {
+      "MISMATCH": 4
+    },
+    "HDFCBANK:shareholders_equity": {
+      "MATCH": 1,
+      "MISMATCH": 3
+    },
+    "HDFCBANK:total_assets": {
+      "MISMATCH": 4
+    },
+    "HDFCBANK:shares_outstanding": {
+      "MISMATCH": 3,
+      "MATCH": 1
+    },
+    "HDFCBANK:price_at_year_end": {
+      "MATCH": 10
+    }
+  }
+}

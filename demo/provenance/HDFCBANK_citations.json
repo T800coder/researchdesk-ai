@@ -1,0 +1,720 @@
+{
+  "M:HDFCBANK:price": {
+    "label": "Share price (last close)",
+    "display": "Rs 857.25",
+    "source": "NSE closing price, 2026-11-27 (cited fact; DESIGN 14.2)"
+  },
+  "C:HDFCBANK:rf": {
+    "label": "Risk-free rate (10-year G-sec)",
+    "display": "7.3%",
+    "source": "Trading Economics https://tradingeconomics.com/india/government-bond-yield (2026-11-27)"
+  },
+  "C:HDFCBANK:erp": {
+    "label": "Equity risk premium (D12 assumption)",
+    "display": "5.5%",
+    "source": "DESIGN.md D12"
+  },
+  "C:HDFCBANK:beta": {
+    "label": "Beta, Blume-adjusted",
+    "display": "1.00",
+    "source": "DESIGN.md 14.2 filings-only mode"
+  },
+  "C:HDFCBANK:ke": {
+    "label": "Cost of equity",
+    "display": "12.8%",
+    "source": "rf; beta; erp"
+  },
+  "C:HDFCBANK:g_terminal": {
+    "label": "Terminal growth",
+    "display": "5.5%",
+    "source": "DESIGN.md D26"
+  },
+  "C:HDFCBANK:roe_0": {
+    "label": "Return on equity, FY ending 2026-03-31",
+    "display": "13.7%",
+    "source": "annual_report:annual_report_FY2026.pdf:p477 (PDF p.472); annual_report:annual_report_FY2026.pdf:p476 (PDF p.471); annual_report:annual_report_FY2026.pdf:p476 (PDF p.471)"
+  },
+  "C:HDFCBANK:roe_long": {
+    "label": "Return on equity, 5-year median",
+    "display": "16.1%",
+    "source": "annual_report:annual_report_FY2026.pdf:p238-239 (PDF p.234)"
+  },
+  "C:HDFCBANK:payout": {
+    "label": "Dividend payout",
+    "display": "27.2%",
+    "source": "annual_report:annual_report_FY2026.pdf:p479 (PDF p.474); annual_report:annual_report_FY2026.pdf:p477 (PDF p.472)"
+  },
+  "C:HDFCBANK:book_value_0": {
+    "label": "Book value, 2026-03-31",
+    "display": "Rs 586,059 Cr",
+    "source": "annual_report:annual_report_FY2026.pdf:p476 (PDF p.471)"
+  },
+  "C:HDFCBANK:eps_0": {
+    "label": "EPS, FY ending 2026-03-31",
+    "display": "Rs 49.39",
+    "source": "annual_report:annual_report_FY2026.pdf:p477 (PDF p.472)"
+  },
+  "C:HDFCBANK:bvps_0": {
+    "label": "Book value per share, 2026-03-31",
+    "display": "Rs 380.72",
+    "source": "annual_report:annual_report_FY2026.pdf:p476 (PDF p.471)"
+  },
+  "C:HDFCBANK:pe_median_5y": {
+    "label": "P/E, own 5-year median",
+    "display": "20.3x",
+    "source": "annual_report:annual_report_FY2026.pdf:p238-239 (PDF p.234)"
+  },
+  "C:HDFCBANK:pb_median_5y": {
+    "label": "P/B, own 5-year median",
+    "display": "2.8x",
+    "source": "annual_report:annual_report_FY2026.pdf:p238-239 (PDF p.234); annual_report:annual_report_FY2026.pdf:p238-239 (PDF p.234)"
+  },
+  "V:HDFCBANK:intrinsic": {
+    "label": "Intrinsic value per share",
+    "display": "Rs 594.87",
+    "source": "residual_income"
+  },
+  "V:HDFCBANK:scenario_bear": {
+    "label": "Value per share, bear case",
+    "display": "Rs 394.30",
+    "source": "documented scenario shifts (D29)"
+  },
+  "V:HDFCBANK:scenario_base": {
+    "label": "Value per share, base case",
+    "display": "Rs 594.87",
+    "source": "documented scenario shifts (D29)"
+  },
+  "V:HDFCBANK:scenario_bull": {
+    "label": "Value per share, bull case",
+    "display": "Rs 903.68",
+    "source": "documented scenario shifts (D29)"
+  },
+  "V:HDFCBANK:relative": {
+    "label": "Relative value per share (median of methods)",
+    "display": "Rs 1,032.64",
+    "source": "own 5-year history; no peer set on file"
+  },
+  "V:HDFCBANK:relative_pe": {
+    "label": "Relative value from pe",
+    "display": "Rs 1,003.08",
+    "source": "own 5-year history; no peer set on file"
+  },
+  "V:HDFCBANK:relative_pb": {
+    "label": "Relative value from pb",
+    "display": "Rs 1,062.19",
+    "source": "own 5-year history; no peer set on file"
+  },
+  "V:HDFCBANK:justified_pb": {
+    "label": "Justified P/B at long-run ROE",
+    "display": "1.5x",
+    "source": "(ROE - g) / (Ke - g)"
+  },
+  "S:HDFCBANK:risk_balance_sheet": {
+    "label": "Risk pillar score, balance sheet (higher is riskier)",
+    "display": "30.7",
+    "source": "DESIGN 7.4 anchors"
+  },
+  "C:HDFCBANK:roa": {
+    "label": "Return on assets",
+    "display": "1.6%",
+    "source": "net profit / average total assets"
+  },
+  "S:HDFCBANK:V": {
+    "label": "Signal V",
+    "display": "-0.51",
+    "source": "DESIGN 8.1"
+  },
+  "S:HDFCBANK:Q": {
+    "label": "Signal Q",
+    "display": "+0.66",
+    "source": "DESIGN 8.1"
+  },
+  "S:HDFCBANK:R": {
+    "label": "Signal R",
+    "display": "+0.31",
+    "source": "DESIGN 8.1"
+  },
+  "S:HDFCBANK:mos": {
+    "label": "Margin of safety on the blended value",
+    "display": "-15.3%",
+    "source": "blended / price - 1"
+  },
+  "S:HDFCBANK:C": {
+    "label": "Composite score C",
+    "display": "-0.11",
+    "source": "decision engine"
+  },
+  "S:HDFCBANK:K": {
+    "label": "Confidence K",
+    "display": "+0.38",
+    "source": "decision engine"
+  },
+  "S:HDFCBANK:conviction": {
+    "label": "Conviction |C| x K",
+    "display": "+0.04",
+    "source": "decision engine"
+  },
+  "S:HDFCBANK:target_price": {
+    "label": "Target price (blended value)",
+    "display": "Rs 726.20",
+    "source": "decision engine"
+  },
+  "S:HDFCBANK:expected_return_12m": {
+    "label": "Expected 12-month return",
+    "display": "-15.3%",
+    "source": "decision engine"
+  },
+  "S:HDFCBANK:rank": {
+    "label": "Rank of C in the covered universe",
+    "display": "2",
+    "source": "decision engine"
+  },
+  "S:HDFCBANK:universe_size": {
+    "label": "Covered universe size",
+    "display": "2",
+    "source": "decision engine"
+  },
+  "S:HDFCBANK:rule_mos_buy": {
+    "label": "Design rule: BUY needs a margin of safety of at least",
+    "display": "10.0%",
+    "source": "DESIGN 8.2 (fixed before any run)"
+  },
+  "S:HDFCBANK:rule_mos_sell": {
+    "label": "Design rule: SELL needs a margin of safety of at most",
+    "display": "-10.0%",
+    "source": "DESIGN 8.2 (fixed before any run)"
+  },
+  "S:HDFCBANK:rule_k_buy": {
+    "label": "Design rule: BUY needs confidence K of at least",
+    "display": "0.60",
+    "source": "DESIGN 8.2 (fixed before any run)"
+  },
+  "S:HDFCBANK:rule_completeness": {
+    "label": "Design rule: NO CALL below data completeness of",
+    "display": "70.0%",
+    "source": "DESIGN 8.2 (fixed before any run)"
+  },
+  "S:HDFCBANK:rule_fifth": {
+    "label": "Design rule: top and bottom share of the universe",
+    "display": "20.0%",
+    "source": "DESIGN 8.2 (fixed before any run)"
+  },
+  "S:HDFCBANK:core_call": {
+    "label": "Core call",
+    "display": "SELL",
+    "source": "decision engine"
+  },
+  "S:HDFCBANK:final_call": {
+    "label": "Final call",
+    "display": "SELL",
+    "source": "decision engine + overlays"
+  },
+  "D:HDFCBANK:gnpa_ratio:2026-03-31:p400": {
+    "entity": "HDFCBANK",
+    "metric": "gnpa_ratio",
+    "period_end": "2026-03-31",
+    "value": 0.0115,
+    "unit": "ratio",
+    "document": "HDFC Bank Integrated Annual Report 2025-26",
+    "page": "400",
+    "quote": "Gross non-performing assets to gross advances 1.15% 1.33%",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848"
+  },
+  "D:HDFCBANK:gnpa_ratio:2025-03-31:p400": {
+    "entity": "HDFCBANK",
+    "metric": "gnpa_ratio",
+    "period_end": "2025-03-31",
+    "value": 0.0133,
+    "unit": "ratio",
+    "document": "HDFC Bank Integrated Annual Report 2025-26",
+    "page": "400",
+    "quote": "Gross non-performing assets to gross advances 1.15% 1.33%",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848"
+  },
+  "D:HDFCBANK:gnpa_ratio:2024-03-31:p210": {
+    "entity": "HDFCBANK",
+    "metric": "gnpa_ratio",
+    "period_end": "2024-03-31",
+    "value": 0.0124,
+    "unit": "ratio",
+    "document": "HDFC Bank Integrated Annual Report 2024-25",
+    "page": "210",
+    "quote": "per cent of Gross Advances, as against 1.24 per cent in the previous year",
+    "document_sha256": "2a1879eee544526b7cecacb5380c2664f92e0d031361f5d54ffe55370c9487ea"
+  },
+  "D:HDFCBANK:nnpa_ratio:2026-03-31:p400": {
+    "entity": "HDFCBANK",
+    "metric": "nnpa_ratio",
+    "period_end": "2026-03-31",
+    "value": 0.0038,
+    "unit": "ratio",
+    "document": "HDFC Bank Integrated Annual Report 2025-26",
+    "page": "400",
+    "quote": "Net non-performing assets to net advances 0.38% 0.43%",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848"
+  },
+  "D:HDFCBANK:nnpa_ratio:2025-03-31:p400": {
+    "entity": "HDFCBANK",
+    "metric": "nnpa_ratio",
+    "period_end": "2025-03-31",
+    "value": 0.0043,
+    "unit": "ratio",
+    "document": "HDFC Bank Integrated Annual Report 2025-26",
+    "page": "400",
+    "quote": "Net non-performing assets to net advances 0.38% 0.43%",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848"
+  },
+  "D:HDFCBANK:provision_coverage:2026-03-31:p400": {
+    "entity": "HDFCBANK",
+    "metric": "provision_coverage",
+    "period_end": "2026-03-31",
+    "value": 0.6721,
+    "unit": "ratio",
+    "document": "HDFC Bank Integrated Annual Report 2025-26",
+    "page": "400",
+    "quote": "Provision coverage ratio 67.21% 67.86%",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848"
+  },
+  "D:HDFCBANK:provision_coverage:2025-03-31:p400": {
+    "entity": "HDFCBANK",
+    "metric": "provision_coverage",
+    "period_end": "2025-03-31",
+    "value": 0.6786,
+    "unit": "ratio",
+    "document": "HDFC Bank Integrated Annual Report 2025-26",
+    "page": "400",
+    "quote": "Provision coverage ratio 67.21% 67.86%",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848"
+  },
+  "D:HDFCBANK:car_total:2026-03-31:p378": {
+    "entity": "HDFCBANK",
+    "metric": "car_total",
+    "period_end": "2026-03-31",
+    "value": 0.1971,
+    "unit": "ratio",
+    "document": "HDFC Bank Integrated Annual Report 2025-26",
+    "page": "378",
+    "quote": "Capital adequacy ratios under Basel III ... Total 19.71% 19.55%",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848"
+  },
+  "D:HDFCBANK:car_total:2025-03-31:p378": {
+    "entity": "HDFCBANK",
+    "metric": "car_total",
+    "period_end": "2025-03-31",
+    "value": 0.1955,
+    "unit": "ratio",
+    "document": "HDFC Bank Integrated Annual Report 2025-26",
+    "page": "378",
+    "quote": "Capital adequacy ratios under Basel III ... Total 19.71% 19.55%",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848"
+  },
+  "D:HDFCBANK:cet1:2026-03-31:p378": {
+    "entity": "HDFCBANK",
+    "metric": "cet1",
+    "period_end": "2026-03-31",
+    "value": 0.1728,
+    "unit": "ratio",
+    "document": "HDFC Bank Integrated Annual Report 2025-26",
+    "page": "378",
+    "quote": "CET 1 17.28% 17.23%",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848"
+  },
+  "D:HDFCBANK:cet1:2025-03-31:p378": {
+    "entity": "HDFCBANK",
+    "metric": "cet1",
+    "period_end": "2025-03-31",
+    "value": 0.1723,
+    "unit": "ratio",
+    "document": "HDFC Bank Integrated Annual Report 2025-26",
+    "page": "378",
+    "quote": "CET 1 17.28% 17.23%",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848"
+  },
+  "D:HDFCBANK:car_minimum:2026-03-31:p377": {
+    "entity": "HDFCBANK",
+    "metric": "car_minimum",
+    "period_end": "2026-03-31",
+    "value": 0.119,
+    "unit": "ratio",
+    "document": "HDFC Bank Integrated Annual Report 2025-26",
+    "page": "377",
+    "quote": "Total capital 11.9 11.7 (minimum ratios include CCB and the D-SIB requirement)",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848"
+  },
+  "D:HDFCBANK:car_minimum:2025-03-31:p377": {
+    "entity": "HDFCBANK",
+    "metric": "car_minimum",
+    "period_end": "2025-03-31",
+    "value": 0.117,
+    "unit": "ratio",
+    "document": "HDFC Bank Integrated Annual Report 2025-26",
+    "page": "377",
+    "quote": "Total capital 11.9 11.7 (minimum ratios include CCB and the D-SIB requirement)",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848"
+  },
+  "D:HDFCBANK:casa_ratio:2026-03-31:p255": {
+    "entity": "HDFCBANK",
+    "metric": "casa_ratio",
+    "period_end": "2026-03-31",
+    "value": 0.341,
+    "unit": "ratio",
+    "document": "HDFC Bank Integrated Annual Report 2025-26",
+    "page": "255",
+    "quote": "CASA Deposits accounted for 34.1 per cent of Total Deposits",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848"
+  },
+  "D:HDFCBANK:casa_ratio:2025-03-31:p210": {
+    "entity": "HDFCBANK",
+    "metric": "casa_ratio",
+    "period_end": "2025-03-31",
+    "value": 0.348,
+    "unit": "ratio",
+    "document": "HDFC Bank Integrated Annual Report 2024-25",
+    "page": "210",
+    "quote": "CASA Deposits accounted for 34.8 per cent of Total Deposits",
+    "document_sha256": "2a1879eee544526b7cecacb5380c2664f92e0d031361f5d54ffe55370c9487ea"
+  },
+  "D:HDFCBANK:deposits:2026-03-31:p255": {
+    "entity": "HDFCBANK",
+    "metric": "deposits",
+    "period_end": "2026-03-31",
+    "value": 3105251.0,
+    "unit": "INR_cr",
+    "document": "HDFC Bank Integrated Annual Report 2025-26",
+    "page": "255",
+    "quote": "Total Deposits rose by 14.4 per cent to 31,05,251 crore from 27,14,715 crore",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848"
+  },
+  "D:HDFCBANK:deposits:2025-03-31:p255": {
+    "entity": "HDFCBANK",
+    "metric": "deposits",
+    "period_end": "2025-03-31",
+    "value": 2714715.0,
+    "unit": "INR_cr",
+    "document": "HDFC Bank Integrated Annual Report 2025-26",
+    "page": "255",
+    "quote": "Total Deposits rose by 14.4 per cent to 31,05,251 crore from 27,14,715 crore",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848"
+  },
+  "D:HDFCBANK:advances:2026-03-31:p255": {
+    "entity": "HDFCBANK",
+    "metric": "advances",
+    "period_end": "2026-03-31",
+    "value": 2937166.0,
+    "unit": "INR_cr",
+    "document": "HDFC Bank Integrated Annual Report 2025-26",
+    "page": "255",
+    "quote": "Advances stood at 29,37,166 crore",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848"
+  },
+  "AR:HDFCBANK:shareholders_equity:2026-03-31": {
+    "value": 586059.47,
+    "unit": "INR_cr",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "471",
+    "printed_page": "476",
+    "line_item": "Consolidated equity (Capital + ESOP + Reserves)",
+    "quote": "1539.34 + 4545.11 + 579975.02"
+  },
+  "AR:HDFCBANK:shareholders_equity:2025-03-31": {
+    "value": 521789.39,
+    "unit": "INR_cr",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "471",
+    "printed_page": "476",
+    "line_item": "Consolidated equity (Capital + ESOP + Reserves)",
+    "quote": "765.22 + 3805.19 + 517218.98"
+  },
+  "AR:HDFCBANK:shareholders_equity:2024-03-31": {
+    "value": 456395.25,
+    "unit": "INR_cr",
+    "document": "annual_report_FY2025.pdf",
+    "document_sha256": "2a1879eee544526b7cecacb5380c2664f92e0d031361f5d54ffe55370c9487ea",
+    "pdf_page": "441",
+    "printed_page": "446",
+    "line_item": "Consolidated equity (Capital + ESOP + Reserves)",
+    "quote": "759.69 + 2652.72 + 452982.84"
+  },
+  "AR:HDFCBANK:net_profit:2026-03-31": {
+    "value": 76025.97,
+    "unit": "INR_cr",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "472",
+    "printed_page": "477",
+    "line_item": "Consolidated Net Profit attributable to group",
+    "quote": "76,025.97"
+  },
+  "AR:HDFCBANK:net_profit:2025-03-31": {
+    "value": 70792.25,
+    "unit": "INR_cr",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "472",
+    "printed_page": "477",
+    "line_item": "Consolidated Net Profit attributable to group",
+    "quote": "70,792.25"
+  },
+  "AR:HDFCBANK:net_profit:2024-03-31": {
+    "value": 64062.04,
+    "unit": "INR_cr",
+    "document": "annual_report_FY2025.pdf",
+    "document_sha256": "2a1879eee544526b7cecacb5380c2664f92e0d031361f5d54ffe55370c9487ea",
+    "pdf_page": "442",
+    "printed_page": "447",
+    "line_item": "Consolidated Net Profit attributable to group",
+    "quote": "64,062.04"
+  },
+  "AR:HDFCBANK:total_assets:2026-03-31": {
+    "value": 4908040.84,
+    "unit": "INR_cr",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "471",
+    "printed_page": "476",
+    "line_item": "Consolidated Balance Sheet Total",
+    "quote": "4,908,040.84"
+  },
+  "AR:HDFCBANK:total_assets:2025-03-31": {
+    "value": 4392417.42,
+    "unit": "INR_cr",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "471",
+    "printed_page": "476",
+    "line_item": "Consolidated Balance Sheet Total",
+    "quote": "4,392,417.42"
+  },
+  "AR:HDFCBANK:total_assets:2024-03-31": {
+    "value": 4030194.26,
+    "unit": "INR_cr",
+    "document": "annual_report_FY2025.pdf",
+    "document_sha256": "2a1879eee544526b7cecacb5380c2664f92e0d031361f5d54ffe55370c9487ea",
+    "pdf_page": "441",
+    "printed_page": "446",
+    "line_item": "Consolidated Balance Sheet Total",
+    "quote": "4,030,194.26"
+  },
+  "AR:HDFCBANK:equity_share_capital:2026-03-31": {
+    "value": 1539.34,
+    "unit": "INR_cr",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "471",
+    "printed_page": "476",
+    "line_item": "Share Capital (Re 1 face value = shares in Cr)",
+    "quote": "1,539.34"
+  },
+  "AR:HDFCBANK:dividend_paid:2026-03-31": {
+    "value": 20705.98,
+    "unit": "INR_cr",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "474",
+    "printed_page": "479",
+    "line_item": "Consolidated Cash Flow: Dividend paid during the year",
+    "quote": "Dividend paid during the year (20,705.98)"
+  },
+  "AR:HDFCBANK:roe_5y:2026-03-31": {
+    "value": 0.1429,
+    "unit": "ratio",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: Return on equity FY26",
+    "quote": "14.29%"
+  },
+  "AR:HDFCBANK:roe_5y:2025-03-31": {
+    "value": 0.1456,
+    "unit": "ratio",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: Return on equity FY25",
+    "quote": "14.56%"
+  },
+  "AR:HDFCBANK:roe_5y:2024-03-31": {
+    "value": 0.1609,
+    "unit": "ratio",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: Return on equity FY24",
+    "quote": "16.09%"
+  },
+  "AR:HDFCBANK:roe_5y:2023-03-31": {
+    "value": 0.1739,
+    "unit": "ratio",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: Return on equity FY23",
+    "quote": "17.39%"
+  },
+  "AR:HDFCBANK:roe_5y:2022-03-31": {
+    "value": 0.169,
+    "unit": "ratio",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: Return on equity FY22",
+    "quote": "16.90%"
+  },
+  "AR:HDFCBANK:pe_year_end:2026-03-31": {
+    "value": 15.05,
+    "unit": "ratio",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: P/E FY26",
+    "quote": "15.05"
+  },
+  "AR:HDFCBANK:pe_year_end:2025-03-31": {
+    "value": 20.71,
+    "unit": "ratio",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: P/E FY25",
+    "quote": "20.71"
+  },
+  "AR:HDFCBANK:pe_year_end:2024-03-31": {
+    "value": 16.87,
+    "unit": "ratio",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: P/E FY24",
+    "quote": "16.87"
+  },
+  "AR:HDFCBANK:pe_year_end:2023-03-31": {
+    "value": 20.31,
+    "unit": "ratio",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: P/E FY23",
+    "quote": "20.31"
+  },
+  "AR:HDFCBANK:pe_year_end:2022-03-31": {
+    "value": 22.01,
+    "unit": "ratio",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: P/E FY22",
+    "quote": "22.01"
+  },
+  "AR:HDFCBANK:nse_price_year_end:2026-03-31": {
+    "value": 731.55,
+    "unit": "INR",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: Market price at March 31 FY26",
+    "quote": "731.55 (Source: NSE)"
+  },
+  "AR:HDFCBANK:nse_price_year_end:2025-03-31": {
+    "value": 914.1,
+    "unit": "INR",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: Market price at March 31 FY25",
+    "quote": "914.10 (Source: NSE)"
+  },
+  "AR:HDFCBANK:nse_price_year_end:2024-03-31": {
+    "value": 723.95,
+    "unit": "INR",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: Market price at March 31 FY24",
+    "quote": "723.95 (Source: NSE)"
+  },
+  "AR:HDFCBANK:nse_price_year_end:2023-03-31": {
+    "value": 804.78,
+    "unit": "INR",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: Market price at March 31 FY23",
+    "quote": "804.78 (Source: NSE)"
+  },
+  "AR:HDFCBANK:nse_price_year_end:2022-03-31": {
+    "value": 735.18,
+    "unit": "INR",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: Market price at March 31 FY22",
+    "quote": "735.18 (Source: NSE)"
+  },
+  "AR:HDFCBANK:bvps_year_end:2026-03-31": {
+    "value": 365.68,
+    "unit": "INR",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: Book value per share FY26",
+    "quote": "365.68"
+  },
+  "AR:HDFCBANK:bvps_year_end:2025-03-31": {
+    "value": 327.64,
+    "unit": "INR",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: Book value per share FY25",
+    "quote": "327.64"
+  },
+  "AR:HDFCBANK:bvps_year_end:2024-03-31": {
+    "value": 289.76,
+    "unit": "INR",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: Book value per share FY24",
+    "quote": "289.76"
+  },
+  "AR:HDFCBANK:bvps_year_end:2023-03-31": {
+    "value": 251.09,
+    "unit": "INR",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: Book value per share FY23",
+    "quote": "251.09"
+  },
+  "AR:HDFCBANK:bvps_year_end:2022-03-31": {
+    "value": 216.47,
+    "unit": "INR",
+    "document": "annual_report_FY2026.pdf",
+    "document_sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848",
+    "pdf_page": "234",
+    "printed_page": "238-239",
+    "line_item": "10-Year Highlights: Book value per share FY22",
+    "quote": "216.47"
+  }
+}

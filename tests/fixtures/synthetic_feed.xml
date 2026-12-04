@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC test fixture written by hand. Not real news; used only by unit tests. -->
+<rss version="2.0"><channel><title>synthetic</title>
+<item><title>Acme Corp raises full-year guidance - Example Times</title><link>https://example.com/a</link>
+ <pubDate>Mon, 02 Nov 2026 10:00:00 GMT</pubDate><source url="https://example.com">Example Times</source></item>
+<item><title>Acme Corp raises full-year guidance! - Other Daily</title><link>https://example.com/b</link>
+ <pubDate>Tue, 03 Nov 2026 10:00:00 GMT</pubDate></item>
+<item><title>Old story about Acme - Example Times</title><link>https://example.com/c</link>
+ <pubDate>Mon, 01 Jan 2024 10:00:00 GMT</pubDate></item>
+<item><title>No date on this one - Example Times</title><link>https://example.com/d</link></item>
+<item><title>Acme Prize goes to six researchers - Science Weekly</title><link>https://example.com/e</link>
+ <pubDate>Wed, 04 Nov 2026 10:00:00 GMT</pubDate></item>
+</channel></rss>

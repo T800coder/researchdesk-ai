@@ -1,0 +1,30 @@
+# environments
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# secrets: never commit
+.env
+.env.*
+!.env.example
+
+# data: raw downloads and the database are rebuilt from sources; hashes live in run manifests
+data/raw/
+data/db/
+*.sqlite
+*.sqlite3
+*.db
+
+.DS_Store
+
+# reports and raw calls containing restricted-source numbers (Screener, Yahoo, Google News): never committed
+runs/**/private/
+**/private/
+runs/**/calls_*.jsonl
+runs/**/batch_2*.json
+runs/**/report_*.md

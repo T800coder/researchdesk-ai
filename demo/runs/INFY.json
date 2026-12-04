@@ -1,0 +1,1080 @@
+{
+  "ticker": "INFY",
+  "company": "Infosys",
+  "mode": "filings_only_demo",
+  "call": {
+    "ticker": "INFY",
+    "core_call": "HOLD",
+    "final_call": "HOLD",
+    "C": 0.14628126579203032,
+    "rank": 1,
+    "universe_size": 2,
+    "target_price": 1080.6853987845816,
+    "price": 1151.3,
+    "expected_return_12m": -0.06133466621681438,
+    "range": {
+      "bear": 800.0197908954093,
+      "base": 1080.6853987845816,
+      "bull": 1507.4048378482003
+    },
+    "conviction": 0.08654974892695128,
+    "K": 0.5916666666666667,
+    "top_signals": [
+      {
+        "signal": "Q",
+        "contribution": 0.25
+      },
+      {
+        "signal": "V",
+        "contribution": -0.09200199932522157
+      },
+      {
+        "signal": "R",
+        "contribution": -0.011716734882748105
+      }
+    ],
+    "signals": {
+      "V": -0.20444888738938127,
+      "Q": 1.0,
+      "M": null,
+      "R": 0.07811156588498737,
+      "MoS": -0.06133466621681438
+    },
+    "reasons": [
+      "C = +0.146, rank 1 of 2 (a fifth is 1)",
+      "top fifth but MoS -6.1% or K 0.59 short of the BUY bar"
+    ],
+    "overlays": [],
+    "what_would_change_the_call": [
+      "BUY needs the price at or below 982.44 (MoS +10% or more), C in the top fifth and K of 0.60 or more",
+      "SELL needs the price at or above 1,200.76 (MoS -10% or less) and C in the bottom fifth",
+      "BUY is blocked while K is below 0.60 (now 0.59)"
+    ]
+  },
+  "analysis": {
+    "ticker": "INFY",
+    "business_model": "non_financial",
+    "valuation_date": "2026-11-27",
+    "risk_pillars": {
+      "market": {
+        "score": null,
+        "note": "5-year price history excluded in public demo"
+      },
+      "balance_sheet": {
+        "score": 2.170678053830221,
+        "measures": {
+          "net_debt_to_ebitda": 0.0,
+          "interest_cover": 0.0,
+          "cfo_to_pat": 6.5120341614906625
+        }
+      },
+      "earnings_quality": {
+        "score": 13.451635123167252,
+        "measures": {
+          "accruals_ratio": 13.451635123167252,
+          "f_score": null
+        }
+      },
+      "governance": {
+        "score": null,
+        "measures": {},
+        "note": "no shareholding or pledge source on file"
+      }
+    },
+    "veto_flags": [],
+    "unchecked_vetoes": [
+      "auditor resignation (not extracted)",
+      "promoter pledge above 50% (no source on file)"
+    ],
+    "model": {
+      "playbook": "fcff",
+      "inputs": {
+        "revenue_0": 178650.0,
+        "g_start": 0.09607951408061854,
+        "g_terminal": 0.055,
+        "margin_0": 0.20200951581304227,
+        "margin_target": 0.2066063285550272,
+        "tax_0": 0.2630578822352794,
+        "sales_to_capital": 2.9738234917280804,
+        "roic_terminal": 0.44466964050383917,
+        "wacc": 0.12649231937510994,
+        "rf": 0.0729,
+        "debt": 9176.0,
+        "cash": 44081.0,
+        "minority_interest": 445.0,
+        "diluted_shares": 412.0108,
+        "years": 10,
+        "margin_converge_year": 5,
+        "tax_terminal": 0.2517
+      },
+      "result": {
+        "rows": [
+          {
+            "year": 1,
+            "growth": 0.09607951408061854,
+            "revenue": 195814.6051905025,
+            "margin": 0.20292887836143925,
+            "ebit": 39736.43819809674,
+            "tax_rate": 0.2619220940117515,
+            "nopat": 29328.58709668269,
+            "reinvestment": 5771.8977734378595,
+            "fcff": 23556.68932324483,
+            "discount_factor": 0.887711334378846,
+            "pv_fcff": 20911.540112685583
+          },
+          {
+            "year": 2,
+            "growth": 0.09151512362721648,
+            "revenue": 213734.60299252594,
+            "margin": 0.20384824090983625,
+            "ebit": 43569.42284158863,
+            "tax_rate": 0.26078630578822354,
+            "nopat": 32207.114013405684,
+            "reinvestment": 6025.9117099146215,
+            "fcff": 26181.202303491064,
+            "discount_factor": 0.7880314131846714,
+            "pv_fcff": 20631.60985009384
+          },
+          {
+            "year": 3,
+            "growth": 0.08695073317381442,
+            "revenue": 232318.98342734022,
+            "margin": 0.20476760345823322,
+            "ebit": 47571.401474269456,
+            "tax_rate": 0.2596505175646956,
+            "nopat": 35219.46246019747,
+            "reinvestment": 6249.3219542142215,
+            "fcff": 28970.14050598325,
+            "discount_factor": 0.6995444173306122,
+            "pv_fcff": 20265.90006024402
+          },
+          {
+            "year": 4,
+            "growth": 0.08238634272041237,
+            "revenue": 251458.89481644286,
+            "margin": 0.20568696600663022,
+            "ebit": 51721.81715017449,
+            "tax_rate": 0.25851472934116765,
+            "nopat": 38350.96558856377,
+            "reinvestment": 6436.128923704375,
+            "fcff": 31914.836664859395,
+            "discount_factor": 0.6209935081658301,
+            "pv_fcff": 19818.906383050497
+          },
+          {
+            "year": 5,
+            "growth": 0.0778219522670103,
+            "revenue": 271027.91692596325,
+            "margin": 0.2066063285550272,
+            "ebit": 55996.08285199018,
+            "tax_rate": 0.2573789411176397,
+            "nopat": 41583.87034080932,
+            "reinvestment": 6580.424885321248,
+            "fcff": 35003.44545548807,
+            "discount_factor": 0.5512629757744899,
+            "pv_fcff": 19296.1035041524
+          },
+          {
+            "year": 6,
+            "growth": 0.07325756181360824,
+            "revenue": 290882.7613033805,
+            "margin": 0.2066063285550272,
+            "ebit": 60098.21935283978,
+            "tax_rate": 0.25624315289411176,
+            "nopat": 44698.46214254618,
+            "reinvestment": 6676.537606433272,
+            "fcff": 38021.92453611291,
+            "discount_factor": 0.4893623918184259,
+            "pv_fcff": 18606.499932531904
+          },
+          {
+            "year": 7,
+            "growth": 0.06869317136020618,
+            "revenue": 310864.42067132355,
+            "margin": 0.2066063285550272,
+            "ebit": 64226.55663328766,
+            "tax_rate": 0.2551073646705838,
+            "nopat": 47841.88902870364,
+            "reinvestment": 6719.181358114762,
+            "fcff": 41122.707670588876,
+            "discount_factor": 0.4344125418359585,
+            "pv_fcff": 17864.21996635758
+          },
+          {
+            "year": 8,
+            "growth": 0.06412878090680413,
+            "revenue": 330799.7769962754,
+            "margin": 0.2066063285550272,
+            "ebit": 68345.3274120222,
+            "tax_rate": 0.25397157644705587,
+            "nopat": 50987.55686640075,
+            "reinvestment": 6703.6111525797,
+            "fcff": 44283.94571382105,
+            "discount_factor": 0.38563293718410496,
+            "pv_fcff": 17077.34805572227
+          },
+          {
+            "year": 9,
+            "growth": 0.05956439045340206,
+            "revenue": 350503.66407517984,
+            "margin": 0.2066063285550272,
+            "ebit": 72416.27517965749,
+            "tax_rate": 0.2528357882235279,
+            "nopat": 54106.84916439689,
+            "reinvestment": 6625.775582751402,
+            "fcff": 47481.07358164548,
+            "discount_factor": 0.3423307292481355,
+            "pv_fcff": 16254.23054468908
+          },
+          {
+            "year": 10,
+            "growth": 0.055,
+            "revenue": 369781.3655993147,
+            "margin": 0.2066063285550272,
+            "ebit": 76399.17031453864,
+            "tax_rate": 0.2517,
+            "nopat": 57169.499146369264,
+            "reinvestment": 6482.463259086243,
+            "fcff": 50687.03588728302,
+            "discount_factor": 0.3038908684597458,
+            "pv_fcff": 15403.327355436737
+          }
+        ],
+        "terminal_fcff": 52853.76612045903,
+        "terminal_value": 739292.9280017187,
+        "pv_terminal_value": 224664.3699365906,
+        "enterprise_value": 410794.0557015545,
+        "equity_value": 445254.0557015545,
+        "value_per_share": 1080.6853987845816,
+        "terminal_share_of_ev": 0.5469026798669434,
+        "checks": {
+          "g_terminal_le_rf": true,
+          "wacc_ge_g_terminal_plus_1pp": true,
+          "roic_terminal_gt_g_terminal": true,
+          "sales_to_capital_positive": true,
+          "shares_positive": true,
+          "terminal_value_non_negative": true
+        }
+      }
+    },
+    "scenarios": {
+      "bear": 800.0197908954093,
+      "base": 1080.6853987845816,
+      "bull": 1507.4048378482003
+    },
+    "reverse_dcf_g_start": 0.11585816144943237,
+    "intrinsic_value_per_share": 1080.6853987845816,
+    "margin_of_safety": -0.06133466621681438,
+    "relative": {
+      "value_per_share": null,
+      "by_method": {},
+      "basis": "excluded"
+    },
+    "quality": {
+      "q": 1.0,
+      "parts": {
+        "roic_minus_wacc": 0.3181773211287292
+      },
+      "accruals_ratio": -0.029822547315249123
+    },
+    "inputs": {
+      "entity": "INFY",
+      "valuation_date": "2026-11-27",
+      "latest_period": "2026-03-31",
+      "items": {
+        "price": {
+          "name": "price",
+          "value": 1151.3,
+          "unit": "INR",
+          "formula": "single cited closing price on run date",
+          "sources": [
+            "NSE closing price, 2026-11-27 (cited fact; DESIGN 14.2)"
+          ]
+        },
+        "rf": {
+          "name": "rf",
+          "value": 0.0729,
+          "unit": "ratio",
+          "formula": "10-year G-sec yield",
+          "sources": [
+            "Trading Economics https://tradingeconomics.com/india/government-bond-yield (2026-11-27)"
+          ]
+        },
+        "erp": {
+          "name": "erp",
+          "value": 0.055,
+          "unit": "ratio",
+          "formula": "D12 assumption",
+          "sources": [
+            "DESIGN.md D12"
+          ]
+        },
+        "beta": {
+          "name": "beta",
+          "value": 1.0,
+          "unit": "ratio",
+          "formula": "neutral beta=1.0 prior (5-year price history excluded in public filings-only mode)",
+          "sources": [
+            "DESIGN.md 14.2 filings-only mode"
+          ]
+        },
+        "ke": {
+          "name": "ke",
+          "value": 0.1279,
+          "unit": "ratio",
+          "formula": "rf + beta * ERP",
+          "sources": [
+            "rf",
+            "beta",
+            "erp"
+          ]
+        },
+        "g_start": {
+          "name": "g_start",
+          "value": 0.09607951408061854,
+          "unit": "ratio",
+          "formula": "FY25->FY26 annual-report revenue growth",
+          "sources": [
+            "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)",
+            "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)"
+          ]
+        },
+        "g_terminal": {
+          "name": "g_terminal",
+          "value": 0.055,
+          "unit": "ratio",
+          "formula": "DESIGN D26",
+          "sources": [
+            "DESIGN.md D26"
+          ]
+        },
+        "revenue_0": {
+          "name": "revenue_0",
+          "value": 178650.0,
+          "unit": "INR_cr",
+          "formula": "FY26 revenue",
+          "sources": [
+            "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)"
+          ]
+        },
+        "margin_0": {
+          "name": "margin_0",
+          "value": 0.20200951581304227,
+          "unit": "ratio",
+          "formula": "FY26 EBIT / revenue",
+          "sources": [
+            "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)",
+            "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)",
+            "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)",
+            "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)"
+          ]
+        },
+        "margin_target": {
+          "name": "margin_target",
+          "value": 0.2066063285550272,
+          "unit": "ratio",
+          "formula": "FY25-FY26 median EBIT / revenue",
+          "sources": [
+            "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)",
+            "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)"
+          ]
+        },
+        "tax_0": {
+          "name": "tax_0",
+          "value": 0.2630578822352794,
+          "unit": "ratio",
+          "formula": "FY26 tax / PBT",
+          "sources": [
+            "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)",
+            "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)"
+          ]
+        },
+        "sales_to_capital": {
+          "name": "sales_to_capital",
+          "value": 2.9738234917280804,
+          "unit": "ratio",
+          "formula": "FY25-FY26 median revenue / invested capital",
+          "sources": [
+            "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)",
+            "annual_report:consolidated_FY2026.pdf:p317 (PDF p.12)",
+            "annual_report:consolidated_FY2026.pdf:p316 (PDF p.11)"
+          ]
+        },
+        "roic_terminal": {
+          "name": "roic_terminal",
+          "value": 0.44466964050383917,
+          "unit": "ratio",
+          "formula": "FY25-FY26 median post-tax ROIC",
+          "sources": [
+            "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)",
+            "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)",
+            "annual_report:consolidated_FY2026.pdf:p317 (PDF p.12)"
+          ]
+        },
+        "diluted_shares": {
+          "name": "diluted_shares",
+          "value": 412.0108,
+          "unit": "shares_cr",
+          "formula": "FY26 weighted average diluted shares",
+          "sources": [
+            "annual_report:consolidated_FY2026.pdf:p375 (PDF p.70)"
+          ]
+        },
+        "debt": {
+          "name": "debt",
+          "value": 9176.0,
+          "unit": "INR_cr",
+          "formula": "FY26 lease liabilities",
+          "sources": [
+            "annual_report:consolidated_FY2026.pdf:p317 (PDF p.12)"
+          ]
+        },
+        "cash": {
+          "name": "cash",
+          "value": 44081.0,
+          "unit": "INR_cr",
+          "formula": "FY26 cash + investments",
+          "sources": [
+            "annual_report:consolidated_FY2026.pdf:p316 (PDF p.11)",
+            "annual_report:consolidated_FY2026.pdf:p316 (PDF p.11)"
+          ]
+        },
+        "minority_interest": {
+          "name": "minority_interest",
+          "value": 445.0,
+          "unit": "INR_cr",
+          "formula": "FY26 non-controlling interests",
+          "sources": [
+            "annual_report:consolidated_FY2026.pdf:p317 (PDF p.12)"
+          ]
+        },
+        "kd": {
+          "name": "kd",
+          "value": 0.0729,
+          "unit": "ratio",
+          "formula": "finance cost / avg lease liabilities floored at rf",
+          "sources": [
+            "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)",
+            "annual_report:consolidated_FY2026.pdf:p317 (PDF p.12)"
+          ]
+        },
+        "market_equity": {
+          "name": "market_equity",
+          "value": 474348.03404,
+          "unit": "INR_cr",
+          "formula": "price * diluted shares",
+          "sources": [
+            "price",
+            "diluted_shares"
+          ]
+        },
+        "wacc": {
+          "name": "wacc",
+          "value": 0.12649231937510994,
+          "unit": "ratio",
+          "formula": "E/(D+E) Ke + D/(D+E) Kd (1 - t)",
+          "sources": [
+            "market_equity",
+            "debt",
+            "ke",
+            "kd",
+            "tax_0"
+          ]
+        },
+        "eps_0": {
+          "name": "eps_0",
+          "value": 71.4544376021211,
+          "unit": "INR",
+          "formula": "FY26 PAT / diluted shares",
+          "sources": [
+            "annual_report:consolidated_FY2026.pdf:p319 (PDF p.14)",
+            "annual_report:consolidated_FY2026.pdf:p375 (PDF p.70)"
+          ]
+        },
+        "bvps_0": {
+          "name": "bvps_0",
+          "value": 225.36302446440723,
+          "unit": "INR",
+          "formula": "FY26 equity / diluted shares",
+          "sources": [
+            "annual_report:consolidated_FY2026.pdf:p317 (PDF p.12)"
+          ]
+        }
+      },
+      "missing": [],
+      "notes": [
+        "Filings-only public demo (DESIGN 14.2): all statement figures come from audited annual reports with page citations; restricted third-party vendor feeds and news feeds are excluded.",
+        "Beta = 1.0 neutral prior (260-week price history excluded from public demo)",
+        "ERP 5.5% is the D12 assumption; no independent source (audit M17)",
+        "g_start uses 2-year annual-report revenue growth (9.6%) and no relative multiples because 5-year vendor/market histories are excluded"
+      ]
+    },
+    "gate2": {
+      "passed": true,
+      "warnings": [],
+      "confidence": "medium",
+      "checks": [
+        {
+          "check": "method_fit",
+          "status": "PASS",
+          "detail": "non_financial -> fcff"
+        },
+        {
+          "check": "math_validity",
+          "status": "PASS",
+          "detail": "6 constraints hold"
+        },
+        {
+          "check": "terminal_value_share",
+          "status": "PASS",
+          "detail": "54.7% of value (warn above 75%)"
+        },
+        {
+          "check": "implied_multiple",
+          "status": "INFO",
+          "detail": "no positive EPS or P/E history"
+        },
+        {
+          "check": "extreme_gap",
+          "status": "PASS",
+          "detail": "intrinsic value vs price -6.1% (warn beyond +/-50%; the call uses the blended value)"
+        },
+        {
+          "check": "method_dispersion",
+          "status": "INFO",
+          "detail": "no relative value available"
+        },
+        {
+          "check": "input_sanity",
+          "status": "PASS",
+          "detail": "1 identity checks pass; statements 241 days old"
+        }
+      ]
+    },
+    "status": "OK"
+  },
+  "signals": {
+    "ticker": "INFY",
+    "covered": true,
+    "price": 1151.3,
+    "intrinsic": 1080.6853987845816,
+    "relative": null,
+    "blended": 1080.6853987845816,
+    "mos": -0.06133466621681438,
+    "V": -0.20444888738938127,
+    "Q": 1.0,
+    "M": null,
+    "R": 0.07811156588498737,
+    "K": 0.5916666666666667,
+    "k_parts": {
+      "method_agreement": 0.0,
+      "tester": 1.0,
+      "data_completeness": 0.7,
+      "evidence_coverage": 0.6666666666666666
+    },
+    "completeness": 0.7,
+    "missing": [
+      "relative",
+      "momentum",
+      "pillar:market"
+    ],
+    "gate_passed": true,
+    "vetoes": []
+  },
+  "status": [
+    "DEGRADED: no news model"
+  ],
+  "triage_log": [],
+  "final_sentences": [
+    {
+      "section": "summary",
+      "text": "The engine assigns a core HOLD and final HOLD to Infosys.",
+      "cite": [
+        "S:INFY:core_call",
+        "S:INFY:final_call"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "summary",
+      "text": "The composite score C is +0.15, placing the stock in the top fifth of the universe (rank 1 of 2) but the margin of safety is -6.1%, below the BUY threshold of 10.0%.",
+      "cite": [
+        "S:INFY:C",
+        "S:INFY:rank",
+        "S:INFY:universe_size",
+        "S:INFY:mos",
+        "S:INFY:rule_mos_buy"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "summary",
+      "text": "Confidence K is +0.59, short of the required 0.60 for a BUY, leading to a HOLD recommendation.",
+      "cite": [
+        "S:INFY:K",
+        "S:INFY:rule_k_buy"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "valuation",
+      "text": "The current share price is Rs 1,151.30 while the blended intrinsic value is Rs 1,080.69.",
+      "cite": [
+        "M:INFY:price",
+        "V:INFY:intrinsic"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "valuation",
+      "text": "This yields a negative margin of safety of -6.1% and an expected 12\u2011month return of -6.1%.",
+      "cite": [
+        "S:INFY:mos",
+        "S:INFY:expected_return_12m"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "valuation",
+      "text": "Both metrics fall short of the BUY criteria and do not breach the SELL threshold of -10.0%, supporting a HOLD stance.",
+      "cite": [
+        "S:INFY:rule_mos_buy",
+        "S:INFY:rule_mos_sell"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "quality_and_risk",
+      "text": "The balance\u2011sheet risk pillar scores 2.2 and earnings\u2011quality risk scores 13.5, indicating moderate risk.",
+      "cite": [
+        "S:INFY:risk_balance_sheet",
+        "S:INFY:risk_earnings_quality"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "quality_and_risk",
+      "text": "Signal V is -0.20, Q is +1.00 and R is +0.08, reflecting mixed quality signals.",
+      "cite": [
+        "S:INFY:V",
+        "S:INFY:Q",
+        "S:INFY:R"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "quality_and_risk",
+      "text": "Overall, the composite score C of +0.15 and confidence K of +0.59 suggest limited upside, consistent with a HOLD.",
+      "cite": [
+        "S:INFY:C",
+        "S:INFY:K"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "news",
+      "text": "No news items were provided.",
+      "cite": [],
+      "ok": true,
+      "problems": []
+    }
+  ],
+  "removed": [],
+  "attempts_log": [
+    {
+      "attempt": 1,
+      "parsed": true,
+      "passed": true,
+      "sentences": 10,
+      "missing_sections": [],
+      "failed": []
+    }
+  ],
+  "trace": [
+    {
+      "node": "analyse",
+      "seconds": 0.0,
+      "at_utc": "2026-12-03T08:03:40+00:00",
+      "core_call": "HOLD"
+    },
+    {
+      "node": "news",
+      "seconds": 0.0,
+      "at_utc": "2026-12-03T08:03:40+00:00",
+      "skipped": "no client"
+    },
+    {
+      "node": "decide",
+      "seconds": 0.0,
+      "at_utc": "2026-12-03T08:03:40+00:00",
+      "core": "HOLD",
+      "final": "HOLD",
+      "overlays": []
+    },
+    {
+      "node": "ledger",
+      "seconds": 0.0,
+      "at_utc": "2026-12-03T08:03:40+00:00",
+      "entries": 39
+    },
+    {
+      "node": "thesis",
+      "seconds": 5.812,
+      "at_utc": "2026-12-03T08:03:46+00:00",
+      "attempt": 1,
+      "parsed": true,
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3165
+    },
+    {
+      "node": "factcheck",
+      "seconds": 0.003,
+      "at_utc": "2026-12-03T08:03:46+00:00",
+      "passed": true,
+      "sentences": 10,
+      "missing_sections": [],
+      "failed": 0,
+      "numbers": 19
+    },
+    {
+      "node": "finalise",
+      "seconds": 0.0,
+      "at_utc": "2026-12-03T08:03:46+00:00",
+      "kept": 10,
+      "removed": 0
+    },
+    {
+      "node": "render",
+      "seconds": 0.0,
+      "at_utc": "2026-12-03T08:03:46+00:00"
+    }
+  ],
+  "llm": {
+    "calls": 1,
+    "tokens": 3165,
+    "model": "openai/gpt-oss-120b"
+  },
+  "ledger": [
+    {
+      "id": "M:INFY:price",
+      "label": "Share price (last close)",
+      "value": 1151.3,
+      "unit": "INR",
+      "source": "NSE closing price, 2026-11-27 (cited fact; DESIGN 14.2)",
+      "text": ""
+    },
+    {
+      "id": "C:INFY:rf",
+      "label": "Risk-free rate (10-year G-sec)",
+      "value": 0.0729,
+      "unit": "ratio",
+      "source": "Trading Economics https://tradingeconomics.com/india/government-bond-yield (2026-11-27)",
+      "text": ""
+    },
+    {
+      "id": "C:INFY:erp",
+      "label": "Equity risk premium (D12 assumption)",
+      "value": 0.055,
+      "unit": "ratio",
+      "source": "DESIGN.md D12",
+      "text": ""
+    },
+    {
+      "id": "C:INFY:beta",
+      "label": "Beta, Blume-adjusted",
+      "value": 1.0,
+      "unit": "beta",
+      "source": "DESIGN.md 14.2 filings-only mode",
+      "text": ""
+    },
+    {
+      "id": "C:INFY:ke",
+      "label": "Cost of equity",
+      "value": 0.1279,
+      "unit": "ratio",
+      "source": "rf; beta; erp",
+      "text": ""
+    },
+    {
+      "id": "C:INFY:wacc",
+      "label": "WACC",
+      "value": 0.12649231937510994,
+      "unit": "ratio",
+      "source": "market_equity; debt; ke",
+      "text": ""
+    },
+    {
+      "id": "C:INFY:g_start",
+      "label": "Revenue growth, year 1 (5-year CAGR)",
+      "value": 0.09607951408061854,
+      "unit": "ratio",
+      "source": "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13); annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)",
+      "text": ""
+    },
+    {
+      "id": "C:INFY:g_terminal",
+      "label": "Terminal growth",
+      "value": 0.055,
+      "unit": "ratio",
+      "source": "DESIGN.md D26",
+      "text": ""
+    },
+    {
+      "id": "C:INFY:margin_0",
+      "label": "EBIT margin, 2026",
+      "value": 0.20200951581304227,
+      "unit": "ratio",
+      "source": "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13); annual_report:consolidated_FY2026.pdf:p318 (PDF p.13); annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)",
+      "text": ""
+    },
+    {
+      "id": "C:INFY:margin_target",
+      "label": "EBIT margin, 5-year median",
+      "value": 0.2066063285550272,
+      "unit": "ratio",
+      "source": "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13); annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)",
+      "text": ""
+    },
+    {
+      "id": "C:INFY:roic_terminal",
+      "label": "ROIC, 5-year median",
+      "value": 0.44466964050383917,
+      "unit": "ratio",
+      "source": "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13); annual_report:consolidated_FY2026.pdf:p318 (PDF p.13); annual_report:consolidated_FY2026.pdf:p317 (PDF p.12)",
+      "text": ""
+    },
+    {
+      "id": "C:INFY:revenue_0",
+      "label": "Revenue, FY ending 2026-03-31",
+      "value": 178650.0,
+      "unit": "INR_cr",
+      "source": "annual_report:consolidated_FY2026.pdf:p318 (PDF p.13)",
+      "text": ""
+    },
+    {
+      "id": "C:INFY:eps_0",
+      "label": "EPS, FY ending 2026-03-31",
+      "value": 71.4544376021211,
+      "unit": "INR",
+      "source": "annual_report:consolidated_FY2026.pdf:p319 (PDF p.14); annual_report:consolidated_FY2026.pdf:p375 (PDF p.70)",
+      "text": ""
+    },
+    {
+      "id": "C:INFY:bvps_0",
+      "label": "Book value per share, 2026-03-31",
+      "value": 225.36302446440723,
+      "unit": "INR",
+      "source": "annual_report:consolidated_FY2026.pdf:p317 (PDF p.12)",
+      "text": ""
+    },
+    {
+      "id": "V:INFY:intrinsic",
+      "label": "Intrinsic value per share",
+      "value": 1080.6853987845816,
+      "unit": "INR",
+      "source": "fcff",
+      "text": ""
+    },
+    {
+      "id": "V:INFY:scenario_bear",
+      "label": "Value per share, bear case",
+      "value": 800.0197908954093,
+      "unit": "INR",
+      "source": "documented scenario shifts (D29)",
+      "text": ""
+    },
+    {
+      "id": "V:INFY:scenario_base",
+      "label": "Value per share, base case",
+      "value": 1080.6853987845816,
+      "unit": "INR",
+      "source": "documented scenario shifts (D29)",
+      "text": ""
+    },
+    {
+      "id": "V:INFY:scenario_bull",
+      "label": "Value per share, bull case",
+      "value": 1507.4048378482003,
+      "unit": "INR",
+      "source": "documented scenario shifts (D29)",
+      "text": ""
+    },
+    {
+      "id": "V:INFY:reverse_dcf_growth",
+      "label": "Year-1 growth the price implies",
+      "value": 0.11585816144943237,
+      "unit": "ratio",
+      "source": "reverse DCF (bisection)",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:risk_balance_sheet",
+      "label": "Risk pillar score, balance sheet (higher is riskier)",
+      "value": 2.170678053830221,
+      "unit": "score",
+      "source": "DESIGN 7.4 anchors",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:risk_earnings_quality",
+      "label": "Risk pillar score, earnings quality (higher is riskier)",
+      "value": 13.451635123167252,
+      "unit": "score",
+      "source": "DESIGN 7.4 anchors",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:V",
+      "label": "Signal V",
+      "value": -0.20444888738938127,
+      "unit": "signal",
+      "source": "DESIGN 8.1",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:Q",
+      "label": "Signal Q",
+      "value": 1.0,
+      "unit": "signal",
+      "source": "DESIGN 8.1",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:R",
+      "label": "Signal R",
+      "value": 0.07811156588498737,
+      "unit": "signal",
+      "source": "DESIGN 8.1",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:mos",
+      "label": "Margin of safety on the blended value",
+      "value": -0.06133466621681438,
+      "unit": "ratio",
+      "source": "blended / price - 1",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:C",
+      "label": "Composite score C",
+      "value": 0.14628126579203032,
+      "unit": "signal",
+      "source": "decision engine",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:K",
+      "label": "Confidence K",
+      "value": 0.5916666666666667,
+      "unit": "signal",
+      "source": "decision engine",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:conviction",
+      "label": "Conviction |C| x K",
+      "value": 0.08654974892695128,
+      "unit": "signal",
+      "source": "decision engine",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:target_price",
+      "label": "Target price (blended value)",
+      "value": 1080.6853987845816,
+      "unit": "INR",
+      "source": "decision engine",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:expected_return_12m",
+      "label": "Expected 12-month return",
+      "value": -0.06133466621681438,
+      "unit": "ratio",
+      "source": "decision engine",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:rank",
+      "label": "Rank of C in the covered universe",
+      "value": 1,
+      "unit": "count",
+      "source": "decision engine",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:universe_size",
+      "label": "Covered universe size",
+      "value": 2,
+      "unit": "count",
+      "source": "decision engine",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:rule_mos_buy",
+      "label": "Design rule: BUY needs a margin of safety of at least",
+      "value": 0.1,
+      "unit": "ratio",
+      "source": "DESIGN 8.2 (fixed before any run)",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:rule_mos_sell",
+      "label": "Design rule: SELL needs a margin of safety of at most",
+      "value": -0.1,
+      "unit": "ratio",
+      "source": "DESIGN 8.2 (fixed before any run)",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:rule_k_buy",
+      "label": "Design rule: BUY needs confidence K of at least",
+      "value": 0.6,
+      "unit": "beta",
+      "source": "DESIGN 8.2 (fixed before any run)",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:rule_completeness",
+      "label": "Design rule: NO CALL below data completeness of",
+      "value": 0.7,
+      "unit": "ratio",
+      "source": "DESIGN 8.2 (fixed before any run)",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:rule_fifth",
+      "label": "Design rule: top and bottom share of the universe",
+      "value": 0.2,
+      "unit": "ratio",
+      "source": "DESIGN 8.2 (fixed before any run)",
+      "text": ""
+    },
+    {
+      "id": "S:INFY:core_call",
+      "label": "Core call",
+      "value": null,
+      "unit": "text",
+      "source": "decision engine",
+      "text": "HOLD"
+    },
+    {
+      "id": "S:INFY:final_call",
+      "label": "Final call",
+      "value": null,
+      "unit": "text",
+      "source": "decision engine + overlays",
+      "text": "HOLD"
+    }
+  ]
+}

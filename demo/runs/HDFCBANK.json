@@ -1,0 +1,1158 @@
+{
+  "ticker": "HDFCBANK",
+  "company": "HDFC Bank",
+  "mode": "filings_only_demo",
+  "call": {
+    "ticker": "HDFCBANK",
+    "core_call": "SELL",
+    "final_call": "SELL",
+    "C": -0.10912616689862237,
+    "rank": 2,
+    "universe_size": 2,
+    "target_price": 726.1993418342256,
+    "price": 857.25,
+    "expected_return_12m": -0.15287332536106668,
+    "range": {
+      "bear": 394.30412401440304,
+      "base": 594.8679997244668,
+      "bull": 903.676260807534
+    },
+    "conviction": 0.041831697311138574,
+    "K": 0.3833333333333333,
+    "top_signals": [
+      {
+        "signal": "V",
+        "contribution": -0.22930998804160005
+      },
+      {
+        "signal": "Q",
+        "contribution": 0.16624054477504852
+      },
+      {
+        "signal": "R",
+        "contribution": -0.04605672363207084
+      }
+    ],
+    "signals": {
+      "V": -0.5095777512035556,
+      "Q": 0.6649621791001941,
+      "M": null,
+      "R": 0.30704482421380563,
+      "MoS": -0.15287332536106668
+    },
+    "reasons": [
+      "C = -0.109, rank 2 of 2 (a fifth is 1)",
+      "bottom fifth, MoS -15.3% <= -10%"
+    ],
+    "overlays": [],
+    "what_would_change_the_call": [
+      "SELL lapses if the price falls below 806.89 (MoS above -10%) or if C leaves the bottom fifth",
+      "BUY needs the price at or below 660.18 (MoS +10% or more), C in the top fifth and K of 0.60 or more",
+      "BUY is blocked while K is below 0.60 (now 0.38)"
+    ]
+  },
+  "analysis": {
+    "ticker": "HDFCBANK",
+    "business_model": "bank",
+    "valuation_date": "2026-11-27",
+    "risk_pillars": {
+      "market": {
+        "score": null,
+        "note": "5-year price history excluded in public demo"
+      },
+      "balance_sheet": {
+        "score": 30.704482421380565,
+        "measures": {
+          "gnpa": 2.9999999999999996,
+          "nnpa": 2.962962962962963,
+          "provision_coverage": 50.828571428571415,
+          "capital_buffer": 0.0,
+          "casa": 54.49999999999999,
+          "credit_deposit": 72.93536013674901
+        }
+      },
+      "earnings_quality": {
+        "score": null,
+        "measures": {
+          "roa_volatility": null
+        }
+      },
+      "governance": {
+        "score": null,
+        "measures": {},
+        "note": "no shareholding or pledge source on file"
+      }
+    },
+    "veto_flags": [],
+    "unchecked_vetoes": [
+      "auditor resignation (not extracted)",
+      "promoter pledge above 50% (no source on file)"
+    ],
+    "relative": {
+      "by_method": {
+        "pe": 1003.0840819442099,
+        "pb": 1062.194198236449
+      },
+      "value_per_share": 1032.6391400903294,
+      "basis": "own 5-year history; no peer set on file"
+    },
+    "model": {
+      "playbook": "residual_income",
+      "inputs": {
+        "book_value_0": 586059.47,
+        "roe_0": 0.13724971473094266,
+        "roe_long": 0.1609,
+        "payout": 0.27235403902113975,
+        "ke": 0.1279,
+        "g_terminal": 0.055,
+        "shares": 1539.34,
+        "years": 10
+      },
+      "result": {
+        "rows": [
+          {
+            "year": 1,
+            "roe": 0.1396147432578484,
+            "book_value_open": 586059.47,
+            "residual_income": 6865.536224880695,
+            "book_value_close": 645597.3125219453,
+            "discount_factor": 0.8866034222892101,
+            "pv_residual_income": 6087.007912829768
+          },
+          {
+            "year": 2,
+            "roe": 0.14197977178475413,
+            "book_value_open": 645597.3125219453,
+            "residual_income": 9089.86282515957,
+            "book_value_close": 712294.6213048883,
+            "discount_factor": 0.7860656284149394,
+            "pv_residual_income": 7145.228733864654
+          },
+          {
+            "year": 3,
+            "roe": 0.14434480031165986,
+            "book_value_open": 712294.6213048883,
+            "residual_income": 11713.542810428258,
+            "book_value_close": 787108.2865293195,
+            "discount_factor": 0.6969284762966038,
+            "pv_residual_income": 8163.501542906804
+          },
+          {
+            "year": 4,
+            "roe": 0.1467098288385656,
+            "book_value_open": 787108.2865293195,
+            "residual_income": 14805.372147033133,
+            "book_value_close": 871134.3113462368,
+            "discount_factor": 0.6178991721753736,
+            "pv_residual_income": 9148.227193400107
+          },
+          {
+            "year": 5,
+            "roe": 0.14907485736547132,
+            "book_value_open": 871134.3113462368,
+            "residual_income": 18446.14478892464,
+            "book_value_close": 965629.4888407293,
+            "discount_factor": 0.5478315206803561,
+            "pv_residual_income": 10105.379550406613
+          },
+          {
+            "year": 6,
+            "roe": 0.15143988589237706,
+            "book_value_open": 965629.4888407293,
+            "residual_income": 22730.80798162514,
+            "book_value_close": 1072036.66468031,
+            "discount_factor": 0.485709301073106,
+            "pv_residual_income": 11040.564857582127
+          },
+          {
+            "year": 7,
+            "roe": 0.1538049144192828,
+            "book_value_open": 1072036.66468031,
+            "residual_income": 27771.018052876778,
+            "book_value_close": 1192014.2105655614,
+            "discount_factor": 0.4306315285691161,
+            "pv_residual_income": 11959.075954030845
+          },
+          {
+            "year": 8,
+            "roe": 0.15616994294618852,
+            "book_value_open": 1192014.2105655614,
+            "residual_income": 33698.173723734355,
+            "book_value_close": 1327470.4478310978,
+            "discount_factor": 0.3817993869750121,
+            "pv_residual_income": 12865.942069899238
+          },
+          {
+            "year": 9,
+            "roe": 0.15853497147309425,
+            "book_value_open": 1327470.4478310978,
+            "residual_income": 40667.01930068132,
+            "book_value_close": 1480603.896558756,
+            "discount_factor": 0.33850464311996814,
+            "pv_residual_income": 13765.974855129987
+          },
+          {
+            "year": 10,
+            "roe": 0.1609,
+            "book_value_open": 1480603.896558756,
+            "residual_income": 48859.92858643891,
+            "book_value_close": 1653950.3876818689,
+            "discount_factor": 0.3001193750509515,
+            "pv_residual_income": 14663.811232396165
+          }
+        ],
+        "terminal_ri": 54580.36279350163,
+        "terminal_value": 748701.8215843842,
+        "pv_terminal_value": 224699.92279341436,
+        "equity_value": 915704.1066958606,
+        "value_per_share": 594.8679997244668,
+        "terminal_share_of_value": 0.24538485865723605,
+        "implied_pb": 1.5624764270012745
+      }
+    },
+    "justified_pb": 1.452674897119341,
+    "scenarios": {
+      "bear": 394.30412401440304,
+      "base": 594.8679997244668,
+      "bull": 903.676260807534
+    },
+    "intrinsic_value_per_share": 594.8679997244668,
+    "margin_of_safety": -0.3060740743954893,
+    "quality": {
+      "q": 0.6649621791001941,
+      "parts": {
+        "roa": 0.6348865373005824,
+        "gnpa_trend": 0.3599999999999999,
+        "capital_buffer": 1.0
+      },
+      "roa": 0.016348865373005825
+    },
+    "inputs": {
+      "entity": "HDFCBANK",
+      "valuation_date": "2026-11-27",
+      "latest_period": "2026-03-31",
+      "items": {
+        "price": {
+          "name": "price",
+          "value": 857.25,
+          "unit": "INR",
+          "formula": "single cited closing price on run date",
+          "sources": [
+            "NSE closing price, 2026-11-27 (cited fact; DESIGN 14.2)"
+          ]
+        },
+        "rf": {
+          "name": "rf",
+          "value": 0.0729,
+          "unit": "ratio",
+          "formula": "10-year G-sec yield",
+          "sources": [
+            "Trading Economics https://tradingeconomics.com/india/government-bond-yield (2026-11-27)"
+          ]
+        },
+        "erp": {
+          "name": "erp",
+          "value": 0.055,
+          "unit": "ratio",
+          "formula": "D12 assumption",
+          "sources": [
+            "DESIGN.md D12"
+          ]
+        },
+        "beta": {
+          "name": "beta",
+          "value": 1.0,
+          "unit": "ratio",
+          "formula": "neutral beta=1.0 prior (5-year price history excluded in public filings-only mode)",
+          "sources": [
+            "DESIGN.md 14.2 filings-only mode"
+          ]
+        },
+        "ke": {
+          "name": "ke",
+          "value": 0.1279,
+          "unit": "ratio",
+          "formula": "rf + beta * ERP",
+          "sources": [
+            "rf",
+            "beta",
+            "erp"
+          ]
+        },
+        "book_value_0": {
+          "name": "book_value_0",
+          "value": 586059.47,
+          "unit": "INR_cr",
+          "formula": "FY26 consolidated equity (Capital + ESOP + Reserves)",
+          "sources": [
+            "annual_report:annual_report_FY2026.pdf:p476 (PDF p.471)"
+          ]
+        },
+        "roe_0": {
+          "name": "roe_0",
+          "value": 0.13724971473094266,
+          "unit": "ratio",
+          "formula": "FY26 consolidated PAT / avg consolidated equity",
+          "sources": [
+            "annual_report:annual_report_FY2026.pdf:p477 (PDF p.472)",
+            "annual_report:annual_report_FY2026.pdf:p476 (PDF p.471)",
+            "annual_report:annual_report_FY2026.pdf:p476 (PDF p.471)"
+          ]
+        },
+        "roe_long": {
+          "name": "roe_long",
+          "value": 0.1609,
+          "unit": "ratio",
+          "formula": "5-year median ROE from 10-Year Financial Highlights",
+          "sources": [
+            "annual_report:annual_report_FY2026.pdf:p238-239 (PDF p.234)"
+          ]
+        },
+        "payout": {
+          "name": "payout",
+          "value": 0.27235403902113975,
+          "unit": "ratio",
+          "formula": "FY26 consolidated cash dividend paid / consolidated PAT",
+          "sources": [
+            "annual_report:annual_report_FY2026.pdf:p479 (PDF p.474)",
+            "annual_report:annual_report_FY2026.pdf:p477 (PDF p.472)"
+          ]
+        },
+        "shares": {
+          "name": "shares",
+          "value": 1539.34,
+          "unit": "shares_cr",
+          "formula": "FY26 Re 1 shares in crore",
+          "sources": [
+            "annual_report:annual_report_FY2026.pdf:p476 (PDF p.471)"
+          ]
+        },
+        "g_terminal": {
+          "name": "g_terminal",
+          "value": 0.055,
+          "unit": "ratio",
+          "formula": "DESIGN D26",
+          "sources": [
+            "DESIGN.md D26"
+          ]
+        },
+        "eps_0": {
+          "name": "eps_0",
+          "value": 49.38867956396898,
+          "unit": "INR",
+          "formula": "FY26 consolidated PAT / shares",
+          "sources": [
+            "annual_report:annual_report_FY2026.pdf:p477 (PDF p.472)"
+          ]
+        },
+        "bvps_0": {
+          "name": "bvps_0",
+          "value": 380.72126365845105,
+          "unit": "INR",
+          "formula": "FY26 consolidated BVPS",
+          "sources": [
+            "annual_report:annual_report_FY2026.pdf:p476 (PDF p.471)"
+          ]
+        },
+        "pe_median_5y": {
+          "name": "pe_median_5y",
+          "value": 20.31,
+          "unit": "ratio",
+          "formula": "5-year median P/E from 10-Year Financial Highlights (NSE close)",
+          "sources": [
+            "annual_report:annual_report_FY2026.pdf:p238-239 (PDF p.234)"
+          ]
+        },
+        "pb_median_5y": {
+          "name": "pb_median_5y",
+          "value": 2.789952386765963,
+          "unit": "ratio",
+          "formula": "5-year median P/B from 10-Year Financial Highlights (NSE close / BVPS)",
+          "sources": [
+            "annual_report:annual_report_FY2026.pdf:p238-239 (PDF p.234)",
+            "annual_report:annual_report_FY2026.pdf:p238-239 (PDF p.234)"
+          ]
+        }
+      },
+      "missing": [],
+      "notes": [
+        "Filings-only public demo (DESIGN 14.2): all statement figures come from audited annual reports with page citations; restricted third-party vendor feeds and news feeds are excluded.",
+        "Beta = 1.0 neutral prior (260-week price history excluded from public demo)",
+        "ERP 5.5% is the D12 assumption; no independent source (audit M17)"
+      ]
+    },
+    "gate2": {
+      "passed": true,
+      "warnings": [
+        "method_dispersion"
+      ],
+      "confidence": "low",
+      "checks": [
+        {
+          "check": "method_fit",
+          "status": "PASS",
+          "detail": "bank -> residual_income"
+        },
+        {
+          "check": "math_validity",
+          "status": "PASS",
+          "detail": "2 constraints hold"
+        },
+        {
+          "check": "terminal_value_share",
+          "status": "PASS",
+          "detail": "24.5% of value (warn above 75%)"
+        },
+        {
+          "check": "implied_multiple",
+          "status": "PASS",
+          "detail": "model P/E 12.0 is 0.59x the 5-year median 20.3"
+        },
+        {
+          "check": "extreme_gap",
+          "status": "PASS",
+          "detail": "intrinsic value vs price -30.6% (warn beyond +/-50%; the call uses the blended value)"
+        },
+        {
+          "check": "method_dispersion",
+          "status": "WARN",
+          "detail": "intrinsic and relative differ by 73.6% (limit 40%)"
+        },
+        {
+          "check": "input_sanity",
+          "status": "PASS",
+          "detail": "1 identity checks pass; statements 241 days old"
+        }
+      ]
+    },
+    "status": "OK"
+  },
+  "signals": {
+    "ticker": "HDFCBANK",
+    "covered": true,
+    "price": 857.25,
+    "intrinsic": 594.8679997244668,
+    "relative": 1032.6391400903294,
+    "blended": 726.1993418342256,
+    "mos": -0.15287332536106668,
+    "V": -0.5095777512035556,
+    "Q": 0.6649621791001941,
+    "M": null,
+    "R": 0.30704482421380563,
+    "K": 0.3833333333333333,
+    "k_parts": {
+      "method_agreement": 0.0,
+      "tester": 0.5,
+      "data_completeness": 0.7,
+      "evidence_coverage": 0.3333333333333333
+    },
+    "completeness": 0.7,
+    "missing": [
+      "momentum",
+      "pillar:market",
+      "pillar:earnings_quality"
+    ],
+    "gate_passed": true,
+    "vetoes": []
+  },
+  "status": [
+    "DEGRADED: no news model"
+  ],
+  "triage_log": [],
+  "final_sentences": [
+    {
+      "section": "summary",
+      "text": "The engine generated a core SELL and final SELL for HDFC Bank.",
+      "cite": [
+        "S:HDFCBANK:core_call",
+        "S:HDFCBANK:final_call"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "summary",
+      "text": "Composite score C is -0.11.",
+      "cite": [
+        "S:HDFCBANK:C"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "summary",
+      "text": "Margin of safety is -15.3%, which is below the sell threshold of -10.0%.",
+      "cite": [
+        "S:HDFCBANK:mos",
+        "S:HDFCBANK:rule_mos_sell"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "summary",
+      "text": "The stock ranks 2 of 2, placing it in the bottom fifth of the covered universe.",
+      "cite": [
+        "S:HDFCBANK:rank",
+        "S:HDFCBANK:universe_size",
+        "S:HDFCBANK:rule_fifth"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "valuation",
+      "text": "The last closing price is Rs 857.25, while the blended intrinsic value is Rs 594.87.",
+      "cite": [
+        "M:HDFCBANK:price",
+        "V:HDFCBANK:intrinsic"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "valuation",
+      "text": "The relative valuation median is Rs 1,032.64, indicating the market price is well below the relative estimate.",
+      "cite": [
+        "V:HDFCBANK:relative"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "valuation",
+      "text": "The target price derived from the blended value is Rs 726.20, still below the current price.",
+      "cite": [
+        "S:HDFCBANK:target_price",
+        "M:HDFCBANK:price"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "valuation",
+      "text": "Expected 12\u2011month return is -15.3%.",
+      "cite": [
+        "S:HDFCBANK:expected_return_12m"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "quality_and_risk",
+      "text": "Balance\u2011sheet risk score is 30.7.",
+      "cite": [
+        "S:HDFCBANK:risk_balance_sheet"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "quality_and_risk",
+      "text": "Signal Q is +0.66 and Signal R is +0.31, while Signal V is negative at -0.51.",
+      "cite": [
+        "S:HDFCBANK:Q",
+        "S:HDFCBANK:R",
+        "S:HDFCBANK:V"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "quality_and_risk",
+      "text": "Key asset quality metrics show GNPA 1.1% and NNPA 0.4% with provision coverage around 67%.",
+      "cite": [
+        "D:HDFCBANK:gnpa_ratio:2026-03-31:p400",
+        "D:HDFCBANK:nnpa_ratio:2026-03-31:p400",
+        "D:HDFCBANK:provision_coverage:2026-03-31:p400"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "quality_and_risk",
+      "text": "Capital adequacy (CAR) is 19.7% and CET1 is 17.3%, both above regulatory minima.",
+      "cite": [
+        "D:HDFCBANK:car_total:2026-03-31:p378",
+        "D:HDFCBANK:cet1:2026-03-31:p378"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "quality_and_risk",
+      "text": "CASA ratio stands at 34.1%.",
+      "cite": [
+        "D:HDFCBANK:casa_ratio:2026-03-31:p255"
+      ],
+      "ok": true,
+      "problems": []
+    },
+    {
+      "section": "news",
+      "text": "No news items were identified.",
+      "cite": [
+        "S:HDFCBANK:core_call"
+      ],
+      "ok": true,
+      "problems": []
+    }
+  ],
+  "removed": [],
+  "attempts_log": [
+    {
+      "attempt": 1,
+      "parsed": true,
+      "passed": true,
+      "sentences": 14,
+      "missing_sections": [],
+      "failed": []
+    }
+  ],
+  "trace": [
+    {
+      "node": "analyse",
+      "seconds": 0.0,
+      "at_utc": "2026-12-03T08:03:46+00:00",
+      "core_call": "SELL"
+    },
+    {
+      "node": "news",
+      "seconds": 0.0,
+      "at_utc": "2026-12-03T08:03:46+00:00",
+      "skipped": "no client"
+    },
+    {
+      "node": "decide",
+      "seconds": 0.0,
+      "at_utc": "2026-12-03T08:03:46+00:00",
+      "core": "SELL",
+      "final": "SELL",
+      "overlays": []
+    },
+    {
+      "node": "ledger",
+      "seconds": 0.0,
+      "at_utc": "2026-12-03T08:03:46+00:00",
+      "entries": 60
+    },
+    {
+      "node": "thesis",
+      "seconds": 58.125,
+      "at_utc": "2026-12-03T08:04:44+00:00",
+      "attempt": 1,
+      "parsed": true,
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3735
+    },
+    {
+      "node": "factcheck",
+      "seconds": 0.004,
+      "at_utc": "2026-12-03T08:04:44+00:00",
+      "passed": true,
+      "sentences": 14,
+      "missing_sections": [],
+      "failed": 0,
+      "numbers": 20
+    },
+    {
+      "node": "finalise",
+      "seconds": 0.0,
+      "at_utc": "2026-12-03T08:04:44+00:00",
+      "kept": 14,
+      "removed": 0
+    },
+    {
+      "node": "render",
+      "seconds": 0.0,
+      "at_utc": "2026-12-03T08:04:44+00:00"
+    }
+  ],
+  "llm": {
+    "calls": 1,
+    "tokens": 3735,
+    "model": "openai/gpt-oss-120b"
+  },
+  "ledger": [
+    {
+      "id": "M:HDFCBANK:price",
+      "label": "Share price (last close)",
+      "value": 857.25,
+      "unit": "INR",
+      "source": "NSE closing price, 2026-11-27 (cited fact; DESIGN 14.2)",
+      "text": ""
+    },
+    {
+      "id": "C:HDFCBANK:rf",
+      "label": "Risk-free rate (10-year G-sec)",
+      "value": 0.0729,
+      "unit": "ratio",
+      "source": "Trading Economics https://tradingeconomics.com/india/government-bond-yield (2026-11-27)",
+      "text": ""
+    },
+    {
+      "id": "C:HDFCBANK:erp",
+      "label": "Equity risk premium (D12 assumption)",
+      "value": 0.055,
+      "unit": "ratio",
+      "source": "DESIGN.md D12",
+      "text": ""
+    },
+    {
+      "id": "C:HDFCBANK:beta",
+      "label": "Beta, Blume-adjusted",
+      "value": 1.0,
+      "unit": "beta",
+      "source": "DESIGN.md 14.2 filings-only mode",
+      "text": ""
+    },
+    {
+      "id": "C:HDFCBANK:ke",
+      "label": "Cost of equity",
+      "value": 0.1279,
+      "unit": "ratio",
+      "source": "rf; beta; erp",
+      "text": ""
+    },
+    {
+      "id": "C:HDFCBANK:g_terminal",
+      "label": "Terminal growth",
+      "value": 0.055,
+      "unit": "ratio",
+      "source": "DESIGN.md D26",
+      "text": ""
+    },
+    {
+      "id": "C:HDFCBANK:roe_0",
+      "label": "Return on equity, FY ending 2026-03-31",
+      "value": 0.13724971473094266,
+      "unit": "ratio",
+      "source": "annual_report:annual_report_FY2026.pdf:p477 (PDF p.472); annual_report:annual_report_FY2026.pdf:p476 (PDF p.471); annual_report:annual_report_FY2026.pdf:p476 (PDF p.471)",
+      "text": ""
+    },
+    {
+      "id": "C:HDFCBANK:roe_long",
+      "label": "Return on equity, 5-year median",
+      "value": 0.1609,
+      "unit": "ratio",
+      "source": "annual_report:annual_report_FY2026.pdf:p238-239 (PDF p.234)",
+      "text": ""
+    },
+    {
+      "id": "C:HDFCBANK:payout",
+      "label": "Dividend payout",
+      "value": 0.27235403902113975,
+      "unit": "ratio",
+      "source": "annual_report:annual_report_FY2026.pdf:p479 (PDF p.474); annual_report:annual_report_FY2026.pdf:p477 (PDF p.472)",
+      "text": ""
+    },
+    {
+      "id": "C:HDFCBANK:book_value_0",
+      "label": "Book value, 2026-03-31",
+      "value": 586059.47,
+      "unit": "INR_cr",
+      "source": "annual_report:annual_report_FY2026.pdf:p476 (PDF p.471)",
+      "text": ""
+    },
+    {
+      "id": "C:HDFCBANK:eps_0",
+      "label": "EPS, FY ending 2026-03-31",
+      "value": 49.38867956396898,
+      "unit": "INR",
+      "source": "annual_report:annual_report_FY2026.pdf:p477 (PDF p.472)",
+      "text": ""
+    },
+    {
+      "id": "C:HDFCBANK:bvps_0",
+      "label": "Book value per share, 2026-03-31",
+      "value": 380.72126365845105,
+      "unit": "INR",
+      "source": "annual_report:annual_report_FY2026.pdf:p476 (PDF p.471)",
+      "text": ""
+    },
+    {
+      "id": "C:HDFCBANK:pe_median_5y",
+      "label": "P/E, own 5-year median",
+      "value": 20.31,
+      "unit": "x",
+      "source": "annual_report:annual_report_FY2026.pdf:p238-239 (PDF p.234)",
+      "text": ""
+    },
+    {
+      "id": "C:HDFCBANK:pb_median_5y",
+      "label": "P/B, own 5-year median",
+      "value": 2.789952386765963,
+      "unit": "x",
+      "source": "annual_report:annual_report_FY2026.pdf:p238-239 (PDF p.234); annual_report:annual_report_FY2026.pdf:p238-239 (PDF p.234)",
+      "text": ""
+    },
+    {
+      "id": "V:HDFCBANK:intrinsic",
+      "label": "Intrinsic value per share",
+      "value": 594.8679997244668,
+      "unit": "INR",
+      "source": "residual_income",
+      "text": ""
+    },
+    {
+      "id": "V:HDFCBANK:scenario_bear",
+      "label": "Value per share, bear case",
+      "value": 394.30412401440304,
+      "unit": "INR",
+      "source": "documented scenario shifts (D29)",
+      "text": ""
+    },
+    {
+      "id": "V:HDFCBANK:scenario_base",
+      "label": "Value per share, base case",
+      "value": 594.8679997244668,
+      "unit": "INR",
+      "source": "documented scenario shifts (D29)",
+      "text": ""
+    },
+    {
+      "id": "V:HDFCBANK:scenario_bull",
+      "label": "Value per share, bull case",
+      "value": 903.676260807534,
+      "unit": "INR",
+      "source": "documented scenario shifts (D29)",
+      "text": ""
+    },
+    {
+      "id": "V:HDFCBANK:relative",
+      "label": "Relative value per share (median of methods)",
+      "value": 1032.6391400903294,
+      "unit": "INR",
+      "source": "own 5-year history; no peer set on file",
+      "text": ""
+    },
+    {
+      "id": "V:HDFCBANK:relative_pe",
+      "label": "Relative value from pe",
+      "value": 1003.0840819442099,
+      "unit": "INR",
+      "source": "own 5-year history; no peer set on file",
+      "text": ""
+    },
+    {
+      "id": "V:HDFCBANK:relative_pb",
+      "label": "Relative value from pb",
+      "value": 1062.194198236449,
+      "unit": "INR",
+      "source": "own 5-year history; no peer set on file",
+      "text": ""
+    },
+    {
+      "id": "V:HDFCBANK:justified_pb",
+      "label": "Justified P/B at long-run ROE",
+      "value": 1.452674897119341,
+      "unit": "x",
+      "source": "(ROE - g) / (Ke - g)",
+      "text": ""
+    },
+    {
+      "id": "S:HDFCBANK:risk_balance_sheet",
+      "label": "Risk pillar score, balance sheet (higher is riskier)",
+      "value": 30.704482421380565,
+      "unit": "score",
+      "source": "DESIGN 7.4 anchors",
+      "text": ""
+    },
+    {
+      "id": "C:HDFCBANK:roa",
+      "label": "Return on assets",
+      "value": 0.016348865373005825,
+      "unit": "ratio",
+      "source": "net profit / average total assets",
+      "text": ""
+    },
+    {
+      "id": "S:HDFCBANK:V",
+      "label": "Signal V",
+      "value": -0.5095777512035556,
+      "unit": "signal",
+      "source": "DESIGN 8.1",
+      "text": ""
+    },
+    {
+      "id": "S:HDFCBANK:Q",
+      "label": "Signal Q",
+      "value": 0.6649621791001941,
+      "unit": "signal",
+      "source": "DESIGN 8.1",
+      "text": ""
+    },
+    {
+      "id": "S:HDFCBANK:R",
+      "label": "Signal R",
+      "value": 0.30704482421380563,
+      "unit": "signal",
+      "source": "DESIGN 8.1",
+      "text": ""
+    },
+    {
+      "id": "S:HDFCBANK:mos",
+      "label": "Margin of safety on the blended value",
+      "value": -0.15287332536106668,
+      "unit": "ratio",
+      "source": "blended / price - 1",
+      "text": ""
+    },
+    {
+      "id": "S:HDFCBANK:C",
+      "label": "Composite score C",
+      "value": -0.10912616689862237,
+      "unit": "signal",
+      "source": "decision engine",
+      "text": ""
+    },
+    {
+      "id": "S:HDFCBANK:K",
+      "label": "Confidence K",
+      "value": 0.3833333333333333,
+      "unit": "signal",
+      "source": "decision engine",
+      "text": ""
+    },
+    {
+      "id": "S:HDFCBANK:conviction",
+      "label": "Conviction |C| x K",
+      "value": 0.041831697311138574,
+      "unit": "signal",
+      "source": "decision engine",
+      "text": ""
+    },
+    {
+      "id": "S:HDFCBANK:target_price",
+      "label": "Target price (blended value)",
+      "value": 726.1993418342256,
+      "unit": "INR",
+      "source": "decision engine",
+      "text": ""
+    },
+    {
+      "id": "S:HDFCBANK:expected_return_12m",
+      "label": "Expected 12-month return",
+      "value": -0.15287332536106668,
+      "unit": "ratio",
+      "source": "decision engine",
+      "text": ""
+    },
+    {
+      "id": "S:HDFCBANK:rank",
+      "label": "Rank of C in the covered universe",
+      "value": 2,
+      "unit": "count",
+      "source": "decision engine",
+      "text": ""
+    },
+    {
+      "id": "S:HDFCBANK:universe_size",
+      "label": "Covered universe size",
+      "value": 2,
+      "unit": "count",
+      "source": "decision engine",
+      "text": ""
+    },
+    {
+      "id": "S:HDFCBANK:rule_mos_buy",
+      "label": "Design rule: BUY needs a margin of safety of at least",
+      "value": 0.1,
+      "unit": "ratio",
+      "source": "DESIGN 8.2 (fixed before any run)",
+      "text": ""
+    },
+    {
+      "id": "S:HDFCBANK:rule_mos_sell",
+      "label": "Design rule: SELL needs a margin of safety of at most",
+      "value": -0.1,
+      "unit": "ratio",
+      "source": "DESIGN 8.2 (fixed before any run)",
+      "text": ""
+    },
+    {
+      "id": "S:HDFCBANK:rule_k_buy",
+      "label": "Design rule: BUY needs confidence K of at least",
+      "value": 0.6,
+      "unit": "beta",
+      "source": "DESIGN 8.2 (fixed before any run)",
+      "text": ""
+    },
+    {
+      "id": "S:HDFCBANK:rule_completeness",
+      "label": "Design rule: NO CALL below data completeness of",
+      "value": 0.7,
+      "unit": "ratio",
+      "source": "DESIGN 8.2 (fixed before any run)",
+      "text": ""
+    },
+    {
+      "id": "S:HDFCBANK:rule_fifth",
+      "label": "Design rule: top and bottom share of the universe",
+      "value": 0.2,
+      "unit": "ratio",
+      "source": "DESIGN 8.2 (fixed before any run)",
+      "text": ""
+    },
+    {
+      "id": "S:HDFCBANK:core_call",
+      "label": "Core call",
+      "value": null,
+      "unit": "text",
+      "source": "decision engine",
+      "text": "SELL"
+    },
+    {
+      "id": "S:HDFCBANK:final_call",
+      "label": "Final call",
+      "value": null,
+      "unit": "text",
+      "source": "decision engine + overlays",
+      "text": "SELL"
+    },
+    {
+      "id": "D:HDFCBANK:gnpa_ratio:2026-03-31:p400",
+      "label": "gnpa ratio, 2026-03-31 (annual report)",
+      "value": 0.0115,
+      "unit": "ratio",
+      "source": "HDFC Bank Integrated Annual Report 2025-26, PDF page 400",
+      "text": ""
+    },
+    {
+      "id": "D:HDFCBANK:gnpa_ratio:2025-03-31:p400",
+      "label": "gnpa ratio, 2025-03-31 (annual report)",
+      "value": 0.0133,
+      "unit": "ratio",
+      "source": "HDFC Bank Integrated Annual Report 2025-26, PDF page 400",
+      "text": ""
+    },
+    {
+      "id": "D:HDFCBANK:gnpa_ratio:2024-03-31:p210",
+      "label": "gnpa ratio, 2024-03-31 (annual report)",
+      "value": 0.0124,
+      "unit": "ratio",
+      "source": "HDFC Bank Integrated Annual Report 2024-25, PDF page 210",
+      "text": ""
+    },
+    {
+      "id": "D:HDFCBANK:nnpa_ratio:2026-03-31:p400",
+      "label": "nnpa ratio, 2026-03-31 (annual report)",
+      "value": 0.0038,
+      "unit": "ratio",
+      "source": "HDFC Bank Integrated Annual Report 2025-26, PDF page 400",
+      "text": ""
+    },
+    {
+      "id": "D:HDFCBANK:nnpa_ratio:2025-03-31:p400",
+      "label": "nnpa ratio, 2025-03-31 (annual report)",
+      "value": 0.0043,
+      "unit": "ratio",
+      "source": "HDFC Bank Integrated Annual Report 2025-26, PDF page 400",
+      "text": ""
+    },
+    {
+      "id": "D:HDFCBANK:provision_coverage:2026-03-31:p400",
+      "label": "provision coverage, 2026-03-31 (annual report)",
+      "value": 0.6721,
+      "unit": "ratio",
+      "source": "HDFC Bank Integrated Annual Report 2025-26, PDF page 400",
+      "text": ""
+    },
+    {
+      "id": "D:HDFCBANK:provision_coverage:2025-03-31:p400",
+      "label": "provision coverage, 2025-03-31 (annual report)",
+      "value": 0.6786,
+      "unit": "ratio",
+      "source": "HDFC Bank Integrated Annual Report 2025-26, PDF page 400",
+      "text": ""
+    },
+    {
+      "id": "D:HDFCBANK:car_total:2026-03-31:p378",
+      "label": "car total, 2026-03-31 (annual report)",
+      "value": 0.1971,
+      "unit": "ratio",
+      "source": "HDFC Bank Integrated Annual Report 2025-26, PDF page 378",
+      "text": ""
+    },
+    {
+      "id": "D:HDFCBANK:car_total:2025-03-31:p378",
+      "label": "car total, 2025-03-31 (annual report)",
+      "value": 0.1955,
+      "unit": "ratio",
+      "source": "HDFC Bank Integrated Annual Report 2025-26, PDF page 378",
+      "text": ""
+    },
+    {
+      "id": "D:HDFCBANK:cet1:2026-03-31:p378",
+      "label": "cet1, 2026-03-31 (annual report)",
+      "value": 0.1728,
+      "unit": "ratio",
+      "source": "HDFC Bank Integrated Annual Report 2025-26, PDF page 378",
+      "text": ""
+    },
+    {
+      "id": "D:HDFCBANK:cet1:2025-03-31:p378",
+      "label": "cet1, 2025-03-31 (annual report)",
+      "value": 0.1723,
+      "unit": "ratio",
+      "source": "HDFC Bank Integrated Annual Report 2025-26, PDF page 378",
+      "text": ""
+    },
+    {
+      "id": "D:HDFCBANK:car_minimum:2026-03-31:p377",
+      "label": "car minimum, 2026-03-31 (annual report)",
+      "value": 0.119,
+      "unit": "ratio",
+      "source": "HDFC Bank Integrated Annual Report 2025-26, PDF page 377",
+      "text": ""
+    },
+    {
+      "id": "D:HDFCBANK:car_minimum:2025-03-31:p377",
+      "label": "car minimum, 2025-03-31 (annual report)",
+      "value": 0.117,
+      "unit": "ratio",
+      "source": "HDFC Bank Integrated Annual Report 2025-26, PDF page 377",
+      "text": ""
+    },
+    {
+      "id": "D:HDFCBANK:casa_ratio:2026-03-31:p255",
+      "label": "casa ratio, 2026-03-31 (annual report)",
+      "value": 0.341,
+      "unit": "ratio",
+      "source": "HDFC Bank Integrated Annual Report 2025-26, PDF page 255",
+      "text": ""
+    },
+    {
+      "id": "D:HDFCBANK:casa_ratio:2025-03-31:p210",
+      "label": "casa ratio, 2025-03-31 (annual report)",
+      "value": 0.348,
+      "unit": "ratio",
+      "source": "HDFC Bank Integrated Annual Report 2024-25, PDF page 210",
+      "text": ""
+    },
+    {
+      "id": "D:HDFCBANK:deposits:2026-03-31:p255",
+      "label": "deposits, 2026-03-31 (annual report)",
+      "value": 3105251.0,
+      "unit": "INR_cr",
+      "source": "HDFC Bank Integrated Annual Report 2025-26, PDF page 255",
+      "text": ""
+    },
+    {
+      "id": "D:HDFCBANK:deposits:2025-03-31:p255",
+      "label": "deposits, 2025-03-31 (annual report)",
+      "value": 2714715.0,
+      "unit": "INR_cr",
+      "source": "HDFC Bank Integrated Annual Report 2025-26, PDF page 255",
+      "text": ""
+    },
+    {
+      "id": "D:HDFCBANK:advances:2026-03-31:p255",
+      "label": "advances, 2026-03-31 (annual report)",
+      "value": 2937166.0,
+      "unit": "INR_cr",
+      "source": "HDFC Bank Integrated Annual Report 2025-26, PDF page 255",
+      "text": ""
+    }
+  ]
+}

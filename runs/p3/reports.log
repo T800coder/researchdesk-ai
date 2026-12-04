@@ -1,0 +1,40 @@
+batch: /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/private/batch_20261130T074230.json
+INFY: core BUY, final BUY; fact-check attempts 2, kept 0, removed 0, unverified numbers 0; LLM calls 22; status ['thesis unavailable: no parseable draft']
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/private/report_INFY_20261130T074641Z.md
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/report_INFY.summary.json
+HDFCBANK: core SELL, final SELL; fact-check attempts 2, kept 15, removed 4, unverified numbers 0; LLM calls 22; status []
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/private/report_HDFCBANK_20261130T075142Z.md
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/report_HDFCBANK.summary.json
+fact-check eval: caught 50/50, false alarms 2/120 -> /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/factcheck_eval.json
+batch: /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/private/batch_20261130T075929.json
+INFY: core BUY, final BUY; fact-check attempts 1, kept 7, removed 0, unverified numbers 0; LLM calls 1; status []
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/private/report_INFY_20261130T075937Z.md
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/report_INFY.summary.json
+HDFCBANK: core SELL, final SELL; fact-check attempts 2, kept 12, removed 2, unverified numbers 0; LLM calls 2; status []
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/private/report_HDFCBANK_20261130T080143Z.md
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/report_HDFCBANK.summary.json
+fact-check eval: caught 50/50, false alarms 0/130 -> /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/factcheck_eval.json
+batch: /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/private/batch_20261130T082858.json
+INFY: core BUY, final BUY; fact-check attempts 2, kept 10, removed 0, unverified numbers 0; LLM calls 2; status []
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/private/report_INFY_20261130T083005Z.md
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/report_INFY.summary.json
+HDFCBANK: core SELL, final SELL; fact-check attempts 1, kept 15, removed 0, unverified numbers 0; LLM calls 1; status []
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/private/report_HDFCBANK_20261130T083105Z.md
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/report_HDFCBANK.summary.json
+fact-check eval: caught 50/50, false alarms 0/130 -> /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/factcheck_eval.json
+batch: /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/private/batch_20261130T083343.json
+INFY: core BUY, final BUY; fact-check attempts 2, kept 14, removed 1, unverified numbers 0; LLM calls 2; status []
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/private/report_INFY_20261130T083450Z.md
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/report_INFY.summary.json
+HDFCBANK: core SELL, final SELL; fact-check attempts 1, kept 14, removed 0, unverified numbers 0; LLM calls 1; status []
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/private/report_HDFCBANK_20261130T083551Z.md
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/report_HDFCBANK.summary.json
+fact-check eval: caught 50/50, false alarms 1/130 -> /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/factcheck_eval.json
+batch: /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/private/batch_20261203T073001.json
+INFY: core BUY, final BUY; fact-check attempts 2, kept 10, removed 1, unverified numbers 0; LLM calls 2; status []
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/private/report_INFY_20261203T073107Z.md
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/report_INFY.summary.json
+HDFCBANK: core SELL, final SELL; fact-check attempts 1, kept 8, removed 0, unverified numbers 0; LLM calls 1; status []
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/private/report_HDFCBANK_20261203T073205Z.md
+  /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/report_HDFCBANK.summary.json
+fact-check eval: caught 50/50, false alarms 0/130 -> /Users/ishitvayadav/CODE/researchdesk-ai/runs/p3/factcheck_eval.json

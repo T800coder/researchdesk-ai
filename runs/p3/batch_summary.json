@@ -1,0 +1,141 @@
+{
+ "run_at_utc": "2026-12-03T07:30:01+00:00",
+ "git_commit": "90fd067b70a6e59b17567381b919af36af3c3306",
+ "valuation_dates": [
+  "2026-11-27"
+ ],
+ "errors": {},
+ "companies": {
+  "INFY": {
+   "core_call": "BUY",
+   "rank": 1,
+   "universe_size": 12,
+   "gate2_passed": true,
+   "data_completeness": 1.0,
+   "missing": [],
+   "reasons_without_numbers": []
+  },
+  "TCS": {
+   "core_call": "HOLD",
+   "rank": 2,
+   "universe_size": 12,
+   "gate2_passed": true,
+   "data_completeness": 1.0,
+   "missing": [],
+   "reasons_without_numbers": []
+  },
+  "HCLTECH": {
+   "core_call": "HOLD",
+   "rank": 5,
+   "universe_size": 12,
+   "gate2_passed": true,
+   "data_completeness": 1.0,
+   "missing": [],
+   "reasons_without_numbers": [
+    "not in the top or bottom fifth"
+   ]
+  },
+  "WIPRO": {
+   "core_call": "HOLD",
+   "rank": 3,
+   "universe_size": 12,
+   "gate2_passed": true,
+   "data_completeness": 1.0,
+   "missing": [],
+   "reasons_without_numbers": []
+  },
+  "TECHM": {
+   "core_call": "HOLD",
+   "rank": 7,
+   "universe_size": 12,
+   "gate2_passed": true,
+   "data_completeness": 1.0,
+   "missing": [],
+   "reasons_without_numbers": [
+    "not in the top or bottom fifth"
+   ]
+  },
+  "LTM": {
+   "core_call": "HOLD",
+   "rank": 6,
+   "universe_size": 12,
+   "gate2_passed": true,
+   "data_completeness": 1.0,
+   "missing": [],
+   "reasons_without_numbers": [
+    "not in the top or bottom fifth"
+   ]
+  },
+  "HDFCBANK": {
+   "core_call": "SELL",
+   "rank": 10,
+   "universe_size": 12,
+   "gate2_passed": true,
+   "data_completeness": 1.0,
+   "missing": [],
+   "reasons_without_numbers": []
+  },
+  "ICICIBANK": {
+   "core_call": "HOLD",
+   "rank": 9,
+   "universe_size": 12,
+   "gate2_passed": true,
+   "data_completeness": 0.9,
+   "missing": [
+    "pillar:balance_sheet"
+   ],
+   "reasons_without_numbers": [
+    "not in the top or bottom fifth"
+   ]
+  },
+  "KOTAKBANK": {
+   "core_call": "HOLD",
+   "rank": 8,
+   "universe_size": 12,
+   "gate2_passed": true,
+   "data_completeness": 0.9,
+   "missing": [
+    "pillar:balance_sheet"
+   ],
+   "reasons_without_numbers": [
+    "not in the top or bottom fifth"
+   ]
+  },
+  "AXISBANK": {
+   "core_call": "SELL",
+   "rank": 11,
+   "universe_size": 12,
+   "gate2_passed": true,
+   "data_completeness": 0.9,
+   "missing": [
+    "pillar:balance_sheet"
+   ],
+   "reasons_without_numbers": []
+  },
+  "INDUSINDBK": {
+   "core_call": "SELL",
+   "rank": 12,
+   "universe_size": 12,
+   "gate2_passed": true,
+   "data_completeness": 0.9,
+   "missing": [
+    "pillar:balance_sheet"
+   ],
+   "reasons_without_numbers": []
+  },
+  "SBIN": {
+   "core_call": "HOLD",
+   "rank": 4,
+   "universe_size": 12,
+   "gate2_passed": true,
+   "data_completeness": 0.9,
+   "missing": [
+    "pillar:balance_sheet"
+   ],
+   "reasons_without_numbers": [
+    "not in the top or bottom fifth"
+   ]
+  }
+ },
+ "note": "Values, prices and signal levels are in runs/p3/private (derived from licensed data, not committed). Calls and ranks are this system's output."
+}

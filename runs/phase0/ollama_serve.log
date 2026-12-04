@@ -1,0 +1,13 @@
+time=2026-11-12T18:40:20.457+05:30 level=INFO source=routes.go:1947 msg="server config" env="map[HTTPS_PROXY: HTTP_PROXY: LLAMA_ARG_FIT: LLAMA_ARG_FIT_TARGET: NO_PROXY: OLLAMA_CONTEXT_LENGTH:0 OLLAMA_DEBUG:INFO OLLAMA_DEBUG_LOG_REQUESTS:false OLLAMA_EDITOR: OLLAMA_FLASH_ATTENTION:false OLLAMA_GO_TEMPLATE:true OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://127.0.0.1:11434 OLLAMA_IGPU_ENABLE: OLLAMA_KEEP_ALIVE:5m0s OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:0 OLLAMA_MAX_QUEUE:512 OLLAMA_MAX_TRANSFER_STREAMS:4 OLLAMA_MODELS:/Users/ishitvayadav/.ollama/models OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NO_CLOUD:false OLLAMA_NUM_PARALLEL:1 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_REMOTES:[ollama.com] OLLAMA_SCHED_SPREAD:false http_proxy: https_proxy: no_proxy:]"
+time=2026-11-12T18:40:20.458+05:30 level=INFO source=routes.go:1949 msg="Ollama cloud disabled: false"
+time=2026-11-12T18:40:20.459+05:30 level=INFO source=images.go:883 msg="total blobs: 0"
+time=2026-11-12T18:40:20.459+05:30 level=INFO source=images.go:890 msg="total unused blobs removed: 0"
+time=2026-11-12T18:40:20.460+05:30 level=INFO source=routes.go:2004 msg="Listening on 127.0.0.1:11434 (version 0.32.5)"
+time=2026-11-12T18:40:20.462+05:30 level=INFO source=model_list_cache.go:112 msg="model list cache hydration complete" models=0 failures=0 elapsed=1.680542ms
+time=2026-11-12T18:40:20.462+05:30 level=INFO source=runner.go:60 msg="discovering available GPUs..."
+time=2026-11-12T18:40:21.632+05:30 level=INFO source=model_recommendations.go:177 msg="model recommendations cache sleep scheduled" wait=3h44m27.461132544s consecutive_failures=0
+time=2026-11-12T18:40:35.082+05:30 level=INFO source=types.go:32 msg="inference compute" id=0 filter_id=0 library=Metal compute=0.0 name=MTL0 description="Apple M3" libdirs=ollama driver=0.0 pci_id="" type=iGPU total="11.8 GiB" available="11.8 GiB"
+time=2026-11-12T18:40:35.082+05:30 level=INFO source=routes.go:2054 msg="vram-based default context" total_vram="11.8 GiB" default_num_ctx=4096
+[GIN] 2026/11/12 - 18:40:35 | 200 |    2.096958ms |       127.0.0.1 | HEAD     "/"
+[GIN] 2026/11/12 - 18:40:35 | 200 |     639.375µs |       127.0.0.1 | GET      "/api/tags"
+[GIN] 2026/11/12 - 18:40:53 | 200 |     228.042µs |       127.0.0.1 | GET      "/api/tags"

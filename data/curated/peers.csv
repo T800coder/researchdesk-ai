@@ -1,0 +1,13 @@
+ticker,peer_group,note
+INFY,it_services,
+TCS,it_services,
+HCLTECH,it_services,
+WIPRO,it_services,
+TECHM,it_services,share count changed after Mar 2026; adjusted shares used
+LTM,it_services,formerly LTIMindtree; Screener lists it as LTM Ltd
+HDFCBANK,private_banks,
+ICICIBANK,private_banks,
+KOTAKBANK,private_banks,
+AXISBANK,private_banks,
+INDUSINDBK,private_banks,
+SBIN,psu_banks,listed for reference; not in the HDFCBANK peer median

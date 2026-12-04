@@ -1,0 +1,134 @@
+{
+  "run_id": "20261130T065303Z",
+  "code_version": "2.0.0.dev0",
+  "entities": {
+    "TCS": {
+      "rows_stored": 341,
+      "first_year": "2017-03-31",
+      "last_year": "2026-03-31",
+      "unmapped_labels": 0,
+      "blank_cells": 29,
+      "check_status_counts": {
+        "PASS": 51,
+        "INFO": 10
+      },
+      "failed_checks": []
+    },
+    "HCLTECH": {
+      "rows_stored": 359,
+      "first_year": "2017-03-31",
+      "last_year": "2026-03-31",
+      "unmapped_labels": 0,
+      "blank_cells": 11,
+      "check_status_counts": {
+        "PASS": 51,
+        "INFO": 10
+      },
+      "failed_checks": []
+    },
+    "WIPRO": {
+      "rows_stored": 347,
+      "first_year": "2017-03-31",
+      "last_year": "2026-03-31",
+      "unmapped_labels": 0,
+      "blank_cells": 23,
+      "check_status_counts": {
+        "PASS": 50,
+        "INFO": 10,
+        "FAIL": 1
+      },
+      "failed_checks": [
+        "market_cap_equals_price_times_shares snapshot vs 2026-03-31"
+      ]
+    },
+    "TECHM": {
+      "rows_stored": 340,
+      "first_year": "2017-03-31",
+      "last_year": "2026-03-31",
+      "unmapped_labels": 0,
+      "blank_cells": 30,
+      "check_status_counts": {
+        "PASS": 48,
+        "FAIL": 3,
+        "INFO": 10
+      },
+      "failed_checks": [
+        "market_cap_equals_price_times_shares snapshot vs 2026-03-31",
+        "shares_equal_capital_over_face_value 2018-03-31",
+        "shares_equal_capital_over_face_value 2020-03-31"
+      ]
+    },
+    "LTM": {
+      "rows_stored": 332,
+      "first_year": "2017-03-31",
+      "last_year": "2026-03-31",
+      "unmapped_labels": 0,
+      "blank_cells": 38,
+      "check_status_counts": {
+        "PASS": 51,
+        "INFO": 10
+      },
+      "failed_checks": []
+    },
+    "ICICIBANK": {
+      "rows_stored": 300,
+      "first_year": "2017-03-31",
+      "last_year": "2026-03-31",
+      "unmapped_labels": 0,
+      "blank_cells": 70,
+      "check_status_counts": {
+        "PASS": 51,
+        "INFO": 10
+      },
+      "failed_checks": []
+    },
+    "KOTAKBANK": {
+      "rows_stored": 299,
+      "first_year": "2017-03-31",
+      "last_year": "2026-03-31",
+      "unmapped_labels": 0,
+      "blank_cells": 71,
+      "check_status_counts": {
+        "PASS": 51,
+        "INFO": 10
+      },
+      "failed_checks": []
+    },
+    "AXISBANK": {
+      "rows_stored": 307,
+      "first_year": "2017-03-31",
+      "last_year": "2026-03-31",
+      "unmapped_labels": 0,
+      "blank_cells": 63,
+      "check_status_counts": {
+        "PASS": 51,
+        "INFO": 10
+      },
+      "failed_checks": []
+    },
+    "SBIN": {
+      "rows_stored": 307,
+      "first_year": "2017-03-31",
+      "last_year": "2026-03-31",
+      "unmapped_labels": 0,
+      "blank_cells": 63,
+      "check_status_counts": {
+        "PASS": 51,
+        "INFO": 10
+      },
+      "failed_checks": []
+    },
+    "INDUSINDBK": {
+      "rows_stored": 308,
+      "first_year": "2017-03-31",
+      "last_year": "2026-03-31",
+      "unmapped_labels": 0,
+      "blank_cells": 62,
+      "check_status_counts": {
+        "PASS": 51,
+        "INFO": 10
+      },
+      "failed_checks": []
+    }
+  }
+}

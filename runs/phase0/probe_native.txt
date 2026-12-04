@@ -1,0 +1,46 @@
+== probe run at 2026-11-12T13:06:21Z
+== system
+ProductName:		macOS
+ProductVersion:		27.3
+BuildVersion:		26C5035r
+arm64
+== python
+python3 -> Python 3.14.6 [/opt/homebrew/bin/python3]
+/opt/homebrew/bin/python3 -> Python 3.14.6 [/opt/homebrew/bin/python3]
+/usr/bin/python3 -> Python 3.9.6 [/usr/bin/python3]
+brew: /opt/homebrew/bin/brew
+uv: none
+git: git version 2.54.0 (Apple Git-157)
+== ollama
+ollama binary: /opt/homebrew/bin/ollama
+Warning: could not connect to a running Ollama instance
+Warning: client version is 0.32.5
+Error: could not connect to ollama server, run 'ollama serve' to start it
+ollama server: 
+== hosts (http status)
+200 https://query1.finance.yahoo.com/v8/finance/chart/INFY.NS?range=5d&interval=1d
+401 https://api.groq.com/openai/v1/models
+200 https://news.google.com/rss/search?q=Infosys&hl=en-IN&gl=IN&ceid=IN:en
+200 https://www.screener.in/company/INFY/consolidated/
+403 https://www.nseindia.com/
+404 https://nsearchives.nseindia.com/
+200 https://www.rbi.org.in/
+307 https://huggingface.co/ProsusAI/finbert/resolve/main/config.json
+200 https://pypi.org/simple/yfinance/
+== yahoo sample
+{"chart":{"result":[{"meta":{"currency":"INR","symbol":"INFY.NS","exchangeName":"NSI","fullExchangeName":"NSE","instrumentType":"EQUITY","firstTradeDate":820467900,"regularMarketTime":1794477544,"hasPrePostMarketData":false,"gmtoffset":19800,"timezone":"IST","exchangeTimezoneName":"Asia/Kolkata","regularMarketPrice":1151.2,"regularMarketChangePercent":-0.329,"fulldayPrice":1151.2,"fulldayChange":-3.8,"fulldayChangePercent":-0.329,"fiftyTwoWeekHigh":1728.0,"fiftyTwoWeekLow":980.4,"regularMarketDayHigh":1154.8,"regularMarketDayLow":1134.8,"regularMarketVolume":7554233,"longName":"Infosys Limited","shortName":"INFOSYS LIMITED","chartPreviousClose":1167.4,"priceHint":2,"currentTradingPeriod":{"p
+== google news sample
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><generator>NFE/5.0</generator><title>"Infosys" - Google News</title><link>https://news.google.com/search?q=Infosys&amp;hl=en-IN&amp;gl=IN&amp;ceid=IN:en</link><language>en-IN</language><webMaster>news-webmaster@google.com</webMaster><copyright>Copyright © 2026 Google. All rights reserved. This XML feed is made available solely for the purpose of rendering Google News results within a personal feed reader for personal, non-commercial use. Any other use of the feed is expressly prohibited. By accessing this feed or using these results in any manner whatsoever, you agr
+== spreadsheets in home (Spotlight)
+/Users/ishitvayadav/Downloads/Adjusted-Historical-Price.xlsx
+/Users/ishitvayadav/Downloads/SS1.xlsx
+/Users/ishitvayadav/Downloads/result gb2.xlsx
+/Users/ishitvayadav/Downloads/SS2.xlsx
+/Users/ishitvayadav/Downloads/SS1 (1).xlsx
+/Users/ishitvayadav/Downloads/heat exchanger design (1).xlsx
+/Users/ishitvayadav/Downloads/Aptitude Mock Test 1.xlsx
+/Users/ishitvayadav/Downloads/Aptitude Mock Test 2.xlsx
+/Users/ishitvayadav/Downloads/IITB_Internship_Season_2025-26.xlsx
+/Users/ishitvayadav/Downloads/Internship_Companies_2026-27.xlsx
+/Users/ishitvayadav/Downloads/MT304_A2a_Calculations.xlsx
+== done

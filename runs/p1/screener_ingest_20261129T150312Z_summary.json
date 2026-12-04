@@ -1,0 +1,30 @@
+{
+  "run_id": "20261129T150312Z",
+  "code_version": "2.0.0.dev0",
+  "entities": {
+    "INFY": {
+      "rows_stored": 325,
+      "first_year": "2017-03-31",
+      "last_year": "2026-03-31",
+      "unmapped_labels": 0,
+      "blank_cells": 45,
+      "check_status_counts": {
+        "PASS": 51,
+        "INFO": 10
+      },
+      "failed_checks": []
+    },
+    "HDFCBANK": {
+      "rows_stored": 300,
+      "first_year": "2017-03-31",
+      "last_year": "2026-03-31",
+      "unmapped_labels": 0,
+      "blank_cells": 70,
+      "check_status_counts": {
+        "PASS": 51,
+        "INFO": 10
+      },
+      "failed_checks": []
+    }
+  }
+}

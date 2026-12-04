@@ -1,0 +1,11 @@
+INFY        feed  76  window  71  unique  71  sampled 10
+TCS         feed 100  window 100  unique  99  sampled 10
+HDFCBANK    feed 100  window  95  unique  95  sampled 10
+ICICIBANK   feed  75  window  67  unique  66  sampled 10
+RELIANCE    feed  50  window  44  unique  44  sampled 10
+ITC         feed  47  window  37  unique  37  sampled 10
+SUNPHARMA   feed  47  window  42  unique  42  sampled 10
+BAJFINANCE  feed  42  window  31  unique  31  sampled 10
+MARUTI      feed 100  window  84  unique  84  sampled 10
+LT          feed 100  window 100  unique  99  sampled 10
+total 100  jsonl sha256 a1406bd603a7554a
